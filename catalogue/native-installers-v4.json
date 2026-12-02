@@ -1,12 +1,11 @@
 {
   "pending": {
-    "Filesystem-Fosfat": "Filesystem-Fosfat: invalid asset identity, checksum or size",
+    "Filesystem-FOS": "Filesystem-FOS: missing native RUN installer",
     "Filesystem-HFS": "Filesystem-HFS: 1.0.0 is below the catalogue minimum 1.0.1",
-    "Filesystem-Minix": "Filesystem-Minix: 1.0.0 is below the catalogue minimum 1.0.1",
-    "Filesystem-Swap": "Filesystem-Swap: invalid asset identity, checksum or size",
-    "Filesystem-SysV": "Filesystem-SysV: invalid asset identity, checksum or size",
+    "Filesystem-Swap1": "Filesystem-Swap1: missing native RUN installer",
+    "Filesystem-SysV-R4": "Filesystem-SysV-R4: missing native RUN installer",
     "Filesystem-VMFS6": "Filesystem-VMFS6: 0.0.1 is below the catalogue minimum 0.1.0",
-    "Filesystem-XFS": "Filesystem-XFS: invalid asset identity, checksum or size"
+    "Filesystem-XFS5": "Filesystem-XFS5: missing native RUN installer"
   },
   "releases": {
     "Boot": {
@@ -1632,6 +1631,66 @@
       "prerelease": false,
       "tag_name": "v0.1.1",
       "target_commitish": "6e04e34ac8ef3da1c7865d0c524e0702e305317f"
+    },
+    "Filesystem-Minix1": {
+      "assets": [
+        {
+          "browser_download_url": "https://github.com/Infiltrator-Projects/Filesystem-Minix1/releases/download/v1.0.0/filesystem-minix1-1.0.0-native-installer.run",
+          "digest": "sha256:c54a6db0bdd7951d431df63a829a738a6f105a2e270630282b52e4aa159fa30e",
+          "name": "filesystem-minix1-1.0.0-native-installer.run",
+          "size": 859
+        },
+        {
+          "browser_download_url": "https://github.com/Infiltrator-Projects/Filesystem-Minix1/releases/download/v1.0.0/infiltrator-filesystem-minix1_1.0.0_amd64.deb",
+          "digest": "sha256:2beb138139960ce1b634a6848b6e724d55427f821ab0bf424db2cefd585e6852",
+          "name": "infiltrator-filesystem-minix1_1.0.0_amd64.deb",
+          "size": 52748
+        }
+      ],
+      "draft": false,
+      "prerelease": false,
+      "tag_name": "v1.0.0",
+      "target_commitish": "1c5e8fb8359d659d595934e4a9a295a8da267a5f"
+    },
+    "Filesystem-Minix2": {
+      "assets": [
+        {
+          "browser_download_url": "https://github.com/Infiltrator-Projects/Filesystem-Minix2/releases/download/v1.0.0/filesystem-minix2-1.0.0-native-installer.run",
+          "digest": "sha256:24547bf92e5252d102fed26adfac4fe47f40308fb27f0e471e4a38076f01ae3f",
+          "name": "filesystem-minix2-1.0.0-native-installer.run",
+          "size": 859
+        },
+        {
+          "browser_download_url": "https://github.com/Infiltrator-Projects/Filesystem-Minix2/releases/download/v1.0.0/infiltrator-filesystem-minix2_1.0.0_amd64.deb",
+          "digest": "sha256:f59ea06e8ab65ccd6b7febddf20b504bd462fe3c8e92dca09ce3e83d22088df7",
+          "name": "infiltrator-filesystem-minix2_1.0.0_amd64.deb",
+          "size": 52966
+        }
+      ],
+      "draft": false,
+      "prerelease": false,
+      "tag_name": "v1.0.0",
+      "target_commitish": "e7dedf838d69dad0d9b071d900884d08823a93e0"
+    },
+    "Filesystem-Minix3": {
+      "assets": [
+        {
+          "browser_download_url": "https://github.com/Infiltrator-Projects/Filesystem-Minix3/releases/download/v1.0.0/filesystem-minix3-1.0.0-native-installer.run",
+          "digest": "sha256:596ec9d603b22f2efbd547ea675834e89717f14ac71e562ad2a8fa260c9dc4cd",
+          "name": "filesystem-minix3-1.0.0-native-installer.run",
+          "size": 859
+        },
+        {
+          "browser_download_url": "https://github.com/Infiltrator-Projects/Filesystem-Minix3/releases/download/v1.0.0/infiltrator-filesystem-minix3_1.0.0_amd64.deb",
+          "digest": "sha256:4e2482e02cd8e53769463b62f45a43807e44c078e3c410004ff23c304f804c18",
+          "name": "infiltrator-filesystem-minix3_1.0.0_amd64.deb",
+          "size": 53378
+        }
+      ],
+      "draft": false,
+      "prerelease": false,
+      "tag_name": "v1.0.0",
+      "target_commitish": "36c6132eece2a7bda0338110f47827b36c9a3b51"
     },
     "Filesystem-NILFS2": {
       "assets": [
