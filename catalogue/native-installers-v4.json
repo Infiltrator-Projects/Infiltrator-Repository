@@ -1976,27 +1976,27 @@
     "System-Monitor": {
       "assets": [
         {
-          "browser_download_url": "https://github.com/Infiltrator-Projects/System-Monitor/releases/download/v1.0.244/system-monitor-1.0.244-native-installer.run",
-          "digest": "sha256:5874578e08f903c7f8176b5fc7a2fb37696fbbd37a8930fd32d01d58cf8e9caf",
-          "name": "system-monitor-1.0.244-native-installer.run",
-          "size": 4440
+          "browser_download_url": "https://github.com/Infiltrator-Projects/System-Monitor/releases/download/v1.0.291/system-monitor-1.0.291-native-installer.run",
+          "digest": "sha256:b9d8690adb0e469cadf19e47471ebf50cb02422bc8f1af1b31ee59589f744f37",
+          "name": "system-monitor-1.0.291-native-installer.run",
+          "size": 4855
         },
         {
-          "browser_download_url": "https://github.com/Infiltrator-Projects/System-Monitor/releases/download/v1.0.244/system-monitor-1.0.244-windows.exe",
-          "digest": "sha256:16e7c36793268341a7975eb5e3c6501146ea62c54886394e5efe3b0d44029fa2",
-          "name": "system-monitor-1.0.244-windows.exe",
-          "size": 1366447
+          "browser_download_url": "https://github.com/Infiltrator-Projects/System-Monitor/releases/download/v1.0.291/system-monitor-1.0.291-windows.exe",
+          "digest": "sha256:208ee1da834853e4efbbc5749f78917c9c9cc586470e8d13281b3d21875a0c1c",
+          "name": "system-monitor-1.0.291-windows.exe",
+          "size": 1436139
         },
         {
-          "browser_download_url": "https://github.com/Infiltrator-Projects/System-Monitor/releases/download/v1.0.244/system-monitor_1.0.244_amd64.deb",
-          "digest": "sha256:8e6ab7e5215369abc5c667fa489f2817655493495887da32507f501ab7d2234d",
-          "name": "system-monitor_1.0.244_amd64.deb",
-          "size": 467120
+          "browser_download_url": "https://github.com/Infiltrator-Projects/System-Monitor/releases/download/v1.0.291/system-monitor_1.0.291_amd64.deb",
+          "digest": "sha256:65bbb3e4c581e7ce538169201b7938eed97881a2979187baa426b4bed4b1775a",
+          "name": "system-monitor_1.0.291_amd64.deb",
+          "size": 1375200
         }
       ],
       "draft": false,
       "prerelease": false,
-      "tag_name": "v1.0.244"
+      "tag_name": "v1.0.291"
     }
   },
   "schema": 1
