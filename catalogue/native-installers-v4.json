@@ -11,27 +11,27 @@
     "Boot": {
       "assets": [
         {
-          "browser_download_url": "https://github.com/Infiltrator-Projects/Boot/releases/download/v0.1.698/boot-0.1.698-native-installer.run",
-          "digest": "sha256:ea498e7274d186ae351dada4814c3faf229d3933651966410ba0e0ee78b15895",
-          "name": "boot-0.1.698-native-installer.run",
-          "size": 61061
+          "browser_download_url": "https://github.com/Infiltrator-Projects/Boot/releases/download/v0.1.703/boot-0.1.703-native-installer.run",
+          "digest": "sha256:545919c7a94cca2a14752d8d5abf2cb92c270953cc2664aa67e2a60087d90649",
+          "name": "boot-0.1.703-native-installer.run",
+          "size": 61656
         },
         {
-          "browser_download_url": "https://github.com/Infiltrator-Projects/Boot/releases/download/v0.1.698/infiltrator-boot_0.1.698_amd64.deb",
-          "digest": "sha256:e4d999c5df70cc00e475b7e23f9da66afa6f14a8300b06a03d7e6e8c4e3a4ff1",
-          "name": "infiltrator-boot_0.1.698_amd64.deb",
-          "size": 3287774
+          "browser_download_url": "https://github.com/Infiltrator-Projects/Boot/releases/download/v0.1.703/infiltrator-boot_0.1.703_amd64.deb",
+          "digest": "sha256:d95544249f0b9beb0c9216ef4a44cf1d66dfb8b22f495d333cb17f56c460b5ff",
+          "name": "infiltrator-boot_0.1.703_amd64.deb",
+          "size": 3290012
         },
         {
-          "browser_download_url": "https://github.com/Infiltrator-Projects/Boot/releases/download/v0.1.698/SHA256SUMS",
-          "digest": "sha256:480ef7a967434c319ac272383b8d1a3866c2c1b35258bcf6a5b25bb1c61b9339",
+          "browser_download_url": "https://github.com/Infiltrator-Projects/Boot/releases/download/v0.1.703/SHA256SUMS",
+          "digest": "sha256:dee6568243b16beede44c814ae22fa0f6b917c2389227de39bafa9587fd76bd1",
           "name": "SHA256SUMS",
           "size": 201
         }
       ],
       "draft": false,
       "prerelease": false,
-      "tag_name": "v0.1.698"
+      "tag_name": "v0.1.703"
     },
     "Calculator": {
       "assets": [
