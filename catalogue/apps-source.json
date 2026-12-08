@@ -101,7 +101,7 @@
     "name": "Defragmenter",
     "repo": "Defragmenter",
     "category": "Filesystems",
-    "description": "Direct filesystem analysis and layout optimisation tooling.",
+    "description": "Native filesystem analysis, defragmentation, growth optimisation and fragmented test-media creation using independent Common V2 filesystem providers.",
     "deb_regex": "^Defragmenter-.*-amd64\\.deb$",
     "icon": "disk",
     "expected_package_regex": "^defragmenter$",
