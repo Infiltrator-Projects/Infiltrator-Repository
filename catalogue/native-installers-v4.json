@@ -1145,22 +1145,22 @@
     "Clock-Standard-24": {
       "assets": [
         {
-          "browser_download_url": "https://github.com/Infiltrator-Projects/Clock-Standard-24/releases/download/v1.0.8/clock-standard-24-1.0.8-native-installer.run",
-          "digest": "sha256:30bd08eb4fe8469a7485495796426e41207bccf4adebfd818e741ac841cacfb1",
-          "name": "clock-standard-24-1.0.8-native-installer.run",
+          "browser_download_url": "https://github.com/Infiltrator-Projects/Clock-Standard-24/releases/download/v1.0.9/clock-standard-24-1.0.9-native-installer.run",
+          "digest": "sha256:1ddea90aba0e857ad25c97f3da36aeacd1205a28d584e32f4626d67e8aeb65ad",
+          "name": "clock-standard-24-1.0.9-native-installer.run",
           "size": 2037
         },
         {
-          "browser_download_url": "https://github.com/Infiltrator-Projects/Clock-Standard-24/releases/download/v1.0.8/infiltrator-clock-standard-24_1.0.8_amd64.deb",
-          "digest": "sha256:a08cb1db9aa524472e2d754b36d06ff530fb8406645445f5b105d83ff1f5ef0d",
-          "name": "infiltrator-clock-standard-24_1.0.8_amd64.deb",
+          "browser_download_url": "https://github.com/Infiltrator-Projects/Clock-Standard-24/releases/download/v1.0.9/infiltrator-clock-standard-24_1.0.9_amd64.deb",
+          "digest": "sha256:dfb0af5dcb47961a3b0a7f5a9d9f854aa517f12fae876d306ddd584246747814",
+          "name": "infiltrator-clock-standard-24_1.0.9_amd64.deb",
           "size": 6428
         }
       ],
       "draft": false,
       "prerelease": false,
-      "tag_name": "v1.0.8",
-      "target_commitish": "2f8cb1c233e04872735c9e70becde5055bac5567"
+      "tag_name": "v1.0.9",
+      "target_commitish": "6780d6622f94a71600ca49f6aa224217e5389d7b"
     },
     "Clock-Unix": {
       "assets": [
