@@ -121,6 +121,16 @@ jobs:
           test -s public/dists/beta/main/binary-amd64/Packages.gz
           test -s public/catalogue/apps.json
           test -s public/catalogue/repository.json
+          # VMFS6 releases before 0.1.0 provide just the reference manual.
+          for deb in public/pool/main/infiltrator-filesystem-vmfs6_*_amd64.deb; do
+            version=$(dpkg-deb -f "$deb" Version)
+            if dpkg --compare-versions "$version" lt 0.1.0; then
+              test "$(dpkg-deb -f "$deb" Section)" = doc
+              test "$(dpkg-deb --fsys-tarfile "$deb" | tar -tf - | grep -v '/$')" = ./System/Resources/Documentation/Filesystem-VMFS6.pdf
+              test "$(dpkg-deb --ctrl-tarfile "$deb" | tar -tf - | grep -v '/$')" = ./control
+            fi
+          done
+          grep -Fxq 'Package: infiltrator-filesystem-vmfs6' public/dists/beta/main/binary-amd64/Packages
           cmp site/infiltrator-calendar.pref public/infiltrator-calendar.pref
           python3 tests/test_slicer_publication.py --published public
 

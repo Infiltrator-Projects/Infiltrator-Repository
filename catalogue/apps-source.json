@@ -1453,15 +1453,14 @@
   },
   {
     "id": "infiltrator-filesystem-vmfs6",
-    "name": "VMFS6",
+    "name": "VMFS6 documentation",
     "repo": "Filesystem-VMFS6",
     "category": "Filesystems",
-    "description": "VMFS6 offline reader under development. Runtime publication awaits independently captured media and an exported file.",
+    "description": "Technical reference PDF for VMFS6. This package provides documentation only. The offline reader is under development.",
     "deb_regex": "^infiltrator\\-filesystem\\-vmfs6_[^_]+_amd64\\.deb$",
     "icon": "filesystem",
     "expected_package_regex": "^infiltrator\\-filesystem\\-vmfs6$",
     "expected_architecture": "amd64",
-    "minimum_version": "0.1.0",
-    "optional_until_release": true
+    "minimum_version": "0.0.1"
   }
 ]
