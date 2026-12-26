@@ -1,10 +1,5 @@
 {
-  "pending": {
-    "Filesystem-FOS": "Filesystem-FOS: missing native RUN installer",
-    "Filesystem-Swap1": "Filesystem-Swap1: missing native RUN installer",
-    "Filesystem-SysV-R4": "Filesystem-SysV-R4: missing native RUN installer",
-    "Filesystem-XFS5": "Filesystem-XFS5: missing native RUN installer"
-  },
+  "pending": {},
   "releases": {
     "Boot": {
       "assets": [
@@ -1550,6 +1545,26 @@
       "tag_name": "v1.0.30",
       "target_commitish": "125e051f47b51616dd787fb49b467d068771116f"
     },
+    "Filesystem-FOS": {
+      "assets": [
+        {
+          "browser_download_url": "https://github.com/Infiltrator-Projects/Filesystem-FOS/releases/download/v0.1.2/filesystem-fosfat-0.1.2-native-installer.run",
+          "digest": "sha256:3f801335cd55001202475829a03c9434c8cd21d2e08cdb0efb037ae3fe53831c",
+          "name": "filesystem-fosfat-0.1.2-native-installer.run",
+          "size": 1708
+        },
+        {
+          "browser_download_url": "https://github.com/Infiltrator-Projects/Filesystem-FOS/releases/download/v0.1.2/infiltrator-filesystem-fosfat_0.1.2_amd64.deb",
+          "digest": "sha256:447db5e3ca30a050b3a2f3b1a7194aac7d475b3138f033427b92eac9c87b9576",
+          "name": "infiltrator-filesystem-fosfat_0.1.2_amd64.deb",
+          "size": 17846
+        }
+      ],
+      "draft": false,
+      "prerelease": false,
+      "tag_name": "v0.1.2",
+      "target_commitish": "c79d0b39db1b2b9d49f4decc48e15031b6727381"
+    },
     "Filesystem-GFS2": {
       "assets": [
         {
@@ -1930,6 +1945,46 @@
       "tag_name": "v0.1.16",
       "target_commitish": "52d113671f122a5952aed9b1d8d04dec8252e6b4"
     },
+    "Filesystem-Swap1": {
+      "assets": [
+        {
+          "browser_download_url": "https://github.com/Infiltrator-Projects/Filesystem-Swap1/releases/download/v1.0.16/filesystem-swap-1.0.16-native-installer.run",
+          "digest": "sha256:7481c86b244a34fa477c9d7b5d473134a3ddecaddccc5d2da096cddcf178cb06",
+          "name": "filesystem-swap-1.0.16-native-installer.run",
+          "size": 856
+        },
+        {
+          "browser_download_url": "https://github.com/Infiltrator-Projects/Filesystem-Swap1/releases/download/v1.0.16/infiltrator-filesystem-swap_1.0.16_amd64.deb",
+          "digest": "sha256:85741a4115d7a15b29afa0f58b5113fbc71ba566fd936164ab9264bc64d2c247",
+          "name": "infiltrator-filesystem-swap_1.0.16_amd64.deb",
+          "size": 10398
+        }
+      ],
+      "draft": false,
+      "prerelease": false,
+      "tag_name": "v1.0.16",
+      "target_commitish": "f7b0e0341afd7f38ae4f60166e3e53370b5c77f6"
+    },
+    "Filesystem-SysV-R4": {
+      "assets": [
+        {
+          "browser_download_url": "https://github.com/Infiltrator-Projects/Filesystem-SysV-R4/releases/download/v1.0.1/filesystem-sysv-1.0.1-native-installer.run",
+          "digest": "sha256:0cba8703bf864acbcd804b143ccfa3aa0c173b40c6033bba3a5dfb2d5799a787",
+          "name": "filesystem-sysv-1.0.1-native-installer.run",
+          "size": 1710
+        },
+        {
+          "browser_download_url": "https://github.com/Infiltrator-Projects/Filesystem-SysV-R4/releases/download/v1.0.1/infiltrator-filesystem-sysv_1.0.1_amd64.deb",
+          "digest": "sha256:f5d4c0c3453c291eed8b355165b01e4722a74a77a4b5505374982819a6dda9c6",
+          "name": "infiltrator-filesystem-sysv_1.0.1_amd64.deb",
+          "size": 54210
+        }
+      ],
+      "draft": false,
+      "prerelease": false,
+      "tag_name": "v1.0.1",
+      "target_commitish": "0d6b7dd6fac00a249b495c1655d2ca7fba18ac8d"
+    },
     "Filesystem-UDF": {
       "assets": [
         {
@@ -2029,6 +2084,26 @@
       "prerelease": false,
       "tag_name": "v0.0.1",
       "target_commitish": "2ca00766ce0c34a6473ebc330b27f0d1fb23348d"
+    },
+    "Filesystem-XFS5": {
+      "assets": [
+        {
+          "browser_download_url": "https://github.com/Infiltrator-Projects/Filesystem-XFS5/releases/download/v1.0.20/filesystem-xfs-1.0.20-native-installer.run",
+          "digest": "sha256:e9c302bad68624bfdfd459880b176cb3bbddbf5df21823b30782288b7cc2cd86",
+          "name": "filesystem-xfs-1.0.20-native-installer.run",
+          "size": 854
+        },
+        {
+          "browser_download_url": "https://github.com/Infiltrator-Projects/Filesystem-XFS5/releases/download/v1.0.20/infiltrator-filesystem-xfs_1.0.20_amd64.deb",
+          "digest": "sha256:dd44fc1a1569f0283d67f2c41fdef1d719b677ddca65db8d8f848e9f73401a1f",
+          "name": "infiltrator-filesystem-xfs_1.0.20_amd64.deb",
+          "size": 42260
+        }
+      ],
+      "draft": false,
+      "prerelease": false,
+      "tag_name": "v1.0.20",
+      "target_commitish": "fb2dba028d916c08d9af5b3329c43e6130221593"
     },
     "Filesystem-ZFS": {
       "assets": [
