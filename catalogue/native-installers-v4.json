@@ -1,10 +1,8 @@
 {
   "pending": {
     "Filesystem-FOS": "Filesystem-FOS: missing native RUN installer",
-    "Filesystem-HFS": "Filesystem-HFS: 1.0.0 is below the catalogue minimum 1.0.1",
     "Filesystem-Swap1": "Filesystem-Swap1: missing native RUN installer",
     "Filesystem-SysV-R4": "Filesystem-SysV-R4: missing native RUN installer",
-    "Filesystem-VMFS6": "Filesystem-VMFS6: 0.0.1 is below the catalogue minimum 0.1.0",
     "Filesystem-XFS5": "Filesystem-XFS5: missing native RUN installer"
   },
   "releases": {
@@ -1275,22 +1273,22 @@
     "Filesystem-BFS": {
       "assets": [
         {
-          "browser_download_url": "https://github.com/Infiltrator-Projects/Filesystem-BFS/releases/download/v1.0.0/filesystem-bfs-1.0.0-native-installer.run",
-          "digest": "sha256:cb661f7f25bc40eabd2d9723c439b02cdd3c47d6cf8284a469cd61f216d091d3",
-          "name": "filesystem-bfs-1.0.0-native-installer.run",
+          "browser_download_url": "https://github.com/Infiltrator-Projects/Filesystem-BFS/releases/download/v1.1.1/filesystem-bfs-1.1.1-native-installer.run",
+          "digest": "sha256:52ea23db3744e5fddc86ac5446147bf22263d428a5a889537b2ad1f41bf961fd",
+          "name": "filesystem-bfs-1.1.1-native-installer.run",
           "size": 1454
         },
         {
-          "browser_download_url": "https://github.com/Infiltrator-Projects/Filesystem-BFS/releases/download/v1.0.0/infiltrator-filesystem-bfs_1.0.0_amd64.deb",
-          "digest": "sha256:a4b0dc2498049d72362207ec4c1cc497dd6b454f57a961df4399921a1efbcdf0",
-          "name": "infiltrator-filesystem-bfs_1.0.0_amd64.deb",
-          "size": 46534
+          "browser_download_url": "https://github.com/Infiltrator-Projects/Filesystem-BFS/releases/download/v1.1.1/infiltrator-filesystem-bfs_1.1.1_amd64.deb",
+          "digest": "sha256:a3cfe5d0053c45f2034a5eb94b86a52867e238f726b9349dee04a90bc8a843ee",
+          "name": "infiltrator-filesystem-bfs_1.1.1_amd64.deb",
+          "size": 45512
         }
       ],
       "draft": false,
       "prerelease": false,
-      "tag_name": "v1.0.0",
-      "target_commitish": "f91b174948070086c4c0f587bc7be4cafa5fdf1d"
+      "tag_name": "v1.1.1",
+      "target_commitish": "fe48d5d859bd1c0aef1bdeb509d3bc61f35a8e50"
     },
     "Filesystem-Bcachefs": {
       "assets": [
@@ -1572,6 +1570,26 @@
       "tag_name": "v0.1.1",
       "target_commitish": "d690103349cc16649ef8715717a0713e4b4abcbe"
     },
+    "Filesystem-HFS": {
+      "assets": [
+        {
+          "browser_download_url": "https://github.com/Infiltrator-Projects/Filesystem-HFS/releases/download/v1.0.24/filesystem-hfs-1.0.24-native-installer.run",
+          "digest": "sha256:be21aa61dce4dbf7287cd9adac9223afaaff3b7288b1dba9343abec9d7077066",
+          "name": "filesystem-hfs-1.0.24-native-installer.run",
+          "size": 1141
+        },
+        {
+          "browser_download_url": "https://github.com/Infiltrator-Projects/Filesystem-HFS/releases/download/v1.0.24/infiltrator-filesystem-hfs_1.0.24_amd64.deb",
+          "digest": "sha256:0c305b539291fbb2e51ca1788b801f4370a1d69c3c0be4f66b30548aaf2ec1ca",
+          "name": "infiltrator-filesystem-hfs_1.0.24_amd64.deb",
+          "size": 53842
+        }
+      ],
+      "draft": false,
+      "prerelease": false,
+      "tag_name": "v1.0.24",
+      "target_commitish": "7fd466ebc60d490dbf941378cca920bcdeebb22e"
+    },
     "Filesystem-HFSPlus": {
       "assets": [
         {
@@ -1675,22 +1693,22 @@
     "Filesystem-Minix3": {
       "assets": [
         {
-          "browser_download_url": "https://github.com/Infiltrator-Projects/Filesystem-Minix3/releases/download/v1.0.0/filesystem-minix3-1.0.0-native-installer.run",
-          "digest": "sha256:596ec9d603b22f2efbd547ea675834e89717f14ac71e562ad2a8fa260c9dc4cd",
-          "name": "filesystem-minix3-1.0.0-native-installer.run",
-          "size": 859
+          "browser_download_url": "https://github.com/Infiltrator-Projects/Filesystem-Minix3/releases/download/v1.0.24/filesystem-minix3-1.0.24-native-installer.run",
+          "digest": "sha256:d9f54bd47d70cca73f84925fb131cb8197b9bb5d30bf496013ba801fce8e6de4",
+          "name": "filesystem-minix3-1.0.24-native-installer.run",
+          "size": 1150
         },
         {
-          "browser_download_url": "https://github.com/Infiltrator-Projects/Filesystem-Minix3/releases/download/v1.0.0/infiltrator-filesystem-minix3_1.0.0_amd64.deb",
-          "digest": "sha256:4e2482e02cd8e53769463b62f45a43807e44c078e3c410004ff23c304f804c18",
-          "name": "infiltrator-filesystem-minix3_1.0.0_amd64.deb",
-          "size": 53378
+          "browser_download_url": "https://github.com/Infiltrator-Projects/Filesystem-Minix3/releases/download/v1.0.24/infiltrator-filesystem-minix3_1.0.24_amd64.deb",
+          "digest": "sha256:57f2037c2f805a10ed7de1fcd89fbb423b2b913c8584b3c1df82507121189ee3",
+          "name": "infiltrator-filesystem-minix3_1.0.24_amd64.deb",
+          "size": 53396
         }
       ],
       "draft": false,
       "prerelease": false,
-      "tag_name": "v1.0.0",
-      "target_commitish": "36c6132eece2a7bda0338110f47827b36c9a3b51"
+      "tag_name": "v1.0.24",
+      "target_commitish": "ab54aa9edbb22c8b5a463203e0db6fb0e706baa9"
     },
     "Filesystem-NILFS2": {
       "assets": [
@@ -1991,6 +2009,26 @@
       "prerelease": false,
       "tag_name": "v0.1.2",
       "target_commitish": "a3558a9355ae996dbd8205124e4245826455b706"
+    },
+    "Filesystem-VMFS6": {
+      "assets": [
+        {
+          "browser_download_url": "https://github.com/Infiltrator-Projects/Filesystem-VMFS6/releases/download/v0.0.1/filesystem-vmfs6-0.0.1-native-installer.run",
+          "digest": "sha256:d5da2cda1c3fbbd1d90df8decd4d48fc6985fad97a30e08fa60381d7817bfabe",
+          "name": "filesystem-vmfs6-0.0.1-native-installer.run",
+          "size": 1346
+        },
+        {
+          "browser_download_url": "https://github.com/Infiltrator-Projects/Filesystem-VMFS6/releases/download/v0.0.1/infiltrator-filesystem-vmfs6_0.0.1_amd64.deb",
+          "digest": "sha256:cd097a0d53546098abedafe4a84138be2a780e69b818eb51120d645c2a5b00d1",
+          "name": "infiltrator-filesystem-vmfs6_0.0.1_amd64.deb",
+          "size": 7964
+        }
+      ],
+      "draft": false,
+      "prerelease": false,
+      "tag_name": "v0.0.1",
+      "target_commitish": "2ca00766ce0c34a6473ebc330b27f0d1fb23348d"
     },
     "Filesystem-ZFS": {
       "assets": [
