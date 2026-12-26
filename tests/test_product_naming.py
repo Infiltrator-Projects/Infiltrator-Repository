@@ -11,6 +11,32 @@ ROOT = Path(__file__).resolve().parents[1]
 all_entries = json.loads((ROOT / 'catalogue/apps-source.json').read_text())
 entries = [item for item in all_entries if item.get('minimum_version')]
 
+def check_calendar_relationships(field, version, value):
+    # dpkg may reorder the relationships or unfold a multiline field.
+    # The resources transition is required in both fields. 1.0.132 also
+    # replaces the old application files in the pre-rename package.
+    allowed = ['infiltrator-calendar-resources (<< 1.19.65)']
+    if field == 'Replaces' and subprocess.run(
+            ['dpkg', '--compare-versions', version, 'ge', '1.0.132']).returncode == 0:
+        allowed.append('infiltrator-calendar (<< 1.0.132)')
+    return sorted(item.strip() for item in value.split(',')) == sorted(allowed)
+
+
+def test_calendar_relationships():
+    resources = 'infiltrator-calendar-resources (<< 1.19.65)'
+    old_app = 'infiltrator-calendar (<< 1.0.132)'
+    both = f'{old_app}, {resources}'
+    assert check_calendar_relationships('Breaks', '1.0.132', resources)
+    assert check_calendar_relationships('Replaces', '1.0.131', resources)
+    assert check_calendar_relationships('Replaces', '1.0.132', both)
+    assert check_calendar_relationships('Replaces', '1.0.132', f'{resources},\n {old_app}')
+    assert not check_calendar_relationships('Breaks', '1.0.132', both)
+    assert not check_calendar_relationships('Replaces', '1.0.131', both)
+    for invalid in (old_app, resources, both + ', alien', both + ', ' + old_app,
+                    both.replace('1.0.132', '1.0.133'), both.replace(' (<< 1.0.132)', '')):
+        assert not check_calendar_relationships('Replaces', '1.0.132', invalid)
+
+
 def validate_published(public):
     patterns = []
     for app in all_entries:
@@ -29,7 +55,7 @@ def validate_published(public):
             for field in ('Provides', 'Breaks', 'Replaces', 'Conflicts'):
                 value = subprocess.check_output(['dpkg-deb', '-f', str(deb), field], text=True).strip()
                 if name == "calendar" and field in ("Breaks", "Replaces"):
-                    assert value == "infiltrator-calendar-resources (<< 1.19.65)", (deb, field, value)
+                    assert check_calendar_relationships(field, version, value), (deb, field, value)
                 elif name.startswith(("infiltrator-calendar-", "infiltrator-clock-")) and name != "infiltrator-calendar-resources" and field == "Replaces":
                     assert value == "infiltrator-calendar-resources", (deb, field, value)
                 else:
@@ -40,6 +66,7 @@ def validate_published(public):
         assert names and all(sum(bool(pattern.fullmatch(name)) for pattern in patterns) == 1 for name in names)
     print(f'Published canonical identities verified for {len(pool)} package versions; no migration aliases')
 
+test_calendar_relationships()
 if sys.argv[1] == '--published':
     validate_published(Path(sys.argv[2]))
     raise SystemExit(0)
