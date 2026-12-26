@@ -17,8 +17,8 @@ spec.loader.exec_module(publisher)
 class NativeInstallers(unittest.TestCase):
     """Qualify the real published artifact contract without weakening integrity."""
 
-    def release(self, repository="Filesystem-OFS", version="0.1.18", extras=()):
-        name = repository.lower()
+    def release(self, repository="Filesystem-OFS", version="0.1.18", extras=(), *, stem=None):
+        name = stem or repository.lower()
         names = [
             f"{name}-{version}-native-installer.run",
             f"infiltrator-{name}_{version}_amd64.deb",
@@ -36,6 +36,24 @@ class NativeInstallers(unittest.TestCase):
                 for asset in names
             ],
         }
+
+    def test_filesystem_pair_uses_package_id_but_keeps_the_repository_origin(self):
+        catalogue = json.loads((ROOT / "catalogue/apps-source.json").read_text())
+        entries = {item["repo"]: item for item in catalogue}
+        for repo, stem in (("Filesystem-XFS5", "filesystem-xfs"),
+                           ("Filesystem-Swap1", "filesystem-swap"),
+                           ("Filesystem-FOS", "filesystem-fosfat"),
+                           ("Filesystem-SysV-R4", "filesystem-sysv")):
+            with self.subTest(repository=repo):
+                item = entries[repo]
+                release = self.release(repo, "1.2.3", stem=stem)
+                self.assertEqual(publisher.verify(repo, item, release)["assets"], release["assets"])
+                with self.assertRaisesRegex(ValueError, "missing native RUN"):
+                    publisher.verify(repo, item, self.release(repo, "1.2.3"))
+                with self.assertRaisesRegex(ValueError, "invalid asset identity"):
+                    publisher.verify(repo, item, self.release("Filesystem-OFS", "1.2.3", stem=stem))
+                with self.assertRaisesRegex(ValueError, "disagrees with catalogue"):
+                    publisher.verify(repo, dict(item, id="infiltrator-filesystem-other"), release)
 
     def test_manual_only_pair_stays_below_native_release_floor(self):
         repo = "Filesystem-VMFS6"

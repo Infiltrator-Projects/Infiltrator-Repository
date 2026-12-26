@@ -92,7 +92,17 @@ def verify(repository: str, item: dict, raw: dict) -> dict:
     names = {asset["name"] for asset in assets}
     if len(names) != len(assets):
         raise ValueError(repository + ": duplicate assets")
-    run = (repository.lower() + "-" + version + "-native-installer.run"
+    # GitHub names the project, while the catalogue names the package.
+    # XFS5, Swap1, FOS and SysV-R4 each publish under a different stem.
+    stem = repository.lower()
+    if repository.startswith("Filesystem-"):
+        package = item.get("id", "infiltrator-" + stem)
+        if not isinstance(package, str) or not re.fullmatch(r"infiltrator-filesystem-[a-z0-9-]+", package):
+            raise ValueError(repository + ": invalid filesystem package id")
+        if "expected_package_regex" in item and not re.fullmatch(item["expected_package_regex"], package):
+            raise ValueError(repository + ": filesystem package id disagrees with catalogue")
+        stem = package.removeprefix("infiltrator-")
+    run = (stem + "-" + version + "-native-installer.run"
            if repository not in {"Defragmenter", "Calendar"} else
            ("Defragmenter" if repository == "Defragmenter" else "calendar") + "-" + version + "-local-folder.run")
     if run not in names:
@@ -116,7 +126,7 @@ def verify(repository: str, item: dict, raw: dict) -> dict:
         # download-origin and size checks above.
         required = {
             run,
-            "infiltrator-" + repository.lower() + "_" + version + "_amd64.deb",
+            package + "_" + version + "_amd64.deb",
         }
         if repository in OS_FILESYSTEMS and names not in (
             required,
