@@ -224,6 +224,37 @@ jobs:
           echo "GitHub Pages deployment failed on both the initial attempt and the artifact-visibility retry." >&2
           exit 1
 
+      - name: Verify published beta installer and package index
+        shell: bash
+        run: |
+          set -euo pipefail
+          base=https://infiltrator-projects.github.io/Infiltrator-Repository
+          index=dists/beta/main/binary-amd64/Packages
+          file=$(find public/pool/main -maxdepth 1 -name 'infiltratoros_*_amd64.deb' -printf '%f\n' | LC_ALL=C sort -V | tail -n 1)
+          test -n "$file"
+          expected="public/pool/main/$file"
+          version=$(dpkg-deb -f "$expected" Version)
+          test "$file" = "infiltratoros_${version}_amd64.deb"
+          digest=$(sha256sum "$expected" | cut -d' ' -f1)
+          awk -v RS='' -v version="$version" -v digest="$digest" -v file="$file" '
+            index("\n" $0 "\n", "\nPackage: infiltratoros\n") &&
+            index("\n" $0 "\n", "\nVersion: " version "\n") &&
+            index("\n" $0 "\n", "\nSHA256: " digest "\n") &&
+            index($0, "pool/main/" file) { hit++ }
+            END { exit hit != 1 }' "public/$index"
+          for attempt in $(seq 1 24); do
+            if curl -fsSL --max-time 30 "$base/$index.gz?build=$GITHUB_SHA" -o "$RUNNER_TEMP/beta.gz" &&
+               gzip -dc "$RUNNER_TEMP/beta.gz" | cmp -s - "public/$index" &&
+               curl -fsSL --max-time 45 "$base/pool/main/$file?build=$GITHUB_SHA" -o "$RUNNER_TEMP/upgrade.deb" &&
+               cmp -s "$RUNNER_TEMP/upgrade.deb" "$expected"; then
+              echo "Verified deployed beta index and $file with SHA-256 $digest"
+              exit 0
+            fi
+            sleep 5
+          done
+          echo "The beta package index or installer still differs from the verified build." >&2
+          exit 1
+
       - name: Verify published Software Centre typography
         run: |
           set -euo pipefail
