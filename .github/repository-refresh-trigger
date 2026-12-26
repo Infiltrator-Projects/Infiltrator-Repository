@@ -10,3 +10,7 @@ libraries 1.19.82 (canonical Common filesystem API)
 temporal-providers 54 independent releases (14 localized calendars at 1.0.1)
 
 fat12 0.1.22 (FAT12.so canonical Linux VFS bridge; publish after qualification)
+
+infiltrator-filesystem-bfs 1.1.1
+infiltrator-filesystem-hfs 1.0.24
+infiltrator-filesystem-minix3 1.0.24
