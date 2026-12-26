@@ -243,10 +243,21 @@ jobs:
             index($0, "pool/main/" file) { hit++ }
             END { exit hit != 1 }' "public/$index"
           for attempt in $(seq 1 24); do
-            if curl -fsSL --max-time 30 "$base/$index.gz?build=$GITHUB_SHA" -o "$RUNNER_TEMP/beta.gz" &&
+            if curl -fsSL --max-time 30 "$base/$index.gz?build=$GITHUB_RUN_ID-$GITHUB_RUN_ATTEMPT" -o "$RUNNER_TEMP/beta.gz" &&
                gzip -dc "$RUNNER_TEMP/beta.gz" | cmp -s - "public/$index" &&
-               curl -fsSL --max-time 45 "$base/pool/main/$file?build=$GITHUB_SHA" -o "$RUNNER_TEMP/upgrade.deb" &&
+               curl -fsSL --max-time 45 "$base/pool/main/$file?build=$GITHUB_RUN_ID-$GITHUB_RUN_ATTEMPT" -o "$RUNNER_TEMP/upgrade.deb" &&
                cmp -s "$RUNNER_TEMP/upgrade.deb" "$expected"; then
+              # Resolve the exact deployed index in isolation without changing the runner's APT state.
+              aptroot=$(mktemp -d "$RUNNER_TEMP/apt-policy.XXXXXXXX")
+              mkdir -p "$aptroot/lists/partial" "$aptroot/empty"
+              printf 'deb [arch=amd64] %s beta main\n' "$base" > "$aptroot/sources.list"
+              printf 'Package: infiltratoros\nStatus: install ok installed\nArchitecture: amd64\nVersion: 1.0.155\nDescription: Upgrade test\n\n' > "$aptroot/status"
+              gzip -dc "$RUNNER_TEMP/beta.gz" > "$aptroot/lists/infiltrator-projects.github.io_Infiltrator-Repository_dists_beta_main_binary-amd64_Packages"
+              LC_ALL=C apt-cache -o Dir::Etc::sourcelist="$aptroot/sources.list" -o Dir::Etc::sourceparts="$aptroot/empty" \
+                -o Dir::State::lists="$aptroot/lists" -o Dir::State::status="$aptroot/status" \
+                -o Dir::Cache::pkgcache="" -o Dir::Cache::srcpkgcache="" policy infiltratoros | tee "$aptroot/policy"
+              test "$(awk '/Installed:/ {print $2}' "$aptroot/policy")" = 1.0.155
+              test "$(awk '/Candidate:/ {print $2}' "$aptroot/policy")" = "$version"
               echo "Verified deployed beta index and $file with SHA-256 $digest"
               exit 0
             fi
