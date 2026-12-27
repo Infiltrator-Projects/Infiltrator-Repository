@@ -1308,22 +1308,22 @@
     "Filesystem-BeFS": {
       "assets": [
         {
-          "browser_download_url": "https://github.com/Infiltrator-Projects/Filesystem-BeFS/releases/download/v0.1.3/filesystem-befs-0.1.3-native-installer.run",
-          "digest": "sha256:d080f134d4f4d2540c3022ec491565d7cbe1eb058263c17305d68c853d60990b",
-          "name": "filesystem-befs-0.1.3-native-installer.run",
+          "browser_download_url": "https://github.com/Infiltrator-Projects/Filesystem-BeFS/releases/download/v0.2.0/filesystem-befs-0.2.0-native-installer.run",
+          "digest": "sha256:8a10e76a61df6e95f3744f5912ab1a6469f7849e4b802f7c213d2ab8df897ae4",
+          "name": "filesystem-befs-0.2.0-native-installer.run",
           "size": 1707
         },
         {
-          "browser_download_url": "https://github.com/Infiltrator-Projects/Filesystem-BeFS/releases/download/v0.1.3/infiltrator-filesystem-befs_0.1.3_amd64.deb",
-          "digest": "sha256:55ead40602cc812a750cc25a4aa9b66dd4cd3fefbd363b8e685e37d1ce65557b",
-          "name": "infiltrator-filesystem-befs_0.1.3_amd64.deb",
-          "size": 17226
+          "browser_download_url": "https://github.com/Infiltrator-Projects/Filesystem-BeFS/releases/download/v0.2.0/infiltrator-filesystem-befs_0.2.0_amd64.deb",
+          "digest": "sha256:a46e277790574f558840b495343a31269cf4bdaa25fede7fcdaadc9d1a4d279a",
+          "name": "infiltrator-filesystem-befs_0.2.0_amd64.deb",
+          "size": 27396
         }
       ],
       "draft": false,
       "prerelease": false,
-      "tag_name": "v0.1.3",
-      "target_commitish": "49eebbee9e4a32588d326509e317a4ad31e6bc3c"
+      "tag_name": "v0.2.0",
+      "target_commitish": "1637377dc8e21ba2dec9b773310c2f7a77c8382b"
     },
     "Filesystem-Btrfs": {
       "assets": [
@@ -1888,22 +1888,22 @@
     "Filesystem-ReiserFS": {
       "assets": [
         {
-          "browser_download_url": "https://github.com/Infiltrator-Projects/Filesystem-ReiserFS/releases/download/v0.1.2/filesystem-reiserfs-0.1.2-native-installer.run",
-          "digest": "sha256:9fbf6559b305a6ce5669879c5f48caee36c621dabf24b0b64752b83052e3c984",
-          "name": "filesystem-reiserfs-0.1.2-native-installer.run",
+          "browser_download_url": "https://github.com/Infiltrator-Projects/Filesystem-ReiserFS/releases/download/v0.2.0/filesystem-reiserfs-0.2.0-native-installer.run",
+          "digest": "sha256:e879f1d6f7df01367e25c8797375ee8b4772eceab6736e2d9ab71c55b71a6bb8",
+          "name": "filesystem-reiserfs-0.2.0-native-installer.run",
           "size": 1715
         },
         {
-          "browser_download_url": "https://github.com/Infiltrator-Projects/Filesystem-ReiserFS/releases/download/v0.1.2/infiltrator-filesystem-reiserfs_0.1.2_amd64.deb",
-          "digest": "sha256:3fa49366797705d9d5dcec875cd6ccedb827e633f04fe752111b8b9cab71f54d",
-          "name": "infiltrator-filesystem-reiserfs_0.1.2_amd64.deb",
-          "size": 16848
+          "browser_download_url": "https://github.com/Infiltrator-Projects/Filesystem-ReiserFS/releases/download/v0.2.0/infiltrator-filesystem-reiserfs_0.2.0_amd64.deb",
+          "digest": "sha256:dc4f6b7fc17421c46c0e9a3b7104e971f4a08cc4ce3263d7bec2a89697f139b4",
+          "name": "infiltrator-filesystem-reiserfs_0.2.0_amd64.deb",
+          "size": 28672
         }
       ],
       "draft": false,
       "prerelease": false,
-      "tag_name": "v0.1.2",
-      "target_commitish": "56a29aee5e258599946d37c7b491ca451c0fdb83"
+      "tag_name": "v0.2.0",
+      "target_commitish": "71662a832fc689cebfd3f047db815aeced1f949d"
     },
     "Filesystem-SFS": {
       "assets": [
