@@ -135,6 +135,7 @@ jobs:
           python3 tests/test_slicer_publication.py --published public
 
           python3 tests/test_product_naming.py --published public
+          python3 tests/test_filesystem_modules.py public
 
           # Every published catalogue entry must be present in APT, regardless
           # of whether the application package carries custom artwork.

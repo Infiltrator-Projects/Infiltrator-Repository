@@ -7,6 +7,7 @@ on:
     branches: [main]
     paths:
       - 'catalogue/apps-source.json'
+      - '.github/repository-refresh-trigger'
       - 'scripts/publish-native-installers.py'
       - '.github/workflows/native-os-catalogue.yml'
   repository_dispatch:
