@@ -1348,22 +1348,22 @@
     "Filesystem-CPM": {
       "assets": [
         {
-          "browser_download_url": "https://github.com/Infiltrator-Projects/Filesystem-CPM/releases/download/v1.0.3/filesystem-cpm-1.0.3-native-installer.run",
-          "digest": "sha256:99d1aa4e6d887cfa0747476aa429e4e6ea6fa3d9ad33c08f4c5abdab2cb9827e",
-          "name": "filesystem-cpm-1.0.3-native-installer.run",
+          "browser_download_url": "https://github.com/Infiltrator-Projects/Filesystem-CPM/releases/download/v1.0.4/filesystem-cpm-1.0.4-native-installer.run",
+          "digest": "sha256:45a4d5bad450b26ee2618e36c32d4c38572bae3097f75c611538069393d9db6d",
+          "name": "filesystem-cpm-1.0.4-native-installer.run",
           "size": 1705
         },
         {
-          "browser_download_url": "https://github.com/Infiltrator-Projects/Filesystem-CPM/releases/download/v1.0.3/infiltrator-filesystem-cpm_1.0.3_amd64.deb",
-          "digest": "sha256:60222b0beb991e49cbfc17706b928954b792772ca2c9c8c756b404327924248c",
-          "name": "infiltrator-filesystem-cpm_1.0.3_amd64.deb",
-          "size": 37524
+          "browser_download_url": "https://github.com/Infiltrator-Projects/Filesystem-CPM/releases/download/v1.0.4/infiltrator-filesystem-cpm_1.0.4_amd64.deb",
+          "digest": "sha256:9be9db52cad20ce94aae8a0636b1ee3a27099cece818027530397e791432f8c1",
+          "name": "infiltrator-filesystem-cpm_1.0.4_amd64.deb",
+          "size": 39238
         }
       ],
       "draft": false,
       "prerelease": false,
-      "tag_name": "v1.0.3",
-      "target_commitish": "c8970c52319154f86f3d5182cdce040569fc0cba"
+      "tag_name": "v1.0.4",
+      "target_commitish": "a3aeb7bbb12422bd48254947649a45395de54598"
     },
     "Filesystem-EFS": {
       "assets": [
@@ -1748,22 +1748,22 @@
     "Filesystem-NTFS": {
       "assets": [
         {
-          "browser_download_url": "https://github.com/Infiltrator-Projects/Filesystem-NTFS/releases/download/v1.0.38/filesystem-ntfs-1.0.38-native-installer.run",
-          "digest": "sha256:05255ac9bef17385891023affe3eab7e2adb52651658c0a5f29f46bd3333f336",
-          "name": "filesystem-ntfs-1.0.38-native-installer.run",
+          "browser_download_url": "https://github.com/Infiltrator-Projects/Filesystem-NTFS/releases/download/v1.0.39/filesystem-ntfs-1.0.39-native-installer.run",
+          "digest": "sha256:48d8044712f5d3049cb9a95f905d04d3b4d0786f4f6ccc21a4db8ad123293b0b",
+          "name": "filesystem-ntfs-1.0.39-native-installer.run",
           "size": 1197
         },
         {
-          "browser_download_url": "https://github.com/Infiltrator-Projects/Filesystem-NTFS/releases/download/v1.0.38/infiltrator-filesystem-ntfs_1.0.38_amd64.deb",
-          "digest": "sha256:08673692a3f6d1111b571f94cf02308cd1dc8d537d5b09c6ac20729e143e7bf9",
-          "name": "infiltrator-filesystem-ntfs_1.0.38_amd64.deb",
-          "size": 125158
+          "browser_download_url": "https://github.com/Infiltrator-Projects/Filesystem-NTFS/releases/download/v1.0.39/infiltrator-filesystem-ntfs_1.0.39_amd64.deb",
+          "digest": "sha256:4d5960060a13074e7f8a167eb2ef7c75a6b26f7a52bddc72cd63de41d026e9cb",
+          "name": "infiltrator-filesystem-ntfs_1.0.39_amd64.deb",
+          "size": 127594
         }
       ],
       "draft": false,
       "prerelease": false,
-      "tag_name": "v1.0.38",
-      "target_commitish": "a94dee17437fb1a85c2caeead52e28d33942f9f4"
+      "tag_name": "v1.0.39",
+      "target_commitish": "1810c36d59652bbcff0b05b8e95abacf5fc6647c"
     },
     "Filesystem-OCFS2": {
       "assets": [
