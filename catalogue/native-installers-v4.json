@@ -1828,22 +1828,22 @@
     "Filesystem-PFS3": {
       "assets": [
         {
-          "browser_download_url": "https://github.com/Infiltrator-Projects/Filesystem-PFS3/releases/download/v1.0.26/filesystem-pfs3-1.0.26-native-installer.run",
-          "digest": "sha256:fc88ef3576a89d82faced1f14ce676f23bf78fb7029240c5affa739ee7f8cba0",
-          "name": "filesystem-pfs3-1.0.26-native-installer.run",
+          "browser_download_url": "https://github.com/Infiltrator-Projects/Filesystem-PFS3/releases/download/v1.1.0/filesystem-pfs3-1.1.0-native-installer.run",
+          "digest": "sha256:2902008b51d4064effd2779f2b056679eb04bd9689bc59b5a60d6d4f57e015f5",
+          "name": "filesystem-pfs3-1.1.0-native-installer.run",
           "size": 1144
         },
         {
-          "browser_download_url": "https://github.com/Infiltrator-Projects/Filesystem-PFS3/releases/download/v1.0.26/infiltrator-filesystem-pfs3_1.0.26_amd64.deb",
-          "digest": "sha256:d21a2782163941245dfc70979e77f3f1769093dd7bce63cff1e1feac30aef791",
-          "name": "infiltrator-filesystem-pfs3_1.0.26_amd64.deb",
-          "size": 20286
+          "browser_download_url": "https://github.com/Infiltrator-Projects/Filesystem-PFS3/releases/download/v1.1.0/infiltrator-filesystem-pfs3_1.1.0_amd64.deb",
+          "digest": "sha256:c239fc57d2543b12a1e5dc4818da49c0eb24fe8ee92654916689ebc2f0d3cf98",
+          "name": "infiltrator-filesystem-pfs3_1.1.0_amd64.deb",
+          "size": 29490
         }
       ],
       "draft": false,
       "prerelease": false,
-      "tag_name": "v1.0.26",
-      "target_commitish": "ec85f188e671bfda720c6b6fe7915856cf413329"
+      "tag_name": "v1.1.0",
+      "target_commitish": "86e55deffc86da90b5e68b4a9465f139a864735d"
     },
     "Filesystem-QNX4": {
       "assets": [
