@@ -418,7 +418,7 @@
     "icon": "filesystem",
     "expected_package_regex": "^infiltrator\\-filesystem\\-efs$",
     "expected_architecture": "amd64",
-    "minimum_version": "0.1.15"
+    "minimum_version": "0.1.18"
   },
   {
     "id": "infiltrator-filesystem-swap",
@@ -824,7 +824,7 @@
     "deb_regex": "^infiltrator\\-calendar\\-islamic\\-umalqura_[^_]+_amd64\\.deb$",
     "expected_package_regex": "^infiltrator\\-calendar\\-islamic\\-umalqura$",
     "expected_architecture": "amd64",
-    "minimum_version": "1.0.0",
+    "minimum_version": "1.0.14",
     "icon": "calendar"
   },
   {
@@ -1453,14 +1453,14 @@
   },
   {
     "id": "infiltrator-filesystem-vmfs6",
-    "name": "VMFS6 documentation",
+    "name": "VMFS6",
     "repo": "Filesystem-VMFS6",
     "category": "Filesystems",
-    "description": "Technical reference PDF for VMFS6. This package provides documentation only. The offline reader is under development.",
+    "description": "Offline single-extent VMFS6 reader and manual. Hosted overwrites are restricted to allocated, unshared direct blocks on exclusive offline images. Verified on synthetic images only.",
     "deb_regex": "^infiltrator\\-filesystem\\-vmfs6_[^_]+_amd64\\.deb$",
     "icon": "filesystem",
     "expected_package_regex": "^infiltrator\\-filesystem\\-vmfs6$",
     "expected_architecture": "amd64",
-    "minimum_version": "0.0.1"
+    "minimum_version": "0.1.0"
   }
 ]

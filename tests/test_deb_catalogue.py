@@ -25,14 +25,16 @@ def entry(number):
 
 
 class CatalogueCoverage(unittest.TestCase):
-    def test_vmfs6_manual_is_required_in_apt_and_separate_from_runtime_builds(self):
+    def test_vmfs6_runtime_required_in_apt_and_full_catalogue(self):
         catalogue = ROOT / "catalogue/apps-source.json"
         item, = [x for x in json.loads(catalogue.read_text()) if x["repo"] == "Filesystem-VMFS6"]
         self.assertEqual(item["id"], "infiltrator-filesystem-vmfs6")
-        self.assertEqual(item["minimum_version"], "0.0.1")
+        self.assertEqual(item["minimum_version"], "0.1.0")
+        self.assertGreaterEqual(tuple(map(int, item["minimum_version"].split("."))), (0, 1, 0))
         self.assertFalse(item.get("optional_until_release"))
-        self.assertIn("documentation", item["name"].lower())
-        self.assertRegex("infiltrator-filesystem-vmfs6_0.0.1_amd64.deb", item["deb_regex"])
+        self.assertEqual(item["name"], "VMFS6")
+        self.assertIn("offline", item["description"].lower())
+        self.assertRegex("infiltrator-filesystem-vmfs6_0.1.0_amd64.deb", item["deb_regex"])
         self.assertNotIn(item["repo"], publisher.discover(catalogue))
 
     def test_inventory_fetches_next_page_when_first_is_full(self):
@@ -64,6 +66,7 @@ class CatalogueCoverage(unittest.TestCase):
         item = exfat[0]
         self.assertEqual(item["id"], "infiltrator-filesystem-exfat")
         self.assertEqual(item["minimum_version"], "0.1.0")
+        self.assertGreaterEqual(tuple(map(int, item["minimum_version"].split("."))), (0, 1, 0))
         errors = []
         regex = coverage.compile_regex(item["deb_regex"], "exFAT", errors)
         coverage.validate_assets(coverage.ORG, item["repo"],
