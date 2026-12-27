@@ -29,3 +29,5 @@ infiltrator-filesystem-bfs 1.1.3
 infiltrator-filesystem-cpm 1.0.3
 infiltrator-filesystem-udf 0.2.0
 infiltrator-filesystem-qnx4 0.1.15
+infiltrator-filesystem-sfs 1.1.0
+infiltrator-filesystem-sfs2 0.2.0
