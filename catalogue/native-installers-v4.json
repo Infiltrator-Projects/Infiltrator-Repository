@@ -1848,22 +1848,22 @@
     "Filesystem-QNX4": {
       "assets": [
         {
-          "browser_download_url": "https://github.com/Infiltrator-Projects/Filesystem-QNX4/releases/download/v0.1.14/filesystem-qnx4-0.1.14-native-installer.run",
-          "digest": "sha256:06cd0e07d733d5d5c9d916c738b5e384ff3b5497ac038e0fc73b7c528109f755",
-          "name": "filesystem-qnx4-0.1.14-native-installer.run",
+          "browser_download_url": "https://github.com/Infiltrator-Projects/Filesystem-QNX4/releases/download/v0.1.15/filesystem-qnx4-0.1.15-native-installer.run",
+          "digest": "sha256:1bd840340b26ff086e30c207f19fa95b72985406665cbc50bb28b7459441fee4",
+          "name": "filesystem-qnx4-0.1.15-native-installer.run",
           "size": 1709
         },
         {
-          "browser_download_url": "https://github.com/Infiltrator-Projects/Filesystem-QNX4/releases/download/v0.1.14/infiltrator-filesystem-qnx4_0.1.14_amd64.deb",
-          "digest": "sha256:88b30a4b9284c8fe12046327f0fc4f7698f58192a10cb986796facf53959a8f0",
-          "name": "infiltrator-filesystem-qnx4_0.1.14_amd64.deb",
-          "size": 34054
+          "browser_download_url": "https://github.com/Infiltrator-Projects/Filesystem-QNX4/releases/download/v0.1.15/infiltrator-filesystem-qnx4_0.1.15_amd64.deb",
+          "digest": "sha256:956cf1a2ab522a04d85772e45b0d8395c18f9468565292a71e82f9685dec688c",
+          "name": "infiltrator-filesystem-qnx4_0.1.15_amd64.deb",
+          "size": 34432
         }
       ],
       "draft": false,
       "prerelease": false,
-      "tag_name": "v0.1.14",
-      "target_commitish": "52b24f7a7aa7016cf674771940736da2813f0b6b"
+      "tag_name": "v0.1.15",
+      "target_commitish": "556746b4d8184ff64f6133e4ba21c7836007e47b"
     },
     "Filesystem-QNX6": {
       "assets": [
