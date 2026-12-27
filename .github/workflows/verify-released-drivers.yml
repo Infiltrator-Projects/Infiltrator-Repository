@@ -1,0 +1,45 @@
+name: Verify released filesystem modules with both loaders
+on:
+  push:
+    branches: [verify-released-drivers]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  qualify:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          persist-credentials: false
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          repository: Infiltrator-Projects/Boot
+          ref: db4f8a421fd27eb6eaabf0be71d0e736b097d969
+          path: loader
+          persist-credentials: false
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          repository: Infiltrator-Projects/Libraries
+          ref: 7144c0112fef8938c61a75549ba0ca692bb97206
+          path: common
+          persist-credentials: false
+      - name: Compile only the two test programs
+        run: |
+          cc -std=c11 -O2 -Wall -Wextra -Werror -Icommon/include tests/hosted-driver.c -ldl -o hosted
+          cc -std=c11 -O2 -Wall -Wextra -Werror -Icommon/include -fno-tree-loop-distribute-patterns \
+            loader/tests/common_v2_media_test.c loader/src/core/common_v2_elf.c \
+            loader/src/core/common_v2_module.c loader/src/core/common_v2_memory.c -o boot-reader
+      - name: Check the same release binaries with Linux and BOOT
+        run: python3 tests/verify_released_drivers.py
+      - name: Read independent images through the released providers
+        run: |
+          sudo apt-get -o Dir::Etc::sourcelist=/etc/apt/sources.list.d/ubuntu.sources -o Dir::Etc::sourceparts=- -o Acquire::Retries=3 update
+          sudo apt-get -o Dir::Etc::sourcelist=/etc/apt/sources.list.d/ubuntu.sources -o Dir::Etc::sourceparts=- -o Acquire::Retries=3 install -y --no-install-recommends e2fsprogs ntfs-3g dosfstools mtools btrfs-progs xfsprogs
+          export COMMON_INCLUDE_DIR="$PWD/common/include"
+          export EXT4_FIRMWARE="$PWD/modules/ext4.so" NTFS_FIRMWARE="$PWD/modules/ntfs.so"
+          bash loader/tests/common-v2-real-media.sh
+          for id in ext2 ext3 btrfs fat12 fat16 fat32 xfs; do
+            bash loader/tests/common-v2-provider-media.sh ./boot-reader "modules/$id.so" "$id"
+          done
