@@ -18,3 +18,13 @@ infiltratoros 1.0.165
 infiltrator-filesystem-vmfs6 0.0.1 (documentation)
 infiltratoros 1.0.168 (standalone Btrfs 1.0.22)
 infiltrator-filesystem-btrfs 1.0.23
+infiltrator-filesystem-sysv 1.0.3
+infiltrator-filesystem-fat32 0.1.30
+infiltrator-filesystem-hfs 1.0.29
+infiltrator-filesystem-omfs 0.2.0
+infiltrator-filesystem-hfsplus 1.0.64
+infiltrator-filesystem-ext4 1.0.33
+infiltrator-filesystem-xfs 1.0.26
+infiltrator-filesystem-bfs 1.1.3
+infiltrator-filesystem-cpm 1.0.3
+infiltrator-filesystem-udf 0.2.0
