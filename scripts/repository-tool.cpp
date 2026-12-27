@@ -1,10 +1,11 @@
 // Portable C++17 entry point for repository release automation.
 //
-// The tool deliberately uses the distribution's curl, jq, dpkg-deb and
+// The tool deliberately uses the distribution's curl, dpkg-deb and
 // sha256sum helpers rather than embedding an HTTP, Debian or OpenPGP stack.
 // This keeps the executable small and makes it usable on GitHub's Ubuntu
 // runners as well as ordinary Debian-based development systems.
 #include "apt-index-history.hpp"
+#include "record.hpp"
 #include <ctime>
 #include <algorithm>
 #include <cstdlib>
@@ -163,24 +164,56 @@ static std::string json_escape(const std::string& value) {
     return common_escape(value, infiltratr_escape_json);
   }
 
-  static std::string tsv_unescape(const std::string& value) {
-    std::string result;
-    result.reserve(value.size());
-    for (size_t i = 0; i < value.size(); ++i) {
-      if (value[i] != '\\' || i + 1 >= value.size()) {
-        result += value[i];
-        continue;
-      }
-      switch (value[++i]) {
-        case 't': result += '\t'; break;
-        case 'n': result += '\n'; break;
-        case 'r': result += '\r'; break;
-        case '\\': result += '\\'; break;
-        default: result += value[i]; break;
-      }
+// Access the original fields directly, preserving literal backslashes and UTF-8.
+using Record = records::Value;
+static std::string optional_text(const Record& row, const std::string& key,
+                                 const std::string& fallback = {}) {
+    const auto it = row.fields.find(key);
+    if (it == row.fields.end() || it->second.type == Record::Null) return fallback;
+    const auto& text = it->second.text();
+    records::require(text.find('\0') == std::string::npos, "Invalid text in " + key);
+    return text;
+}
+
+static bool flag_set(const Record& row, const std::string& key) {
+    auto it = row.fields.find(key);
+    return it != row.fields.end() && it->second.type != Record::Null && it->second.flag();
+}
+
+static std::string asset_number(const Record& asset) {
+    const auto it = asset.fields.find("id");
+    if (it == asset.fields.end() || it->second.type == Record::Null) return {};
+    return std::to_string(it->second.count());
+}
+
+static std::string published_at(const Record& release) {
+    return optional_text(release, "published_at", optional_text(release, "created_at"));
+}
+
+static std::vector<const Record*> eligible_releases(const Record& list) {
+    std::vector<const Record*> selected;
+    for (const auto& item : list.array()) {
+        records::require(item.type == Record::Object, "Expected a release object");
+        if (!flag_set(item, "draft") && !flag_set(item, "prerelease"))
+            selected.push_back(&item);
     }
-    return result;
-  }
+    std::stable_sort(selected.begin(), selected.end(), [](const Record* a, const Record* b) {
+        return published_at(*a) < published_at(*b);
+    });
+    std::reverse(selected.begin(), selected.end());
+    if (selected.size() > 5) selected.resize(5);
+    return selected;
+}
+
+static const Record* single_asset(const Record& assets, const std::regex& pattern) {
+    const Record* found = nullptr;
+    for (const auto& item : assets.array()) {
+        if (!std::regex_search(item.at("name").line(), pattern)) continue;
+        if (found) return nullptr;
+        found = &item;
+    }
+    return found;
+}
 
   static std::string deb_field(const fs::path& file, const std::string& field, bool optional = false) {
     PrivateDirectory temporary("repository-deb-field");
@@ -320,27 +353,12 @@ static void fetch_public_intune_export(const fs::path& root) {
     return;
   }
 
-  const fs::path values = root / ".intune-public-values";
-  const std::string jq =
-      "jq -er '[.package,.version,.filename,.sha256] | @tsv' " +
-      quote(manifest.string()) + " > " + quote(values.string());
-  if (run(jq)) {
-    fs::remove(manifest);
-    fs::remove(values);
-    throw std::runtime_error("Intune public export manifest is malformed");
-  }
-
-  std::istringstream line(read(values));
-  std::vector<std::string> v(4);
-  for (auto& value : v) std::getline(line, value, '\t');
-  for (auto& value : v) value = tsv_unescape(value);
+  const auto entry = records::load(manifest.string());
   fs::remove(manifest);
-  fs::remove(values);
-
-  const auto& manifest_package = v[0];
-  const auto& version = v[1];
-  const auto& filename = v[2];
-  auto expected = v[3];
+  const auto& manifest_package = entry.at("package").line();
+  const auto& version = entry.at("version").line();
+  const auto& filename = entry.at("filename").line();
+  auto expected = entry.at("sha256").line();
   std::transform(expected.begin(), expected.end(), expected.begin(),
                  [](unsigned char c) { return static_cast<char>(std::tolower(c)); });
 
@@ -448,17 +466,22 @@ static int sync_intune(const fs::path& root) {
   if (run("curl -fsSL --retry 5 " + github_headers() + " " + quote(api) +
           " -o " + quote(json.string())))
     throw std::runtime_error("unable to read Intune release");
-  const fs::path values = root / ".intune-values";
-  const std::string jq =
-      "jq -er 'select((.draft|not) and (.prerelease|not)) | .tag_name as $tag | "
-      "(.assets[] | select(.name == (\"intune-zabbix-bridge_\" + ($tag|ltrimstr(\"v\")) + \"_all.deb\"))) | "
-      "[$tag, .browser_download_url, .digest, (.id|tostring)] | @tsv' " +
-      quote(json.string()) + " > " + quote(values.string());
-  if (run(jq)) throw std::runtime_error("jq failed while reading Intune release");
-  std::istringstream line(read(values));
-  std::string tag, url, digest_value, asset_id;
-  line >> tag >> url >> digest_value >> asset_id;
-  fs::remove(json); fs::remove(values);
+  const auto release = records::load(json.string());
+  fs::remove(json);
+  if (flag_set(release, "draft") || flag_set(release, "prerelease"))
+    throw std::runtime_error("Intune release is not published");
+  const auto& tag = release.at("tag_name").line();
+  const std::string wanted = package + "_" + (tag.front() == 'v' ? tag.substr(1) : tag) + "_all.deb";
+  const Record* selected = nullptr;
+  for (const auto& candidate : release.at("assets").array()) {
+    if (candidate.at("name").line() != wanted) continue;
+    if (selected) throw std::runtime_error("Ambiguous Intune release");
+    selected = &candidate;
+  }
+  if (!selected) throw std::runtime_error("Intune release has no matching DEB");
+  const auto& url = selected->at("browser_download_url").line();
+  const auto& digest_value = selected->at("digest").line();
+  const auto asset_id = asset_number(*selected);
   if (tag.rfind("v", 0) != 0 || url.empty() ||
       digest_value.rfind("sha256:", 0) != 0)
     throw std::runtime_error("latest Intune release has no valid DEB asset");
@@ -591,25 +614,16 @@ static int sync_intune(const fs::path& root) {
      * enforcing the latest-release contract. Read each release's assets endpoint
      * before deciding whether the release contains the one primary DEB required by repository policy.
      */
-    const auto releases_query =
-      "jq -r '[.[] | select((.draft|not) and (.prerelease|not))] | "
-      "sort_by(.published_at // .created_at // \"\") | reverse | .[:5][] | "
-      "[.id,.tag_name,.html_url,(.published_at // .created_at // \"\"),.assets_url] | @tsv' " +
-      quote(json.string());
-    std::istringstream release_lines(command_output(releases_query));
-
+    const auto releases = records::load(json.string());
+    const std::regex deb_pattern(rx_text);
     std::vector<Package> packages;
-    std::string release_line;
     std::size_t release_index = 0U;
-    while (std::getline(release_lines, release_line)) {
-      std::istringstream release_fields(release_line);
-      std::string release_id, release_tag, release_url, published, assets_url;
-      std::getline(release_fields, release_id, '\t');
-      std::getline(release_fields, release_tag, '\t');
-      std::getline(release_fields, release_url, '\t');
-      std::getline(release_fields, published, '\t');
-      std::getline(release_fields, assets_url, '\t');
-
+    for (const auto* release : eligible_releases(releases)) {
+      const auto release_id = std::to_string(release->at("id").count());
+      const auto& release_tag = release->at("tag_name").line();
+      const auto release_url = optional_text(*release, "html_url");
+      const auto published = published_at(*release);
+      const auto& assets_url = release->at("assets_url").line();
       if (release_id.empty() || release_tag.empty() || assets_url.empty())
         throw std::runtime_error(repo + ": release metadata is incomplete");
 
@@ -629,13 +643,10 @@ static int sync_intune(const fs::path& root) {
         throw std::runtime_error("unable to read release assets for " + repo);
       }
 
-      const std::string count_command =
-          "jq -r --arg rx " + quote(rx_text) +
-          " '[.[] | select(.name|test($rx))] | length' " +
-          quote(assets_json.string());
-      const std::string count = trim_eol(command_output(count_command));
-      if (count != "1") {
-        fs::remove(assets_json);
+      const auto assets = records::load(assets_json.string());
+      fs::remove(assets_json);
+      const auto* asset = single_asset(assets, deb_pattern);
+      if (!asset) {
         if (release_index == 0U) {
           fs::remove(json);
           throw std::runtime_error(
@@ -645,28 +656,16 @@ static int sync_intune(const fs::path& root) {
         continue;
       }
 
-      const std::string asset_query =
-          "jq -r --arg rx " + quote(rx_text) +
-          " '[.[] | select(.name|test($rx))][0] | "
-          "[.name,.browser_download_url,(.digest // \"\"),(.size // 0),(.id // \"\")] | @tsv' " +
-          quote(assets_json.string());
-      std::istringstream fields(command_output(asset_query));
-      fs::remove(assets_json);
-
       Package p;
       p.release_tag = release_tag;
       p.release_url = release_url;
       p.published = published;
-      std::string url, size, asset_id;
-      std::getline(fields, p.asset, '\t');
-      std::getline(fields, url, '\t');
-      std::getline(fields, p.sha, '\t');
-      std::getline(fields, size, '\t');
-      std::getline(fields, asset_id, '\t');
-      // jq emits a trailing newline after the final TSV field. Without
-      // trimming it, a valid numeric GitHub asset id silently fails the
-      // decimal-only fallback check and the REST route is never attempted.
-      asset_id = trim_eol(asset_id);
+      p.asset = asset->at("name").line();
+      if (p.asset == "." || p.asset == ".." || p.asset.find_first_of("/\\") != std::string::npos)
+        throw std::runtime_error(repo + ": invalid asset filename");
+      const auto& url = asset->at("browser_download_url").line();
+      p.sha = optional_text(*asset, "digest");
+      const auto asset_id = asset_number(*asset);
 
       if (p.asset.empty() || url.empty() ||
           p.sha.rfind("sha256:", 0) != 0 || p.sha.size() != 71)
@@ -894,20 +893,23 @@ static void retain_index_history(const fs::path& current, std::string previous_b
       fs::copy_file(calendar_preference, public_dir / "infiltrator-calendar.pref");
     write(public_dir / ".nojekyll", "");
 
-    const auto source = command_output("jq -r '.[] | [.id,.name,.repo,.category,.description,(.deb_regex // \"\"),(.local_deb_glob // \"\"),(.owner // \"Infiltrator-Projects\"),(.icon // \"\"),(.version_regex // \"\"),(.expected_package_regex // \"\"),(.expected_architecture // \"\"),(.optional_until_release // false),(.minimum_version // \"\")] | @tsv' " + quote((root / "catalogue/apps-source.json").string()));
-    std::istringstream app_lines(source);
+    const auto source = records::load((root / "catalogue/apps-source.json").string());
     std::vector<std::string> catalogue_items;
     size_t package_version_count = 0;
-    std::string line;
-    while (std::getline(app_lines, line)) {
-      std::istringstream f(line); std::vector<std::string> v(14);
-      for (auto& value : v) std::getline(f, value, '\t');
-      const auto& id=v[0]; const auto& name=v[1]; const auto& repo=v[2]; const auto& category=v[3];
-      for (auto& value : v) value = tsv_unescape(value);
-      const auto& description=v[4]; const auto& regex_text=v[5]; const auto& local_glob=v[6]; const auto& owner=v[7];
-      const auto& version_regex=v[9]; const auto& expected_package_regex=v[10]; const auto& expected_architecture=v[11];
-      const bool optional_until_release = v[12] == "true";
-      const auto& minimum_version = v[13];
+    for (const auto& app : source.array()) {
+      const auto& id = app.at("id").line();
+      const auto& name = app.at("name").line();
+      const auto& repo = app.at("repo").line();
+      const auto& category = app.at("category").line();
+      const auto& description = app.at("description").text();
+      const auto regex_text = optional_text(app, "deb_regex");
+      const auto local_glob = optional_text(app, "local_deb_glob");
+      const auto owner = optional_text(app, "owner", "Infiltrator-Projects");
+      const auto version_regex = optional_text(app, "version_regex");
+      const auto expected_package_regex = optional_text(app, "expected_package_regex");
+      const auto expected_architecture = optional_text(app, "expected_architecture");
+      const auto optional_until_release = flag_set(app, "optional_until_release");
+      const auto minimum_version = optional_text(app, "minimum_version");
       if (expected_package_regex.empty() || expected_architecture.empty())
         throw std::runtime_error(name + ": expected package identity is not configured");
       std::vector<Package> packages;
@@ -940,7 +942,7 @@ static void retain_index_history(const fs::path& current, std::string previous_b
       auto latest = metadata_json(packages.front(), id, name, repo, owner, category, description);
       latest.pop_back();
       const auto icon_url = publish_package_icon(root, public_dir, id, packages.front().path);
-      latest += ",\"icon\":\"" + json_escape(v[8]) + "\"";
+      latest += ",\"icon\":\"" + json_escape(optional_text(app, "icon")) + "\"";
       if (!icon_url.empty()) {
         latest += ",\"icon_url\":\"" + json_escape(icon_url) + "\"";
         latest += ",\"icon_sha256\":\"" +
@@ -954,38 +956,32 @@ static void retain_index_history(const fs::path& current, std::string previous_b
     // should not appear as duplicate Software Centre application cards.  Each
     // supplemental package is independently release-discovered, digest-verified
     // and Debian-metadata-verified, then copied into the same multiversion pool.
-    const auto supplemental_source = command_output(
-      "jq -r '.[] as $app | ($app.supplemental_packages // [])[] | "
-      "[$app.repo,($app.owner // \"Infiltrator-Projects\"),.deb_regex,"
-      ".expected_package_regex,.expected_architecture,(.version_regex // \"\")] | @tsv' " +
-      quote((root / "catalogue/apps-source.json").string()));
-    std::istringstream supplemental_lines(supplemental_source);
-    while (std::getline(supplemental_lines, line)) {
-      std::istringstream f(line);
-      std::vector<std::string> v(6);
-      for (auto& value : v) std::getline(f, value, '\t');
-      for (auto& value : v) value = tsv_unescape(value);
-      const auto& repo_name = v[0];
-      const auto& owner = v[1];
-      const auto& regex_text = v[2];
-      const auto& expected_package_regex = v[3];
-      const auto& expected_architecture = v[4];
-      const auto& version_regex = v[5];
-      if (repo_name.empty() || regex_text.empty() || expected_package_regex.empty() ||
-          expected_architecture.empty())
-        throw std::runtime_error("supplemental package identity is incomplete");
-      auto packages = remote_packages(root, owner, repo_name, regex_text,
-                                      expected_package_regex, expected_architecture,
-                                      version_regex);
-      if (packages.size() > 5) packages.resize(5);
-      for (auto& package : packages) {
-        const auto target = public_dir / "pool" / "main" / package.asset;
-        if (package.path != target)
-          fs::copy_file(package.path, target, fs::copy_options::overwrite_existing);
-        package.path = target;
-        package.sha = digest(target);
+    for (const auto& app : source.array()) {
+      auto extra = app.fields.find("supplemental_packages");
+      if (extra == app.fields.end() || extra->second.type == Record::Null) continue;
+      const auto& repo_name = app.at("repo").line();
+      const auto owner = optional_text(app, "owner", "Infiltrator-Projects");
+      for (const auto& item : extra->second.array()) {
+        const auto& regex_text = item.at("deb_regex").line();
+        const auto& expected_package_regex = item.at("expected_package_regex").line();
+        const auto& expected_architecture = item.at("expected_architecture").line();
+        const auto version_regex = optional_text(item, "version_regex");
+        if (repo_name.empty() || regex_text.empty() || expected_package_regex.empty() ||
+            expected_architecture.empty())
+          throw std::runtime_error("supplemental package identity is incomplete");
+        auto packages = remote_packages(root, owner, repo_name, regex_text,
+                                        expected_package_regex, expected_architecture,
+                                        version_regex);
+        if (packages.size() > 5) packages.resize(5);
+        for (auto& package : packages) {
+          const auto target = public_dir / "pool" / "main" / package.asset;
+          if (package.path != target)
+            fs::copy_file(package.path, target, fs::copy_options::overwrite_existing);
+          package.path = target;
+          package.sha = digest(target);
+        }
+        package_version_count += packages.size();
       }
-      package_version_count += packages.size();
     }
 
     std::ostringstream apps; apps << "[\n";
@@ -1056,6 +1052,31 @@ static void retain_index_history(const fs::path& current, std::string previous_b
   }
 int main(int argc, char** argv) {
   try {
+    if (argc == 5 && std::string(argv[1]) == "app-field") {
+      const auto catalogue = records::load(argv[2]);
+      const Record* result = nullptr;
+      for (const auto& row : catalogue.array()) {
+        if (row.at("id").line() != argv[3]) continue;
+        if (result) throw std::runtime_error("Duplicate application id");
+        result = &row;
+      }
+      if (!result) throw std::runtime_error("Application not found");
+      std::cout << result->at(argv[4]).line() << '\n';
+      return 0;
+    }
+    if (argc == 3 && std::string(argv[1]) == "package-names") {
+      const auto catalogue = records::load(argv[2]);
+      records::require(!catalogue.array().empty(), "Empty catalogue");
+      for (const auto& row : catalogue.array()) std::cout << row.at("package").line() << '\n';
+      return 0;
+    }
+    if (argc == 3 && std::string(argv[1]) == "release-count") {
+      const auto snapshot = records::load(argv[2]);
+      const auto& releases = snapshot.at("releases");
+      records::require(releases.type == Record::Object, "Invalid release map");
+      std::cout << releases.fields.size() << '\n';
+      return 0;
+    }
     if (argc >= 2 && std::string(argv[1]) == "validate-deb") {
       if (argc != 6 && argc != 8) {
         std::cerr << "usage: repository-tool validate-deb FILE RELEASE_TAG PACKAGE_REGEX ARCHITECTURE [ASSET VERSION_REGEX]\n";
@@ -1070,7 +1091,7 @@ int main(int argc, char** argv) {
     std::string previous_repository;
     if (argc == 4 && std::string(argv[1]) == "publish" && std::string(argv[2]) == "--previous-url")
       previous_repository = argv[3];
-    else if (argc != 2) { std::cerr << "usage: repository-tool <materialize|sync-intune|publish [--previous-url HTTPS_URL]|validate-deb>\n"; return 2; }
+    else if (argc != 2) { std::cerr << "usage: repository-tool <materialize|sync-intune|publish [--previous-url HTTPS_URL]|validate-deb|app-field FILE ID FIELD|package-names FILE|release-count FILE>\n"; return 2; }
     fs::path root;
     if (const char* configured = std::getenv("REPOSITORY_ROOT"); configured && *configured) {
       root = fs::absolute(configured);

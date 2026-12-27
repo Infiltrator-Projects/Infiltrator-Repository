@@ -76,7 +76,7 @@ static void private_mirror_contract(const fs::path& root) {
     })reject(item,obsolete,"Version-dynamic private mirror");
     const std::string tool=read(root/"scripts/repository-tool.cpp");
     for(const char* required_token:{
-        R"CPP((.local_deb_glob // \"\"))CPP",
+        R"CPP(optional_text(app, "local_deb_glob"))CPP",
         "dpkg --compare-versions",
         "if (result.size() > 5) result.resize(5);",
         "https://infiltrator-projects.github.io/Infiltrator-Repository/pool/main/",

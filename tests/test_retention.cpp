@@ -1,6 +1,7 @@
 // SPDX-License-Identifier: GPL-3.0-or-later
 // Read-only host policy, destructive only inside a disposable fixture tree.
 // Verify real DEB fixtures against the production native APT publisher.
+#include "../scripts/record.hpp"
 #include <array>
 #include <cerrno>
 #include <cstdlib>
@@ -122,13 +123,15 @@ int main(int argc,char**argv){
         const auto result=run({publisher.string(),"publish"},root,true);
         demand(result.code==0,"Native publisher rejected independent retention fixture");
         const auto apps=root/"public/catalogue/apps.json";
-        const auto latest=run({"jq","-r",
-            R"JQ(.[] | select(.id=="retention-test") | .version)JQ",apps.string()});
-        demand(latest.code==0&&latest.output=="1.10\n",
+        const auto catalogue=records::load(apps.string());
+        demand(catalogue.array().size()==1,"Expected one application");
+        const auto& entry=catalogue.array().front();
+        demand(entry.at("id").line()=="retention-test" && entry.at("version").line()=="1.10",
                "Publisher did not select Debian version 1.10");
-        const auto history=run({"jq","-r",
-            R"JQ(.[] | select(.id=="retention-test") | .history[].version)JQ",apps.string()});
-        demand(history.code==0&&history.output=="1.10\n1.9\n1.5\n1.4\n1.3\n",
+        std::vector<std::string> history;
+        for(const auto& value:entry.at("history").array())
+            history.push_back(value.at("version").line());
+        demand(history==std::vector<std::string>{"1.10","1.9","1.5","1.4","1.3"},
                "Publisher did not retain newest five versions in Debian order");
         std::set<std::string> kept;
         for(const auto& entry:fs::directory_iterator(root/"public/pool/main")){

@@ -85,8 +85,9 @@ skipped. If the latest release is absent, inspect the central publisher's run
 history rather than repeatedly reinstalling the current APT candidate:
 
 ```bash
+# Run from the publisher checkout after building the repository tool.
 curl -fsSL https://infiltrator-projects.github.io/Infiltrator-Repository/catalogue/apps.json |
-  jq -r '.[] | select(.id == "files") | .version'
+  build/repository-tool app-field - files version
 ```
 
 Only after that version reaches the central catalogue should a fresh
@@ -147,7 +148,7 @@ A local helper is provided at `scripts/create-signing-key.sh`. It creates a dedi
 Release automation is built as a portable C++17 command-line tool
 (`scripts/repository-tool.cpp`). GitHub Actions compiles it with the system
 compiler and uses it for verified Intune mirroring and private-payload
-materialisation. The tool consumes generic primitives from Common where the contract is product-neutral: output escaping and durable file publication belong to Common, while Debian/APT metadata, GitHub release discovery, retention, signing, mirroring and catalogue semantics remain local to this repository. The static Software Centre consumes Common's neutral web design adapter but keeps repository-specific status and package presentation locally. Pages artifact deployment is delegated to Common's reusable deployment action. It uses `curl`, `jq`, `sha256sum`, `base64`, and `dpkg-deb`
+materialisation. The tool consumes generic primitives from Common where the contract is product-neutral: output escaping and durable file publication belong to Common, while Debian/APT metadata, GitHub release discovery, retention, signing, mirroring and catalogue semantics remain local to this repository. The static Software Centre consumes Common's neutral web design adapter but keeps repository-specific status and package presentation locally. Pages artifact deployment is delegated to Common's reusable deployment action. It uses `curl`, `sha256sum`, `base64`, and `dpkg-deb`
 from the runner rather than embedding protocol or Debian implementations.
 The production release path is C++17. The former Python publisher, mirror
 materialiser and Intune synchroniser have been removed rather than retained as
@@ -158,7 +159,7 @@ The `publish` command performs release discovery, authenticated GitHub API
 access when `GITHUB_TOKEN` is available, published-mirror reuse, asset/hash
 validation, five-version retention, catalogue generation, package indexing,
 by-hash metadata, generated timestamps, and optional OpenPGP signing.
-`dpkg-scanpackages`, `apt-ftparchive`, `curl`, `jq`, and GnuPG remain
+`dpkg-scanpackages`, `apt-ftparchive`, `curl`, and GnuPG remain
 distribution tools invoked by the C++ executable.
 
 `site/index.html` remains a static GitHub Pages application. It is copied into

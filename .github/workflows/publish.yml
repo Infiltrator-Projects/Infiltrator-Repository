@@ -59,7 +59,7 @@ jobs:
       - name: Install repository tools
         run: |
           sudo apt-get update
-          sudo apt-get install -y --no-install-recommends dpkg-dev apt-utils gnupg jq curl g++
+          sudo apt-get install -y --no-install-recommends dpkg-dev apt-utils gnupg curl g++
 
       - name: Build C++17 release tool with COMMON
         run: |
@@ -103,7 +103,7 @@ jobs:
           set -euo pipefail
           version="$(curl -fsSL --max-time 20 \
             https://infiltrator-projects.github.io/Infiltrator-Repository/catalogue/apps.json \
-            | jq -r '.[] | select(.id == "calendar") | (.version // "")' || true)"
+            | build/repository-tool app-field - calendar version || true)"
           echo "version=$version" >> "$GITHUB_OUTPUT"
           printf 'Previously published Calendar version: %s\n' "${version:-<none>}"
 
@@ -138,10 +138,11 @@ jobs:
 
           # Every published catalogue entry must be present in APT, regardless
           # of whether the application package carries custom artwork.
+          build/repository-tool package-names public/catalogue/apps.json > "$RUNNER_TEMP/package-names"
           while IFS= read -r package_name; do
             grep -Fq "Package: $package_name" public/dists/alpha/main/binary-amd64/Packages
             grep -Fq "Package: $package_name" public/dists/beta/main/binary-amd64/Packages
-          done < <(jq -r '.[].package' public/catalogue/apps.json)
+          done < "$RUNNER_TEMP/package-names"
           rm -rf public/assets
           mkdir -p public/assets
           cp -a _family/assets/. public/assets/
@@ -158,11 +159,11 @@ jobs:
           test -s public/assets/site-redesign.css
           test -s public/assets/brand-2026.svg
           grep -Fq 'site-redesign.css?v=20261117-boundaries1' public/index.html
-          version="$(jq -r '.[] | select(.id == "intune-zabbix-bridge") | .version' public/catalogue/apps.json)"
+          version="$(build/repository-tool app-field public/catalogue/apps.json intune-zabbix-bridge version)"
           test -n "$version"
           mirror="mirrored-packages/intune-zabbix-bridge_${version}_all.deb"
           test -f "$mirror"
-          test "$(jq -r '.[] | select(.id == "intune-zabbix-bridge") | .asset' public/catalogue/apps.json)" = "$(basename "$mirror")"
+          test "$(build/repository-tool app-field public/catalogue/apps.json intune-zabbix-bridge asset)" = "$(basename "$mirror")"
 
           if grep -q '^Section: oldlibs$' public/dists/beta/main/binary-amd64/Packages; then
             echo 'Unexpected package transition in the current alpha repository' >&2
@@ -176,9 +177,9 @@ jobs:
         run: |
           set -euo pipefail
           python3 scripts/publish-native-installers.py --output public/catalogue/native-installers-v3.json --v2-output public/catalogue/native-installers-v2.json --legacy-output public/catalogue/native-installers.json
-          test "$(jq '.releases | length' public/catalogue/native-installers.json)" = 61
-          test "$(jq '.releases | length' public/catalogue/native-installers-v2.json)" = 62
-          test "$(jq '.releases | length' public/catalogue/native-installers-v3.json)" = 63
+          test "$(build/repository-tool release-count public/catalogue/native-installers.json)" = 61
+          test "$(build/repository-tool release-count public/catalogue/native-installers-v2.json)" = 62
+          test "$(build/repository-tool release-count public/catalogue/native-installers-v3.json)" = 63
           python3 -m json.tool public/catalogue/native-installers-v3.json >/dev/null
           python3 tests/test_native_installers.py
 
@@ -189,7 +190,7 @@ jobs:
         shell: bash
         run: |
           set -euo pipefail
-          current="$(jq -r '.[] | select(.id == "calendar") | (.version // "")' public/catalogue/apps.json)"
+          current="$(build/repository-tool app-field public/catalogue/apps.json calendar version)"
           test -n "$current"
           changed=false
           if [[ "$current" != "${PREVIOUS_VERSION:-}" ]]; then
@@ -319,7 +320,7 @@ jobs:
       - name: Install signing test tools
         run: |
           sudo apt-get update
-          sudo apt-get install -y --no-install-recommends dpkg-dev apt-utils gnupg jq curl g++
+          sudo apt-get install -y --no-install-recommends dpkg-dev apt-utils gnupg curl g++
 
       - name: Build C++17 release tool with COMMON
         run: |

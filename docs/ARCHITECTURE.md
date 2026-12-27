@@ -14,10 +14,11 @@ Package Repository is the distribution layer for independently released Infiltra
 
 `scripts/repository-tool.cpp` is the first-party C++17 publication engine. It owns repository semantics such as release discovery, version comparison, package metadata validation, retention, catalogue generation and durable publication.
 
+The native reader parses release records and catalogue entries directly. It rejects duplicate keys, malformed data and ambiguous asset matches.
+
 The executable deliberately uses narrow system tools for mechanisms that are already authoritative on Debian-family systems:
 
 - `curl` for HTTP transfer;
-- `jq` for selected JSON extraction;
 - `dpkg`/`dpkg-deb` for Debian version and package metadata semantics;
 - `sha256sum` and `sha512sum` for digest calculation;
 - OpenPGP tooling in the signing path.
