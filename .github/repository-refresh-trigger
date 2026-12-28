@@ -34,3 +34,4 @@ infiltrator-filesystem-sfs2 0.2.0
 infiltrator-filesystem-pfs3 1.1.0
 infiltrator-filesystem-ntfs 1.0.39
 infiltrator-filesystem-cpm 1.0.4
+infiltratoros 1.0.170 (106 components including all 46 independent filesystem providers)
