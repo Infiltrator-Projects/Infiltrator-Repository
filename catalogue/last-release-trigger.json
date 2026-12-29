@@ -1,6 +1,12 @@
 {
-  "reason": "Publish InfiltratorOS 1.0.172 and verify the beta upgrade from 1.0.171 and provider dependencies. The publisher discovers all approved repositories from the catalogue and verifies their current assets.",
+  "reason": "Publish Defragmenter 1.8.0-319 and InfiltratorOS 1.0.172 without the util-linux prerequisite. The publisher checks the current release catalogue and package digests.",
   "releases": [
+    {
+      "repository": "Infiltrator-Projects/Defragmenter",
+      "version": "1.8.0-319",
+      "release_sha": "1635c846d39ea1f4e253d3ebaffdf57c0f7cf667",
+      "release_published_at": "2026-12-29T11:00:02Z"
+    },
     {
       "repository": "Infiltrator-Projects/InfiltratorOS",
       "version": "1.0.172",
