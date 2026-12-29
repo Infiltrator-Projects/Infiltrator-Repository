@@ -1,107 +1,17 @@
 {
-  "reason": "Publish the 16 ICU-free calendar modules and InfiltratorOS 1.0.173 to beta. The publisher checks the current release catalogue and package digests.",
+  "reason": "Publish Chinese 1.0.19 and Korean Dangi 1.0.17 with locally calculated lunar months. Both installers passed the full date checks.",
   "releases": [
     {
-      "repository": "Infiltrator-Projects/InfiltratorOS",
-      "version": "1.0.173",
-      "release_sha": "b8f9efa5e073f241a79598390d85c94396b71605",
-      "release_published_at": "2026-12-29T11:11:32Z"
-    },
-    {
-      "repository": "Infiltrator-Projects/Calendar-Gregorian",
-      "version": "1.0.15",
-      "release_sha": "b77790ef285d7debc1db730e28e67d3e712f478b",
-      "release_published_at": "2026-12-29T11:03:29Z"
-    },
-    {
-      "repository": "Infiltrator-Projects/Calendar-Buddhist",
-      "version": "1.0.17",
-      "release_sha": "fbf18d5fadd5a972aa97c1ebd9b0dc0f1c16a428",
-      "release_published_at": "2026-12-29T11:04:19Z"
-    },
-    {
-      "repository": "Infiltrator-Projects/Calendar-Coptic",
-      "version": "1.0.16",
-      "release_sha": "1a145ea5929747c237ff2673b2518c134e54353a",
-      "release_published_at": "2026-12-29T11:04:01Z"
-    },
-    {
-      "repository": "Infiltrator-Projects/Calendar-Ethiopian",
-      "version": "1.0.19",
-      "release_sha": "3070f86056788fdf09c1643405e8011d3e8a8d46",
-      "release_published_at": "2026-12-29T11:04:20Z"
-    },
-    {
-      "repository": "Infiltrator-Projects/Calendar-Ethiopic-Amete-Alem",
-      "version": "1.0.15",
-      "release_sha": "b1092cb7c8eb7774a18d1f19f8d1297abebcd4a2",
-      "release_published_at": "2026-12-29T11:04:48Z"
-    },
-    {
-      "repository": "Infiltrator-Projects/Calendar-Hebrew",
-      "version": "1.0.12",
-      "release_sha": "94d7d69ef153d0be2100ded214db231c2e7abaf2",
-      "release_published_at": "2026-12-29T11:04:26Z"
-    },
-    {
-      "repository": "Infiltrator-Projects/Calendar-Indian",
-      "version": "1.0.16",
-      "release_sha": "f0b8acc37efd93fa1c3419c06e1b66c42743cf93",
-      "release_published_at": "2026-12-29T11:04:29Z"
-    },
-    {
-      "repository": "Infiltrator-Projects/Calendar-Islamic-Civil",
-      "version": "1.0.13",
-      "release_sha": "b576341231921c1bd8d22f6c18d4cef80ee5450b",
-      "release_published_at": "2026-12-29T11:04:42Z"
-    },
-    {
-      "repository": "Infiltrator-Projects/Calendar-Islamic-TBLA",
-      "version": "1.0.13",
-      "release_sha": "f37e3d27e62affb8e0b1d913553cf0735728869b",
-      "release_published_at": "2026-12-29T11:04:37Z"
-    },
-    {
-      "repository": "Infiltrator-Projects/Calendar-Islamic-Umalqura",
-      "version": "1.0.18",
-      "release_sha": "f7fec45a02c017d1df3ba867f00a2820a92cd9a7",
-      "release_published_at": "2026-12-29T11:04:45Z"
-    },
-    {
-      "repository": "Infiltrator-Projects/Calendar-Japanese",
-      "version": "1.0.14",
-      "release_sha": "303bc3278ffdd0ca9f7fcfc13bd524afe52ed84b",
-      "release_published_at": "2026-12-29T11:04:43Z"
-    },
-    {
-      "repository": "Infiltrator-Projects/Calendar-Minguo",
-      "version": "1.0.16",
-      "release_sha": "cefd394d8525da258d3d702aa45d212dd5493b70",
-      "release_published_at": "2026-12-29T11:05:07Z"
-    },
-    {
-      "repository": "Infiltrator-Projects/Calendar-Persian",
-      "version": "1.0.14",
-      "release_sha": "1aa15dd05aa99e194adffe29d63477a3831bc144",
-      "release_published_at": "2026-12-29T11:04:42Z"
-    },
-    {
       "repository": "Infiltrator-Projects/Calendar-Chinese",
-      "version": "1.0.18",
-      "release_sha": "4950e8a90dafbe8013b5c37d0ce91cff80b1eb24",
-      "release_published_at": "2026-12-29T11:09:20Z"
+      "version": "1.0.19",
+      "release_sha": "18e94e9ac6aed8bc579f69aaacc08fdce9db596d",
+      "release_published_at": "2026-12-29T11:31:38Z"
     },
     {
       "repository": "Infiltrator-Projects/Calendar-Dangi",
-      "version": "1.0.16",
-      "release_sha": "3194419065743a20256f7a363ff9c317bbdf06d6",
-      "release_published_at": "2026-12-29T11:09:15Z"
-    },
-    {
-      "repository": "Infiltrator-Projects/Calendar-Islamic",
-      "version": "1.0.14",
-      "release_sha": "c1dab98dce308ec093a34d544f8f3fc7328c4c6c",
-      "release_published_at": "2026-12-29T11:06:57Z"
+      "version": "1.0.17",
+      "release_sha": "a09222bc33cd6376118fedad63874ff346f0f260",
+      "release_published_at": "2026-12-29T11:31:41Z"
     }
   ]
 }
