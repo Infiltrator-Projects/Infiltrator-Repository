@@ -45,12 +45,18 @@ def check_download(app, aptroot, base):
 def main(catalogue, aptroot, base, installer_path):
     apps = json.loads(Path(catalogue).read_text())
     drivers = [app for app in apps if app['package'].startswith('infiltrator-filesystem-')]
+    expected = {entry['id'] for entry in json.loads(
+        (Path(__file__).resolve().parents[1] / 'catalogue/apps-source.json').read_text())
+        if entry['repo'].startswith('Calendar-')}
+    calendars = [app for app in apps if app['package'] in expected]
+    if not expected or len(calendars) != len(expected) or {app['package'] for app in calendars} != expected:
+        raise ValueError('Missing or duplicate calendar provider in live catalogue')
     defragmenter, = [app for app in apps if app['package'] == 'defragmenter']
     installer, = [app for app in apps if app['package'] == 'infiltratoros']
     if not drivers or len({app['package'] for app in drivers}) != len(drivers):
         raise ValueError('Empty or duplicate filesystem catalogue')
     with ThreadPoolExecutor(max_workers=4) as pool:
-        jobs = [pool.submit(check_download, app, aptroot, base) for app in [*drivers, defragmenter]]
+        jobs = [pool.submit(check_download, app, aptroot, base) for app in [*drivers, *calendars, defragmenter]]
         for job in jobs:
             job.result()
     # The workflow checks the installer bytes and APT upgrade separately.
@@ -58,7 +64,7 @@ def main(catalogue, aptroot, base, installer_path):
     if hashlib.sha256(deployed.read_bytes()).hexdigest() != installer['sha256']:
         raise ValueError('Software Centre and beta installer disagree')
     print(f"Verified live Software Centre and beta APT downloads for InfiltratorOS "
-          f"{installer['version']}, Defragmenter {defragmenter['version']} and {len(drivers)} filesystem drivers")
+          f"{installer['version']}, Defragmenter {defragmenter['version']}, {len(drivers)} filesystem drivers and {len(calendars)} calendar providers")
 
 
 if __name__ == '__main__':
