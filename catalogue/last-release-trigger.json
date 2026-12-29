@@ -1,167 +1,107 @@
 {
-  "reason": "Publish the Calendar application and 23 clocks without ICU build requirements, the corrected Chinese and Dangi localisation, and the updated native installer. Verify the staged and live packages against the native release catalogue.",
+  "reason": "Publish the 17 qualified C++20 clock releases to beta APT. Check the live candidates and package digests against the GitHub releases.",
   "releases": [
     {
-      "repository": "Infiltrator-Projects/Calendar",
-      "version": "1.0.133",
-      "release_sha": "1b693768f6300e4773e898c466926030d067247a",
-      "release_published_at": "2026-12-29T12:18:21Z"
-    },
-    {
-      "repository": "Infiltrator-Projects/Calendar-Chinese",
-      "version": "1.0.20",
-      "release_sha": "254caed80cc3f80c920f811490c1b6ba8d615f18",
-      "release_published_at": "2026-12-29T12:05:26Z"
-    },
-    {
-      "repository": "Infiltrator-Projects/Calendar-Dangi",
-      "version": "1.0.18",
-      "release_sha": "41b9d85c1ecc8f7d95e2c32099ae2c98815f7281",
-      "release_published_at": "2026-12-29T12:05:15Z"
-    },
-    {
       "repository": "Infiltrator-Projects/Clock-Babylonian-Ancient",
-      "version": "1.0.14",
-      "release_sha": "288088e68b82c1809fa984bc34c8c5da2d122972",
-      "release_published_at": "2026-12-29T11:59:31Z"
+      "version": "1.0.15",
+      "release_sha": "410102724a7b22b3abde5d2ed66a6d6084598966",
+      "release_published_at": "2026-12-29T23:08:29Z"
     },
     {
       "repository": "Infiltrator-Projects/Clock-Babylonian-Hours",
-      "version": "1.0.12",
-      "release_sha": "9c83ecd38e78f08eed4637e894a549cf4553c7bf",
-      "release_published_at": "2026-12-29T11:59:31Z"
+      "version": "1.0.13",
+      "release_sha": "ef133b5f5e4db3de2881411ae4b72a10e5962a15",
+      "release_published_at": "2026-12-29T23:06:34Z"
     },
     {
       "repository": "Infiltrator-Projects/Clock-Binary",
-      "version": "1.0.14",
-      "release_sha": "bcc2cf7671c6bf9345d471de98f3f3244c141f41",
-      "release_published_at": "2026-12-29T11:59:32Z"
+      "version": "1.0.15",
+      "release_sha": "ba51dce3d196d481365a1a16450a848d57d5dc9b",
+      "release_published_at": "2026-12-29T23:07:42Z"
     },
     {
       "repository": "Infiltrator-Projects/Clock-Chinese-Ke",
-      "version": "1.0.12",
-      "release_sha": "77d3f29fc2cc4d235e0e42cbc883727067145d5f",
-      "release_published_at": "2026-12-29T11:59:35Z"
-    },
-    {
-      "repository": "Infiltrator-Projects/Clock-Chinese-Time",
-      "version": "1.0.11",
-      "release_sha": "44f34318e9dd5aa3dd36ef98f1ecec146a4da034",
-      "release_published_at": "2026-12-29T12:00:03Z"
+      "version": "1.0.13",
+      "release_sha": "de62374e430b8300620b0f10579f7fe725d040b7",
+      "release_published_at": "2026-12-29T23:06:14Z"
     },
     {
       "repository": "Infiltrator-Projects/Clock-Decimal",
-      "version": "1.0.14",
-      "release_sha": "13a504acd5caf7291cf4a96543ded643602fb5ee",
-      "release_published_at": "2026-12-29T11:59:51Z"
+      "version": "1.0.15",
+      "release_sha": "6d620ad104c67ad9a8633f3fb2442c5dfe271660",
+      "release_published_at": "2026-12-29T23:07:15Z"
     },
     {
       "repository": "Infiltrator-Projects/Clock-Hexadecimal",
-      "version": "1.0.13",
-      "release_sha": "535c34055a1b6e9b36bf9e030f3edd83f0610f1d",
-      "release_published_at": "2026-12-29T12:00:03Z"
-    },
-    {
-      "repository": "Infiltrator-Projects/Clock-Indian-Ghati",
-      "version": "1.0.12",
-      "release_sha": "dcb2b927fb751d51387dd8df1dcb071f569e889b",
-      "release_published_at": "2026-12-29T12:00:03Z"
+      "version": "1.0.14",
+      "release_sha": "de414b54d41e9cd96152c0e3d676d1390ad94b73",
+      "release_published_at": "2026-12-29T23:10:59Z"
     },
     {
       "repository": "Infiltrator-Projects/Clock-Internet",
-      "version": "1.0.12",
-      "release_sha": "c9bfdfb0860ebf1c156c0a6c977cc663a18592ee",
-      "release_published_at": "2026-12-29T12:00:02Z"
+      "version": "1.0.13",
+      "release_sha": "32d5caf324e706902034b408f0f528ae48272073",
+      "release_published_at": "2026-12-29T23:07:05Z"
     },
     {
       "repository": "Infiltrator-Projects/Clock-Italian-Hours",
-      "version": "1.0.13",
-      "release_sha": "a29cca81975bd139471bb807fedca2fd2e4f401e",
-      "release_published_at": "2026-12-29T12:00:36Z"
+      "version": "1.0.14",
+      "release_sha": "761c2f425a30353c00b447eddbb1b6075cff3ea8",
+      "release_published_at": "2026-12-29T23:08:04Z"
     },
     {
       "repository": "Infiltrator-Projects/Clock-Japanese-Temporal",
-      "version": "1.0.13",
-      "release_sha": "28f4588ee60c7935a352d0f221fceb4c3e295e16",
-      "release_published_at": "2026-12-29T12:00:32Z"
+      "version": "1.0.14",
+      "release_sha": "344b244109ef969545709740b398848e54673a31",
+      "release_published_at": "2026-12-29T23:06:55Z"
     },
     {
       "repository": "Infiltrator-Projects/Clock-Japanese-Temporal-Early",
-      "version": "1.0.14",
-      "release_sha": "f46cb7c0823e222b5fba42cb677cd54f8ca19971",
-      "release_published_at": "2026-12-29T12:00:36Z"
+      "version": "1.0.15",
+      "release_sha": "429e921ae743d2a2105a8ad2bd6e67823981ed69",
+      "release_published_at": "2026-12-29T23:07:43Z"
     },
     {
       "repository": "Infiltrator-Projects/Clock-Julian",
-      "version": "1.0.12",
-      "release_sha": "4dc30f0f9c4dce1ac93cf52e4b59f8d712e6aadc",
-      "release_published_at": "2026-12-29T12:00:55Z"
+      "version": "1.0.13",
+      "release_sha": "e3af36be8c6e1fa834230375af61063408fb6a50",
+      "release_published_at": "2026-12-29T23:08:34Z"
     },
     {
       "repository": "Infiltrator-Projects/Clock-Mean-Solar",
-      "version": "1.0.14",
-      "release_sha": "37abeec05279c4f2866b724f4356a9bb431d2cbc",
-      "release_published_at": "2026-12-29T12:00:55Z"
-    },
-    {
-      "repository": "Infiltrator-Projects/Clock-Modified-Julian",
-      "version": "1.0.12",
-      "release_sha": "c33a22f588e220beb3272388bce2afe777aad309",
-      "release_published_at": "2026-12-29T12:00:41Z"
-    },
-    {
-      "repository": "Infiltrator-Projects/Clock-Nuremberg-Hours",
-      "version": "1.0.18",
-      "release_sha": "3d78c0a9332ba04ed2f5642bff26d35380148960",
-      "release_published_at": "2026-12-29T12:01:04Z"
+      "version": "1.0.15",
+      "release_sha": "e05ac36b6e43d96029fa64f06e57498398a8cbec",
+      "release_published_at": "2026-12-29T23:08:36Z"
     },
     {
       "repository": "Infiltrator-Projects/Clock-Nuremberg-Solar",
-      "version": "1.0.13",
-      "release_sha": "7fd26e489ad7f57c62ea151ff63567fd14613388",
-      "release_published_at": "2026-12-29T12:01:05Z"
+      "version": "1.0.14",
+      "release_sha": "8058110d394df78ffbbd7d2f8f97ef77b6e8a69c",
+      "release_published_at": "2026-12-29T23:08:33Z"
     },
     {
       "repository": "Infiltrator-Projects/Clock-Roman-Temporal",
-      "version": "1.0.13",
-      "release_sha": "cc8ca517d8ece0c76045826136f0dbb102ba40aa",
-      "release_published_at": "2026-12-29T12:00:56Z"
+      "version": "1.0.14",
+      "release_sha": "a66fe77c19294598312e57643b3626c114ff46c8",
+      "release_published_at": "2026-12-29T23:08:56Z"
     },
     {
       "repository": "Infiltrator-Projects/Clock-Sidereal",
-      "version": "1.0.16",
-      "release_sha": "94f0aee869e4103bb30eed5ec9f1699c3bb43e5a",
-      "release_published_at": "2026-12-29T12:01:07Z"
-    },
-    {
-      "repository": "Infiltrator-Projects/Clock-Solar",
-      "version": "1.0.12",
-      "release_sha": "71d414af69ca32457f36dfa4aca2673f961c0927",
-      "release_published_at": "2026-12-29T12:01:05Z"
-    },
-    {
-      "repository": "Infiltrator-Projects/Clock-Standard-12",
-      "version": "1.0.14",
-      "release_sha": "cf8b193ba68e4977feb9d01c9dbaf04cc6dd5764",
-      "release_published_at": "2026-12-29T12:01:58Z"
+      "version": "1.0.17",
+      "release_sha": "b87daef2d55c234171904d513464e3fb89a52bf0",
+      "release_published_at": "2026-12-29T23:08:38Z"
     },
     {
       "repository": "Infiltrator-Projects/Clock-Standard-24",
-      "version": "1.0.12",
-      "release_sha": "24dbde01a6770913bd15266c3013b0b606e00dbc",
-      "release_published_at": "2026-12-29T11:57:26Z"
+      "version": "1.0.13",
+      "release_sha": "3c54afa5fd48af9354240e03edf9bb6cea8534e0",
+      "release_published_at": "2026-12-29T23:08:15Z"
     },
     {
       "repository": "Infiltrator-Projects/Clock-Unix",
-      "version": "1.0.12",
-      "release_sha": "7902932211dda8d3eb2983e53cd6059178da3583",
-      "release_published_at": "2026-12-29T12:01:04Z"
-    },
-    {
-      "repository": "Infiltrator-Projects/InfiltratorOS",
-      "version": "1.0.175",
-      "release_sha": "f7369e7dc61635f81d0386bb13390dbb0bfe8962",
-      "release_published_at": "2026-12-29T12:20:46Z"
+      "version": "1.0.13",
+      "release_sha": "59217218632b2a8638caf98a50976c687de12b4e",
+      "release_published_at": "2026-12-29T23:07:29Z"
     }
   ]
 }
