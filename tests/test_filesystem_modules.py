@@ -68,8 +68,11 @@ def check_public(public):
     apps = json.loads((public / 'catalogue/apps.json').read_text())
     selected = {a['package']: a for a in apps
                 if a.get('package', '').startswith('infiltrator-filesystem-')}
-    if not selected:
-        raise ValueError('No filesystem packages in beta')
+    source = Path(__file__).resolve().parents[1] / 'catalogue/apps-source.json'
+    required = {entry['id'] for entry in json.loads(source.read_text())
+                if entry['repo'].startswith('Filesystem-') and not entry.get('optional_until_release')}
+    if not required or not required.issubset(selected):
+        raise ValueError(f'Incomplete Software Centre driver inventory, missing {sorted(required - selected.keys())}')
     index = (public / 'dists/beta/main/binary-amd64/Packages').read_text()
     verified = set()
     for stanza in index.split('\n\n'):

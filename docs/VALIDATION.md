@@ -32,6 +32,12 @@ That environment cannot prove runtime behaviour requiring a booted matching kern
 
 A publication is valid only when the exact workflow source completes package discovery/validation, repository generation and the required policy tests. The site and APT metadata must describe the same resolved package set. Before deployment, `tests/test_slicer_publication.py --published public` requires Slicer in the generated catalogue, compares its retained versions with both APT indexes, and rejects the inherited `2.9.6` package or any indexed version newer than the catalogue selection.
 
+## Filesystem publication
+
+The catalogue checks distinguish XFS4 and Swap0 from the existing XFS5 and Swap1 packages. XFS5 keeps the package suffix `xfs` and Swap1 keeps `swap`. The publisher requires a Software Centre entry for every mandatory filesystem provider. It checks each selected version against the beta index, the Debian package checksum and the standalone module inside the package.
+
+After deployment GitHub Actions compares the live Software Centre catalogue and beta index with the verified build. It checks the InfiltratorOS upgrade from 1.0.170 and resolves each driver candidate against the downloaded beta index alone. The public installer and every selected driver must download with the expected SHA-256 digest.
+
 ## Regression rule
 
 Any failure that allowed wrong version selection, bad metadata, incorrect retention or inconsistent site/repository state should gain a permanent regression test. Slicer discovery also tests a GitHub release list with the inherited higher version first; publication dates determine the latest eligible release, independently of API ordering.

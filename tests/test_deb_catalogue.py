@@ -2,6 +2,7 @@
 """Regression checks for complete DEB coverage and a bounded OS installer set."""
 import importlib.util
 import json
+import re
 from pathlib import Path
 import unittest
 from unittest.mock import patch
@@ -25,6 +26,26 @@ def entry(number):
 
 
 class CatalogueCoverage(unittest.TestCase):
+    def test_xfs_and_swap_variants_have_distinct_required_packages(self):
+        entries = json.loads((ROOT / "catalogue/apps-source.json").read_text())
+        for variant, stem in (("XFS4", "xfs4"), ("XFS5", "xfs"),
+                              ("Swap0", "swap0"), ("Swap1", "swap")):
+            with self.subTest(variant=variant):
+                repo = "Filesystem-" + variant
+                package = "infiltrator-filesystem-" + stem
+                item, = [e for e in entries if e["repo"] == repo]
+                self.assertEqual(item["id"], package)
+                self.assertEqual(item["name"], variant)
+                self.assertEqual(item["category"], "Filesystems")
+                self.assertEqual(item["expected_architecture"], "amd64")
+                self.assertFalse(item.get("optional_until_release"))
+                asset = f"{package}_{item['minimum_version']}_amd64.deb"
+                self.assertEqual([e["id"] for e in entries
+                                  if re.fullmatch(e.get("deb_regex", "(?!)"), asset)], [package])
+                self.assertEqual([e["id"] for e in entries
+                                  if re.fullmatch(e["expected_package_regex"], package)], [package])
+                self.assertNotRegex(asset.replace("_amd64.", "_arm64."), item["deb_regex"])
+
     def test_vmfs6_runtime_required_in_apt_and_full_catalogue(self):
         catalogue = ROOT / "catalogue/apps-source.json"
         item, = [x for x in json.loads(catalogue.read_text()) if x["repo"] == "Filesystem-VMFS6"]

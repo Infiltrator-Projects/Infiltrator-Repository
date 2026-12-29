@@ -217,6 +217,18 @@
     "minimum_version": "1.0.1"
   },
   {
+    "id": "infiltrator-filesystem-xfs4",
+    "name": "XFS4",
+    "repo": "Filesystem-XFS4",
+    "category": "Filesystems",
+    "description": "Independent XFS version 4 native filesystem shared library and illustrated PDF.",
+    "deb_regex": "^infiltrator\\-filesystem\\-xfs4_[^_]+_amd64\\.deb$",
+    "icon": "filesystem",
+    "expected_package_regex": "^infiltrator\\-filesystem\\-xfs4$",
+    "expected_architecture": "amd64",
+    "minimum_version": "0.1.0"
+  },
+  {
     "id": "infiltrator-filesystem-xfs",
     "name": "XFS5",
     "repo": "Filesystem-XFS5",
@@ -419,6 +431,18 @@
     "expected_package_regex": "^infiltrator\\-filesystem\\-efs$",
     "expected_architecture": "amd64",
     "minimum_version": "0.1.18"
+  },
+  {
+    "id": "infiltrator-filesystem-swap0",
+    "name": "Swap0",
+    "repo": "Filesystem-Swap0",
+    "category": "Filesystems",
+    "description": "Independent Linux swap version 0 bitmap paging-area provider and illustrated PDF.",
+    "deb_regex": "^infiltrator\\-filesystem\\-swap0_[^_]+_amd64\\.deb$",
+    "icon": "filesystem",
+    "expected_package_regex": "^infiltrator\\-filesystem\\-swap0$",
+    "expected_architecture": "amd64",
+    "minimum_version": "0.1.0"
   },
   {
     "id": "infiltrator-filesystem-swap",
