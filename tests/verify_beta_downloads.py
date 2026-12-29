@@ -17,7 +17,10 @@ ENV = {**os.environ, 'LC_ALL': 'C'}
 def check_download(app, aptroot, base):
     package, version = app['package'], app['version']
     asset = app['asset']
-    if not re.fullmatch(r'[a-z0-9][a-z0-9.+~_-]*\.deb', asset):
+    native_name = (package == 'defragmenter'
+                   and re.fullmatch(r'Defragmenter-[0-9.]+-[0-9]+-amd64\.deb', asset)
+                   and asset == f'Defragmenter-{version}-amd64.deb')
+    if not native_name and not re.fullmatch(r'[a-z0-9][a-z0-9.+~_-]*\.deb', asset):
         raise ValueError(f'Invalid asset for {package}')
     # Use only the beta Packages file fetched by the deployment job.
     policy = subprocess.check_output([
@@ -35,17 +38,19 @@ def check_download(app, aptroot, base):
         '--connect-timeout', '8', '--max-filesize', str(app['download_size']), url], env=ENV)
     if hashlib.sha256(data).hexdigest() != app['sha256']:
         raise ValueError(f'Live package digest mismatch for {asset}')
+    print(f"Verified package bytes {asset} SHA256 {app['sha256']}", flush=True)
     print(f'Beta candidate and download verified for {package} {version}', flush=True)
 
 
 def main(catalogue, aptroot, base, installer_path):
     apps = json.loads(Path(catalogue).read_text())
     drivers = [app for app in apps if app['package'].startswith('infiltrator-filesystem-')]
+    defragmenter, = [app for app in apps if app['package'] == 'defragmenter']
     installer, = [app for app in apps if app['package'] == 'infiltratoros']
     if not drivers or len({app['package'] for app in drivers}) != len(drivers):
         raise ValueError('Empty or duplicate filesystem catalogue')
     with ThreadPoolExecutor(max_workers=4) as pool:
-        jobs = [pool.submit(check_download, app, aptroot, base) for app in drivers]
+        jobs = [pool.submit(check_download, app, aptroot, base) for app in [*drivers, defragmenter]]
         for job in jobs:
             job.result()
     # The workflow checks the installer bytes and APT upgrade separately.
@@ -53,7 +58,7 @@ def main(catalogue, aptroot, base, installer_path):
     if hashlib.sha256(deployed.read_bytes()).hexdigest() != installer['sha256']:
         raise ValueError('Software Centre and beta installer disagree')
     print(f"Verified live Software Centre and beta APT downloads for InfiltratorOS "
-          f"{installer['version']} and {len(drivers)} filesystem drivers")
+          f"{installer['version']}, Defragmenter {defragmenter['version']} and {len(drivers)} filesystem drivers")
 
 
 if __name__ == '__main__':
