@@ -184,6 +184,9 @@ jobs:
           python3 -m json.tool public/catalogue/native-installers-v3.json >/dev/null
           python3 tests/test_native_installers.py
 
+      - name: Check staged Calendar, clocks and native provider digests
+        run: python3 tests/verify_beta_downloads.py --staged public
+
       - name: Detect Calendar publication change
         id: release-delta
         env:
@@ -257,6 +260,8 @@ jobs:
           for attempt in $(seq 1 24); do
             if curl -fsSL --max-time 30 "$base/catalogue/apps.json?build=$GITHUB_RUN_ID-$GITHUB_RUN_ATTEMPT" -o "$RUNNER_TEMP/apps.json" &&
                cmp -s "$RUNNER_TEMP/apps.json" public/catalogue/apps.json &&
+               curl -fsSL --max-time 30 "$base/catalogue/native-installers-v3.json?build=$GITHUB_RUN_ID-$GITHUB_RUN_ATTEMPT" -o "$RUNNER_TEMP/native-installers-v3.json" &&
+               cmp -s "$RUNNER_TEMP/native-installers-v3.json" public/catalogue/native-installers-v3.json &&
                curl -fsSL --max-time 30 "$base/$index.gz?build=$GITHUB_RUN_ID-$GITHUB_RUN_ATTEMPT" -o "$RUNNER_TEMP/beta.gz" &&
                gzip -dc "$RUNNER_TEMP/beta.gz" | cmp -s - "public/$index" &&
                curl -fsSL --max-time 45 "$base/pool/main/$file?build=$GITHUB_RUN_ID-$GITHUB_RUN_ATTEMPT" -o "$RUNNER_TEMP/upgrade.deb" &&

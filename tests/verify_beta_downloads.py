@@ -16,7 +16,7 @@ from urllib.parse import quote
 ENV = {**os.environ, 'LC_ALL': 'C'}
 
 
-def verify_dependencies(deb, app, directory=None):
+def verify_dependencies(deb, app, directory=None, label='Beta'):
     """Inspect control data and the actual ELF without running downloaded code."""
     def field(name):
         return subprocess.check_output(['dpkg-deb', '-f', deb, name],
@@ -31,30 +31,55 @@ def verify_dependencies(deb, app, directory=None):
         required = report['depends'] + ', ' + report['pre_depends']
         if re.search(r'(?:^|[\s,|])(?:util-linux|fdisk)(?:[\s,|:]|$)', required):
             raise ValueError(f"Unexpected partition utility prerequisite in {app['package']}")
-    if directory:
-        module = deb.with_name('provider.so')
+    desktop = app['package'] == 'calendar'
+    temporal = desktop or directory in ('System/Resources/Calendars', 'System/Resources/Clocks')
+    if temporal or app['package'] == 'infiltratoros':
+        required = report['depends'] + ', ' + report['pre_depends']
+        if re.search(r'(?:^|[\s,|])(?:libicu[\w.+-]*|icu-devtools)(?:[\s,|:]|$)', required):
+            raise ValueError(f"Unexpected ICU prerequisite in {app['package']}")
+    if directory or desktop:
+        targets = {PurePosixPath('usr/lib/x86_64-linux-gnu/libcalendar.so.0.0.0'),
+                   PurePosixPath('usr/libexec/calendar-about')} if desktop else set()
+        found = {}
         with subprocess.Popen(['dpkg-deb', '--fsys-tarfile', deb],
                               stdout=subprocess.PIPE, env=ENV) as proc:
             with tarfile.open(fileobj=proc.stdout, mode='r|') as archive:
                 for member in archive:
                     path = PurePosixPath(member.name)
-                    if path.suffix != '.so':
+                    if desktop:
+                        if path not in targets:
+                            continue
+                    elif path.suffix != '.so':
                         continue
-                    if (module.exists() or not member.isfile()
-                            or path.parent != PurePosixPath(directory)
-                            or not 0 < member.size <= 64 * 1024 * 1024):
+                    elif found or path.parent != PurePosixPath(directory):
                         raise ValueError(f"Invalid module layout for {app['package']}")
-                    report['module'] = path.name
-                    module.write_bytes(archive.extractfile(member).read())
+                    if (path in found or not member.isfile()
+                            or not 0 < member.size <= 64 * 1024 * 1024):
+                        raise ValueError(f"Invalid binary in {app['package']}")
+                    # Never extract a path supplied by the package.
+                    binary = deb.with_name(f'payload-{len(found)}')
+                    binary.write_bytes(archive.extractfile(member).read())
+                    found[path] = binary
             while proc.stdout.read(65536):
                 pass
-            if proc.wait() or not module.exists():
-                raise ValueError(f"Missing module in {app['package']}")
-        dynamic = subprocess.check_output(['readelf', '-dW', module], env=ENV, text=True)
-        report['needed'] = sorted(re.findall(r'\(NEEDED\).*?\[([^\]]+)\]', dynamic))
-        if dynamic.count('(NEEDED)') != len(report['needed']):
-            raise ValueError(f"Unreadable dependencies in {app['package']}")
-    print('Beta dependencies ' + json.dumps(report, sort_keys=True), flush=True)
+            if proc.wait() or not found or (desktop and set(found) != targets):
+                raise ValueError(f"Missing binary in {app['package']}")
+        libraries = set()
+        for path, binary in found.items():
+            dynamic = subprocess.check_output(['readelf', '-dW', binary], env=ENV, text=True)
+            needed = re.findall(r'\(NEEDED\).*?\[([^\]]+)\]', dynamic)
+            if dynamic.count('(NEEDED)') != len(needed):
+                raise ValueError(f"Unreadable dependencies in {app['package']}")
+            if temporal and (any(name.startswith('libicu') for name in needed)
+                             or re.search(rb'libicu\w*\.so|ucal_open|udat_format', binary.read_bytes())):
+                raise ValueError(f"Unexpected ICU reference in {app['package']} {path}")
+            libraries.update(needed)
+        report['needed'] = sorted(libraries)
+        if desktop:
+            report['binaries'] = sorted(str(path) for path in found)
+        else:
+            report['module'] = next(iter(found)).name
+    print(label + ' dependencies ' + json.dumps(report, sort_keys=True), flush=True)
 
 
 def check_download(app, aptroot, base, directory=None):
@@ -89,15 +114,60 @@ def check_download(app, aptroot, base, directory=None):
     print(f'Beta candidate and download verified for {package} {version}', flush=True)
 
 
+def temporal_apps(apps):
+    source = json.loads(
+        (Path(__file__).resolve().parents[1] / 'catalogue/apps-source.json').read_text())
+
+    def providers(prefix):
+        expected = {entry['id'] for entry in source if entry['repo'].startswith(prefix)}
+        selected = [app for app in apps if app['package'] in expected]
+        if (not expected or len(selected) != len(expected)
+                or {app['package'] for app in selected} != expected):
+            raise ValueError(f'Missing or duplicate {prefix}provider in live catalogue')
+        return selected
+
+    calendars = providers('Calendar-')
+    clocks = providers('Clock-')
+    calendar, = [app for app in apps if app['package'] == 'calendar']
+    return calendar, calendars, clocks, {entry['id']: entry['repo'] for entry in source}
+
+
+def check_staged(root):
+    """Reject a regression before publishing it to APT or the desktop catalogue."""
+    apps = json.loads((root / 'catalogue/apps.json').read_text())
+    releases = json.loads((root / 'catalogue/native-installers-v3.json').read_text())['releases']
+    calendar, calendars, clocks, repositories = temporal_apps(apps)
+    installer, = [app for app in apps if app['package'] == 'infiltratoros']
+    for directory, packages in ((None, [calendar, installer]),
+                                ('System/Resources/Calendars', calendars),
+                                ('System/Resources/Clocks', clocks)):
+        for app in packages:
+            asset = app['asset']
+            if not re.fullmatch(r'[a-z0-9][a-z0-9.+~_-]*\.deb', asset):
+                raise ValueError(f'Invalid staged asset: {asset}')
+            deb = root / 'pool/main' / asset
+            data = deb.read_bytes()
+            if hashlib.sha256(data).hexdigest() != app['sha256']:
+                raise ValueError(f'Staged package digest mismatch for {asset}')
+            if directory:
+                release = releases[repositories[app['package']]]
+                matching = [a['digest'] for a in release['assets'] if a['name'] == asset]
+                if (release['tag_name'] != 'v' + app['version']
+                        or matching != ['sha256:' + app['sha256']]):
+                    raise ValueError(f'Native release differs from APT for {asset}')
+            # Keep extracted files outside the public repository.
+            with tempfile.TemporaryDirectory() as tmp:
+                candidate = Path(tmp) / 'candidate.deb'
+                candidate.write_bytes(data)
+                verify_dependencies(candidate, app, directory, label='Staged')
+    print(f"Verified Calendar, InfiltratorOS and {len(calendars) + len(clocks)} "
+          "matching native and APT provider releases before deployment")
+
+
 def main(catalogue, aptroot, base, installer_path):
     apps = json.loads(Path(catalogue).read_text())
     drivers = [app for app in apps if app['package'].startswith('infiltrator-filesystem-')]
-    expected = {entry['id'] for entry in json.loads(
-        (Path(__file__).resolve().parents[1] / 'catalogue/apps-source.json').read_text())
-        if entry['repo'].startswith('Calendar-')}
-    calendars = [app for app in apps if app['package'] in expected]
-    if not expected or len(calendars) != len(expected) or {app['package'] for app in calendars} != expected:
-        raise ValueError('Missing or duplicate calendar provider in live catalogue')
+    calendar, calendars, clocks, _ = temporal_apps(apps)
     defragmenter, = [app for app in apps if app['package'] == 'defragmenter']
     installer, = [app for app in apps if app['package'] == 'infiltratoros']
     if not drivers or len({app['package'] for app in drivers}) != len(drivers):
@@ -107,6 +177,9 @@ def main(catalogue, aptroot, base, installer_path):
                 for app in drivers]
         jobs += [pool.submit(check_download, app, aptroot, base, 'System/Resources/Calendars')
                  for app in calendars]
+        jobs += [pool.submit(check_download, app, aptroot, base, 'System/Resources/Clocks')
+                 for app in clocks]
+        jobs.append(pool.submit(check_download, calendar, aptroot, base))
         jobs.append(pool.submit(check_download, defragmenter, aptroot, base))
         for job in jobs:
             job.result()
@@ -116,8 +189,12 @@ def main(catalogue, aptroot, base, installer_path):
         raise ValueError('Software Centre and beta installer disagree')
     verify_dependencies(deployed, installer)
     print(f"Verified live Software Centre and beta APT downloads for InfiltratorOS "
-          f"{installer['version']}, Defragmenter {defragmenter['version']}, {len(drivers)} filesystem drivers and {len(calendars)} calendar providers")
+          f"{installer['version']}, Defragmenter {defragmenter['version']}, {len(drivers)} filesystem drivers, "
+          f"Calendar {calendar['version']}, {len(calendars)} calendar providers and {len(clocks)} clocks")
 
 
 if __name__ == '__main__':
-    main(*sys.argv[1:])
+    if len(sys.argv) == 3 and sys.argv[1] == '--staged':
+        check_staged(Path(sys.argv[2]))
+    else:
+        main(*sys.argv[1:])
