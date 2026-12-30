@@ -718,82 +718,82 @@
     "Clock-Babylonian-Ancient": {
       "assets": [
         {
-          "browser_download_url": "https://github.com/Infiltrator-Projects/Clock-Babylonian-Ancient/releases/download/v1.0.14/clock-babylonian-ancient-1.0.14-native-installer.run",
-          "digest": "sha256:60072623cfcdbeab9836ae214aacbf9de92147431fd0a727c9bf47dce4923a24",
-          "name": "clock-babylonian-ancient-1.0.14-native-installer.run",
-          "size": 2045
+          "browser_download_url": "https://github.com/Infiltrator-Projects/Clock-Babylonian-Ancient/releases/download/v1.0.15/clock-babylonian-ancient-1.0.15-native-installer.run",
+          "digest": "sha256:6028004fb375347bbb8fe8a466799f865c18a14beca341d7b4e3142c4398507a",
+          "name": "clock-babylonian-ancient-1.0.15-native-installer.run",
+          "size": 2904
         },
         {
-          "browser_download_url": "https://github.com/Infiltrator-Projects/Clock-Babylonian-Ancient/releases/download/v1.0.14/infiltrator-clock-babylonian-ancient_1.0.14_amd64.deb",
-          "digest": "sha256:a22382763e19a362744465fa5d218e84359576af7ade0db65df0b61a2feda986",
-          "name": "infiltrator-clock-babylonian-ancient_1.0.14_amd64.deb",
-          "size": 8628
+          "browser_download_url": "https://github.com/Infiltrator-Projects/Clock-Babylonian-Ancient/releases/download/v1.0.15/infiltrator-clock-babylonian-ancient_1.0.15_amd64.deb",
+          "digest": "sha256:b0b5248f95b9178ce4d036a91438cf39e26140ae9f6a9153199c23ba2f9659ce",
+          "name": "infiltrator-clock-babylonian-ancient_1.0.15_amd64.deb",
+          "size": 8156
         }
       ],
       "draft": false,
       "prerelease": false,
-      "tag_name": "v1.0.14",
-      "target_commitish": "288088e68b82c1809fa984bc34c8c5da2d122972"
+      "tag_name": "v1.0.15",
+      "target_commitish": "410102724a7b22b3abde5d2ed66a6d6084598966"
     },
     "Clock-Babylonian-Hours": {
       "assets": [
         {
-          "browser_download_url": "https://github.com/Infiltrator-Projects/Clock-Babylonian-Hours/releases/download/v1.0.12/clock-babylonian-hours-1.0.12-native-installer.run",
-          "digest": "sha256:fad44a768b94c27d14ac9422221b256b9be7ec403238d78f6a864288be5bb038",
-          "name": "clock-babylonian-hours-1.0.12-native-installer.run",
-          "size": 2043
+          "browser_download_url": "https://github.com/Infiltrator-Projects/Clock-Babylonian-Hours/releases/download/v1.0.13/clock-babylonian-hours-1.0.13-native-installer.run",
+          "digest": "sha256:f70bd56683042066c3597104cb9c20da6b6457457b0f2f2b80cd8d34fcc827cf",
+          "name": "clock-babylonian-hours-1.0.13-native-installer.run",
+          "size": 2904
         },
         {
-          "browser_download_url": "https://github.com/Infiltrator-Projects/Clock-Babylonian-Hours/releases/download/v1.0.12/infiltrator-clock-babylonian-hours_1.0.12_amd64.deb",
-          "digest": "sha256:84a37f595c7181bf974600277ed5a09aea0ffad3ecb325de7bb1cb73773ba1a0",
-          "name": "infiltrator-clock-babylonian-hours_1.0.12_amd64.deb",
-          "size": 8736
+          "browser_download_url": "https://github.com/Infiltrator-Projects/Clock-Babylonian-Hours/releases/download/v1.0.13/infiltrator-clock-babylonian-hours_1.0.13_amd64.deb",
+          "digest": "sha256:e4c313d159f4383fab4740560e03ed4c54df6affefe09e96f4fcbd6d7fa94963",
+          "name": "infiltrator-clock-babylonian-hours_1.0.13_amd64.deb",
+          "size": 8044
         }
       ],
       "draft": false,
       "prerelease": false,
-      "tag_name": "v1.0.12",
-      "target_commitish": "9c83ecd38e78f08eed4637e894a549cf4553c7bf"
+      "tag_name": "v1.0.13",
+      "target_commitish": "ef133b5f5e4db3de2881411ae4b72a10e5962a15"
     },
     "Clock-Binary": {
       "assets": [
         {
-          "browser_download_url": "https://github.com/Infiltrator-Projects/Clock-Binary/releases/download/v1.0.14/clock-binary-1.0.14-native-installer.run",
-          "digest": "sha256:15153fe61ecde7daa713d8653f74a0a9fd5c54eb6146e301f9b7b1700c51e633",
-          "name": "clock-binary-1.0.14-native-installer.run",
-          "size": 2033
+          "browser_download_url": "https://github.com/Infiltrator-Projects/Clock-Binary/releases/download/v1.0.15/clock-binary-1.0.15-native-installer.run",
+          "digest": "sha256:f662758f2c3e26f223d9f8bc296e515dc1835869b5c1cbec8f7d39b68fec8351",
+          "name": "clock-binary-1.0.15-native-installer.run",
+          "size": 2880
         },
         {
-          "browser_download_url": "https://github.com/Infiltrator-Projects/Clock-Binary/releases/download/v1.0.14/infiltrator-clock-binary_1.0.14_amd64.deb",
-          "digest": "sha256:62e6fdaf3aaedfad6cc72d13efe7ccadae1f624cd20cba40b8526e513222440b",
-          "name": "infiltrator-clock-binary_1.0.14_amd64.deb",
-          "size": 6604
+          "browser_download_url": "https://github.com/Infiltrator-Projects/Clock-Binary/releases/download/v1.0.15/infiltrator-clock-binary_1.0.15_amd64.deb",
+          "digest": "sha256:580a3d7f8fdc2342e3cd070e2b3a50e504e89f63fe5e033bf4cf6d14fa510a35",
+          "name": "infiltrator-clock-binary_1.0.15_amd64.deb",
+          "size": 5652
         }
       ],
       "draft": false,
       "prerelease": false,
-      "tag_name": "v1.0.14",
-      "target_commitish": "bcc2cf7671c6bf9345d471de98f3f3244c141f41"
+      "tag_name": "v1.0.15",
+      "target_commitish": "ba51dce3d196d481365a1a16450a848d57d5dc9b"
     },
     "Clock-Chinese-Ke": {
       "assets": [
         {
-          "browser_download_url": "https://github.com/Infiltrator-Projects/Clock-Chinese-Ke/releases/download/v1.0.12/clock-chinese-ke-1.0.12-native-installer.run",
-          "digest": "sha256:ef3da3b0d2275dce1ae7aae3093a79849831976561357a84aa1bea174610822a",
-          "name": "clock-chinese-ke-1.0.12-native-installer.run",
-          "size": 2037
+          "browser_download_url": "https://github.com/Infiltrator-Projects/Clock-Chinese-Ke/releases/download/v1.0.13/clock-chinese-ke-1.0.13-native-installer.run",
+          "digest": "sha256:a367ca0b1254af66a3713f11144fbe60463e3ddb9fc3acb043ecbcd1635c64c1",
+          "name": "clock-chinese-ke-1.0.13-native-installer.run",
+          "size": 2900
         },
         {
-          "browser_download_url": "https://github.com/Infiltrator-Projects/Clock-Chinese-Ke/releases/download/v1.0.12/infiltrator-clock-chinese-ke_1.0.12_amd64.deb",
-          "digest": "sha256:0ca30a3c791488f4e32b355d7a3bf0836374968055760db1a8a5fd62399fa3b6",
-          "name": "infiltrator-clock-chinese-ke_1.0.12_amd64.deb",
-          "size": 6508
+          "browser_download_url": "https://github.com/Infiltrator-Projects/Clock-Chinese-Ke/releases/download/v1.0.13/infiltrator-clock-chinese-ke_1.0.13_amd64.deb",
+          "digest": "sha256:b595dd0a69c24e9335bbd2b65acb81f80531c12473506cff55c0086bb5ffe9e5",
+          "name": "infiltrator-clock-chinese-ke_1.0.13_amd64.deb",
+          "size": 5860
         }
       ],
       "draft": false,
       "prerelease": false,
-      "tag_name": "v1.0.12",
-      "target_commitish": "77d3f29fc2cc4d235e0e42cbc883727067145d5f"
+      "tag_name": "v1.0.13",
+      "target_commitish": "de62374e430b8300620b0f10579f7fe725d040b7"
     },
     "Clock-Chinese-Time": {
       "assets": [
@@ -818,42 +818,42 @@
     "Clock-Decimal": {
       "assets": [
         {
-          "browser_download_url": "https://github.com/Infiltrator-Projects/Clock-Decimal/releases/download/v1.0.14/clock-decimal-1.0.14-native-installer.run",
-          "digest": "sha256:629d95db7359d8fd49776ae84349586813fa269ff96637f36529442b22221176",
-          "name": "clock-decimal-1.0.14-native-installer.run",
-          "size": 2034
+          "browser_download_url": "https://github.com/Infiltrator-Projects/Clock-Decimal/releases/download/v1.0.15/clock-decimal-1.0.15-native-installer.run",
+          "digest": "sha256:00c9d70e85e90ae490407b3bf15055b485222d4b2900cc0e552711dda579041f",
+          "name": "clock-decimal-1.0.15-native-installer.run",
+          "size": 2895
         },
         {
-          "browser_download_url": "https://github.com/Infiltrator-Projects/Clock-Decimal/releases/download/v1.0.14/infiltrator-clock-decimal_1.0.14_amd64.deb",
-          "digest": "sha256:b31eaf8d45515170687f9b3e971ed11d0f2d5e9d47b4b3126374ac38e4bc6bdc",
-          "name": "infiltrator-clock-decimal_1.0.14_amd64.deb",
-          "size": 6812
+          "browser_download_url": "https://github.com/Infiltrator-Projects/Clock-Decimal/releases/download/v1.0.15/infiltrator-clock-decimal_1.0.15_amd64.deb",
+          "digest": "sha256:0045a29be3f57ff04c7c2413d253a7dcc34ed1b8090c195c4d834427374439b3",
+          "name": "infiltrator-clock-decimal_1.0.15_amd64.deb",
+          "size": 5468
+        }
+      ],
+      "draft": false,
+      "prerelease": false,
+      "tag_name": "v1.0.15",
+      "target_commitish": "6d620ad104c67ad9a8633f3fb2442c5dfe271660"
+    },
+    "Clock-Hexadecimal": {
+      "assets": [
+        {
+          "browser_download_url": "https://github.com/Infiltrator-Projects/Clock-Hexadecimal/releases/download/v1.0.14/clock-hexadecimal-1.0.14-native-installer.run",
+          "digest": "sha256:b17b031dace45f60dd6b0cacad629f1d63e4139446a8ab0b47065cf09da0b663",
+          "name": "clock-hexadecimal-1.0.14-native-installer.run",
+          "size": 2886
+        },
+        {
+          "browser_download_url": "https://github.com/Infiltrator-Projects/Clock-Hexadecimal/releases/download/v1.0.14/infiltrator-clock-hexadecimal_1.0.14_amd64.deb",
+          "digest": "sha256:0afb4f948e50060325339cfe12e8b335ec15de9dc6686bafd94326088588e748",
+          "name": "infiltrator-clock-hexadecimal_1.0.14_amd64.deb",
+          "size": 5288
         }
       ],
       "draft": false,
       "prerelease": false,
       "tag_name": "v1.0.14",
-      "target_commitish": "13a504acd5caf7291cf4a96543ded643602fb5ee"
-    },
-    "Clock-Hexadecimal": {
-      "assets": [
-        {
-          "browser_download_url": "https://github.com/Infiltrator-Projects/Clock-Hexadecimal/releases/download/v1.0.13/clock-hexadecimal-1.0.13-native-installer.run",
-          "digest": "sha256:9243c7917d87ee06dbcb83bb7a2cf470e89b74f226a45f1544aeb7608f2b027e",
-          "name": "clock-hexadecimal-1.0.13-native-installer.run",
-          "size": 2038
-        },
-        {
-          "browser_download_url": "https://github.com/Infiltrator-Projects/Clock-Hexadecimal/releases/download/v1.0.13/infiltrator-clock-hexadecimal_1.0.13_amd64.deb",
-          "digest": "sha256:457e5f3168b664a30c50d24679da622ec4aa934caac78e991346ef5dd2da857f",
-          "name": "infiltrator-clock-hexadecimal_1.0.13_amd64.deb",
-          "size": 6296
-        }
-      ],
-      "draft": false,
-      "prerelease": false,
-      "tag_name": "v1.0.13",
-      "target_commitish": "535c34055a1b6e9b36bf9e030f3edd83f0610f1d"
+      "target_commitish": "de414b54d41e9cd96152c0e3d676d1390ad94b73"
     },
     "Clock-Indian-Ghati": {
       "assets": [
@@ -878,122 +878,122 @@
     "Clock-Internet": {
       "assets": [
         {
-          "browser_download_url": "https://github.com/Infiltrator-Projects/Clock-Internet/releases/download/v1.0.12/clock-internet-1.0.12-native-installer.run",
-          "digest": "sha256:e3c9d713f55d89d36812323e5937795eb135a48d9ea54ae385ae125bbc38298f",
-          "name": "clock-internet-1.0.12-native-installer.run",
-          "size": 2035
+          "browser_download_url": "https://github.com/Infiltrator-Projects/Clock-Internet/releases/download/v1.0.13/clock-internet-1.0.13-native-installer.run",
+          "digest": "sha256:46a58b4802ffc82de4291931d4b7b478b4fd8af7ba5738128211649d75365483",
+          "name": "clock-internet-1.0.13-native-installer.run",
+          "size": 2888
         },
         {
-          "browser_download_url": "https://github.com/Infiltrator-Projects/Clock-Internet/releases/download/v1.0.12/infiltrator-clock-internet_1.0.12_amd64.deb",
-          "digest": "sha256:f4c46b999688e15c3b02c1e9e4ab8723e2eefad9cac7cfa5d6baaa82ec97c5cd",
-          "name": "infiltrator-clock-internet_1.0.12_amd64.deb",
-          "size": 6524
+          "browser_download_url": "https://github.com/Infiltrator-Projects/Clock-Internet/releases/download/v1.0.13/infiltrator-clock-internet_1.0.13_amd64.deb",
+          "digest": "sha256:4cf67e87c7eac8b239d13ba9ae2e62aab5a94f4552a45f81c27ab350ff28bf23",
+          "name": "infiltrator-clock-internet_1.0.13_amd64.deb",
+          "size": 5416
         }
       ],
       "draft": false,
       "prerelease": false,
-      "tag_name": "v1.0.12",
-      "target_commitish": "c9bfdfb0860ebf1c156c0a6c977cc663a18592ee"
+      "tag_name": "v1.0.13",
+      "target_commitish": "32d5caf324e706902034b408f0f528ae48272073"
     },
     "Clock-Italian-Hours": {
       "assets": [
         {
-          "browser_download_url": "https://github.com/Infiltrator-Projects/Clock-Italian-Hours/releases/download/v1.0.13/clock-italian-hours-1.0.13-native-installer.run",
-          "digest": "sha256:69fb67f38427c50732bf64c1232197e88429c04608c72f79114bbc7aea9a3686",
-          "name": "clock-italian-hours-1.0.13-native-installer.run",
-          "size": 2040
+          "browser_download_url": "https://github.com/Infiltrator-Projects/Clock-Italian-Hours/releases/download/v1.0.14/clock-italian-hours-1.0.14-native-installer.run",
+          "digest": "sha256:8643c414f365a3494bfcc152e2e17ce84762c60f56ac3b4ef1b0f724a039fe5f",
+          "name": "clock-italian-hours-1.0.14-native-installer.run",
+          "size": 2897
         },
         {
-          "browser_download_url": "https://github.com/Infiltrator-Projects/Clock-Italian-Hours/releases/download/v1.0.13/infiltrator-clock-italian-hours_1.0.13_amd64.deb",
-          "digest": "sha256:e7cf8cbd273cdfebe9e91363f561f2213836de2e2882044f0bf2256a29fdac67",
-          "name": "infiltrator-clock-italian-hours_1.0.13_amd64.deb",
-          "size": 8764
+          "browser_download_url": "https://github.com/Infiltrator-Projects/Clock-Italian-Hours/releases/download/v1.0.14/infiltrator-clock-italian-hours_1.0.14_amd64.deb",
+          "digest": "sha256:603b91e7055937f80e2c5f92093ede9c01d7e622f37ef114cec4bb55c1433874",
+          "name": "infiltrator-clock-italian-hours_1.0.14_amd64.deb",
+          "size": 7836
         }
       ],
       "draft": false,
       "prerelease": false,
-      "tag_name": "v1.0.13",
-      "target_commitish": "a29cca81975bd139471bb807fedca2fd2e4f401e"
+      "tag_name": "v1.0.14",
+      "target_commitish": "761c2f425a30353c00b447eddbb1b6075cff3ea8"
     },
     "Clock-Japanese-Temporal": {
       "assets": [
         {
-          "browser_download_url": "https://github.com/Infiltrator-Projects/Clock-Japanese-Temporal/releases/download/v1.0.13/clock-japanese-temporal-1.0.13-native-installer.run",
-          "digest": "sha256:a33ac8c8c37038ac340e33be9afc0c7de4d75bb7d2c6aa31e2420013284d44db",
-          "name": "clock-japanese-temporal-1.0.13-native-installer.run",
-          "size": 2044
+          "browser_download_url": "https://github.com/Infiltrator-Projects/Clock-Japanese-Temporal/releases/download/v1.0.14/clock-japanese-temporal-1.0.14-native-installer.run",
+          "digest": "sha256:4cf6b3c3643f2c5d6b029050f53e56d1e6ff61cc41b00075cb80aa861aa1e504",
+          "name": "clock-japanese-temporal-1.0.14-native-installer.run",
+          "size": 2903
         },
         {
-          "browser_download_url": "https://github.com/Infiltrator-Projects/Clock-Japanese-Temporal/releases/download/v1.0.13/infiltrator-clock-japanese-temporal_1.0.13_amd64.deb",
-          "digest": "sha256:c715bd17544ddcfc03ae981d1a2c47796ef54f5179f34072a563e70944c78b86",
-          "name": "infiltrator-clock-japanese-temporal_1.0.13_amd64.deb",
-          "size": 12452
+          "browser_download_url": "https://github.com/Infiltrator-Projects/Clock-Japanese-Temporal/releases/download/v1.0.14/infiltrator-clock-japanese-temporal_1.0.14_amd64.deb",
+          "digest": "sha256:8608f9f496be837634561c2b010da0079ac91b0c1bf174782fb98434cdac6768",
+          "name": "infiltrator-clock-japanese-temporal_1.0.14_amd64.deb",
+          "size": 10292
+        }
+      ],
+      "draft": false,
+      "prerelease": false,
+      "tag_name": "v1.0.14",
+      "target_commitish": "344b244109ef969545709740b398848e54673a31"
+    },
+    "Clock-Japanese-Temporal-Early": {
+      "assets": [
+        {
+          "browser_download_url": "https://github.com/Infiltrator-Projects/Clock-Japanese-Temporal-Early/releases/download/v1.0.15/clock-japanese-temporal-early-1.0.15-native-installer.run",
+          "digest": "sha256:3f46ac6c9c32970f150865ef3104ce3a81edd5c0f2f2290dfb452538e68f894c",
+          "name": "clock-japanese-temporal-early-1.0.15-native-installer.run",
+          "size": 2910
+        },
+        {
+          "browser_download_url": "https://github.com/Infiltrator-Projects/Clock-Japanese-Temporal-Early/releases/download/v1.0.15/infiltrator-clock-japanese-temporal-early_1.0.15_amd64.deb",
+          "digest": "sha256:dad4bb43ca992404c4e69c02fcf3e0992bd41980812f721314bb2abacf746aff",
+          "name": "infiltrator-clock-japanese-temporal-early_1.0.15_amd64.deb",
+          "size": 10400
+        }
+      ],
+      "draft": false,
+      "prerelease": false,
+      "tag_name": "v1.0.15",
+      "target_commitish": "429e921ae743d2a2105a8ad2bd6e67823981ed69"
+    },
+    "Clock-Julian": {
+      "assets": [
+        {
+          "browser_download_url": "https://github.com/Infiltrator-Projects/Clock-Julian/releases/download/v1.0.13/clock-julian-1.0.13-native-installer.run",
+          "digest": "sha256:e1a69825d42da0b6450469dbae195f8aaa2f4b378b7dddc57b5f2d8b80de3475",
+          "name": "clock-julian-1.0.13-native-installer.run",
+          "size": 2890
+        },
+        {
+          "browser_download_url": "https://github.com/Infiltrator-Projects/Clock-Julian/releases/download/v1.0.13/infiltrator-clock-julian_1.0.13_amd64.deb",
+          "digest": "sha256:8d11c7a88b0f04dbed378f53ca6818163048cc04d189f2332678be7d8a439be6",
+          "name": "infiltrator-clock-julian_1.0.13_amd64.deb",
+          "size": 6144
         }
       ],
       "draft": false,
       "prerelease": false,
       "tag_name": "v1.0.13",
-      "target_commitish": "28f4588ee60c7935a352d0f221fceb4c3e295e16"
-    },
-    "Clock-Japanese-Temporal-Early": {
-      "assets": [
-        {
-          "browser_download_url": "https://github.com/Infiltrator-Projects/Clock-Japanese-Temporal-Early/releases/download/v1.0.14/clock-japanese-temporal-early-1.0.14-native-installer.run",
-          "digest": "sha256:fe7f193e2ef56afd7a35e13952f3ab621dfedae6055197f16998c14d01e3d021",
-          "name": "clock-japanese-temporal-early-1.0.14-native-installer.run",
-          "size": 2050
-        },
-        {
-          "browser_download_url": "https://github.com/Infiltrator-Projects/Clock-Japanese-Temporal-Early/releases/download/v1.0.14/infiltrator-clock-japanese-temporal-early_1.0.14_amd64.deb",
-          "digest": "sha256:979df4cf9dcd442122fcb6a3087e0974873e84f5d60b8342f847df15ddb329bd",
-          "name": "infiltrator-clock-japanese-temporal-early_1.0.14_amd64.deb",
-          "size": 12436
-        }
-      ],
-      "draft": false,
-      "prerelease": false,
-      "tag_name": "v1.0.14",
-      "target_commitish": "f46cb7c0823e222b5fba42cb677cd54f8ca19971"
-    },
-    "Clock-Julian": {
-      "assets": [
-        {
-          "browser_download_url": "https://github.com/Infiltrator-Projects/Clock-Julian/releases/download/v1.0.12/clock-julian-1.0.12-native-installer.run",
-          "digest": "sha256:d47f7994472f4d7344690a4833115f23187dc6b685b217ca86a7348c29993723",
-          "name": "clock-julian-1.0.12-native-installer.run",
-          "size": 2033
-        },
-        {
-          "browser_download_url": "https://github.com/Infiltrator-Projects/Clock-Julian/releases/download/v1.0.12/infiltrator-clock-julian_1.0.12_amd64.deb",
-          "digest": "sha256:a3c9715a0a3492664a4b122c97db119510e6df84708b1c3fb971ed008a55c401",
-          "name": "infiltrator-clock-julian_1.0.12_amd64.deb",
-          "size": 6468
-        }
-      ],
-      "draft": false,
-      "prerelease": false,
-      "tag_name": "v1.0.12",
-      "target_commitish": "4dc30f0f9c4dce1ac93cf52e4b59f8d712e6aadc"
+      "target_commitish": "e3af36be8c6e1fa834230375af61063408fb6a50"
     },
     "Clock-Mean-Solar": {
       "assets": [
         {
-          "browser_download_url": "https://github.com/Infiltrator-Projects/Clock-Mean-Solar/releases/download/v1.0.14/clock-mean-solar-1.0.14-native-installer.run",
-          "digest": "sha256:e186d4f3f38e0b5ed6f72f588a4fa93d04abcd4c938af5e8de84521d913c2f95",
-          "name": "clock-mean-solar-1.0.14-native-installer.run",
-          "size": 2037
+          "browser_download_url": "https://github.com/Infiltrator-Projects/Clock-Mean-Solar/releases/download/v1.0.15/clock-mean-solar-1.0.15-native-installer.run",
+          "digest": "sha256:2c7ed429282df2a980354b19138fd3ddd7258371ceeadf891880783171a95c79",
+          "name": "clock-mean-solar-1.0.15-native-installer.run",
+          "size": 2886
         },
         {
-          "browser_download_url": "https://github.com/Infiltrator-Projects/Clock-Mean-Solar/releases/download/v1.0.14/infiltrator-clock-mean-solar_1.0.14_amd64.deb",
-          "digest": "sha256:d471936ec3e3ce55a1d02f459cdfa3164dcb53b887e69c9f5d6075422a743c4e",
-          "name": "infiltrator-clock-mean-solar_1.0.14_amd64.deb",
-          "size": 7096
+          "browser_download_url": "https://github.com/Infiltrator-Projects/Clock-Mean-Solar/releases/download/v1.0.15/infiltrator-clock-mean-solar_1.0.15_amd64.deb",
+          "digest": "sha256:58fd65e7f804f7aab7eb771e47d13dbfeeedc2281d6f4b1e144c00a55a152e48",
+          "name": "infiltrator-clock-mean-solar_1.0.15_amd64.deb",
+          "size": 5908
         }
       ],
       "draft": false,
       "prerelease": false,
-      "tag_name": "v1.0.14",
-      "target_commitish": "37abeec05279c4f2866b724f4356a9bb431d2cbc"
+      "tag_name": "v1.0.15",
+      "target_commitish": "e05ac36b6e43d96029fa64f06e57498398a8cbec"
     },
     "Clock-Modified-Julian": {
       "assets": [
@@ -1038,62 +1038,62 @@
     "Clock-Nuremberg-Solar": {
       "assets": [
         {
-          "browser_download_url": "https://github.com/Infiltrator-Projects/Clock-Nuremberg-Solar/releases/download/v1.0.13/clock-nuremberg-solar-1.0.13-native-installer.run",
-          "digest": "sha256:5273b54c9535d722ba91a711bdb9b4e6ded8184a1df0b956b574a934ccb831d1",
-          "name": "clock-nuremberg-solar-1.0.13-native-installer.run",
-          "size": 2042
+          "browser_download_url": "https://github.com/Infiltrator-Projects/Clock-Nuremberg-Solar/releases/download/v1.0.14/clock-nuremberg-solar-1.0.14-native-installer.run",
+          "digest": "sha256:a46cdde0c326faf46a0084f48607abba7280d34d9fbca0c57503f756bb43af77",
+          "name": "clock-nuremberg-solar-1.0.14-native-installer.run",
+          "size": 2896
         },
         {
-          "browser_download_url": "https://github.com/Infiltrator-Projects/Clock-Nuremberg-Solar/releases/download/v1.0.13/infiltrator-clock-nuremberg-solar_1.0.13_amd64.deb",
-          "digest": "sha256:a71385c171bdc0ca144e3ea8308d85ba23ae1d9ceffb790c11ce603c7da1c854",
-          "name": "infiltrator-clock-nuremberg-solar_1.0.13_amd64.deb",
-          "size": 9628
+          "browser_download_url": "https://github.com/Infiltrator-Projects/Clock-Nuremberg-Solar/releases/download/v1.0.14/infiltrator-clock-nuremberg-solar_1.0.14_amd64.deb",
+          "digest": "sha256:bf8304c7bdc0c1fc548408f6f51c6fb32b857f87f8a9a7a3e170c67630b69bc6",
+          "name": "infiltrator-clock-nuremberg-solar_1.0.14_amd64.deb",
+          "size": 9096
         }
       ],
       "draft": false,
       "prerelease": false,
-      "tag_name": "v1.0.13",
-      "target_commitish": "7fd26e489ad7f57c62ea151ff63567fd14613388"
+      "tag_name": "v1.0.14",
+      "target_commitish": "8058110d394df78ffbbd7d2f8f97ef77b6e8a69c"
     },
     "Clock-Roman-Temporal": {
       "assets": [
         {
-          "browser_download_url": "https://github.com/Infiltrator-Projects/Clock-Roman-Temporal/releases/download/v1.0.13/clock-roman-temporal-1.0.13-native-installer.run",
-          "digest": "sha256:930f5701bfbe6dc614528770e94ee147a51dda07e19950d57b64c4be3b569eda",
-          "name": "clock-roman-temporal-1.0.13-native-installer.run",
-          "size": 2041
+          "browser_download_url": "https://github.com/Infiltrator-Projects/Clock-Roman-Temporal/releases/download/v1.0.14/clock-roman-temporal-1.0.14-native-installer.run",
+          "digest": "sha256:d07bad61b333fc91b4e99771d01e7253578c1706b0a416e21eaeb6c2f7525f69",
+          "name": "clock-roman-temporal-1.0.14-native-installer.run",
+          "size": 2896
         },
         {
-          "browser_download_url": "https://github.com/Infiltrator-Projects/Clock-Roman-Temporal/releases/download/v1.0.13/infiltrator-clock-roman-temporal_1.0.13_amd64.deb",
-          "digest": "sha256:327595f3ff558d38f8eb64fffaa9a7854ba466498b230c442b0d032bbcd2754d",
-          "name": "infiltrator-clock-roman-temporal_1.0.13_amd64.deb",
-          "size": 11852
+          "browser_download_url": "https://github.com/Infiltrator-Projects/Clock-Roman-Temporal/releases/download/v1.0.14/infiltrator-clock-roman-temporal_1.0.14_amd64.deb",
+          "digest": "sha256:4f07f9f8f7ae8310e06af634850126f9b383ed926b44cfc0171e73dcaed493f7",
+          "name": "infiltrator-clock-roman-temporal_1.0.14_amd64.deb",
+          "size": 9736
         }
       ],
       "draft": false,
       "prerelease": false,
-      "tag_name": "v1.0.13",
-      "target_commitish": "cc8ca517d8ece0c76045826136f0dbb102ba40aa"
+      "tag_name": "v1.0.14",
+      "target_commitish": "a66fe77c19294598312e57643b3626c114ff46c8"
     },
     "Clock-Sidereal": {
       "assets": [
         {
-          "browser_download_url": "https://github.com/Infiltrator-Projects/Clock-Sidereal/releases/download/v1.0.16/clock-sidereal-1.0.16-native-installer.run",
-          "digest": "sha256:142c8d93b5d33c003f527ca4868d37586fc6f44f3da3e2d789588faea28ae6f6",
-          "name": "clock-sidereal-1.0.16-native-installer.run",
-          "size": 2035
+          "browser_download_url": "https://github.com/Infiltrator-Projects/Clock-Sidereal/releases/download/v1.0.17/clock-sidereal-1.0.17-native-installer.run",
+          "digest": "sha256:972d7b08d9b3a02cc144b1e7cfb569080efa389e3103b964adf154fc52920a6b",
+          "name": "clock-sidereal-1.0.17-native-installer.run",
+          "size": 2882
         },
         {
-          "browser_download_url": "https://github.com/Infiltrator-Projects/Clock-Sidereal/releases/download/v1.0.16/infiltrator-clock-sidereal_1.0.16_amd64.deb",
-          "digest": "sha256:723a542a654a31161d813c29c0a32e829eba312e2d54481e2a1b89738d59c0bd",
-          "name": "infiltrator-clock-sidereal_1.0.16_amd64.deb",
-          "size": 7148
+          "browser_download_url": "https://github.com/Infiltrator-Projects/Clock-Sidereal/releases/download/v1.0.17/infiltrator-clock-sidereal_1.0.17_amd64.deb",
+          "digest": "sha256:c0867ba3397a8dd3bfb694877ff9f184d1f96529e1485b3bc572cff27818ec56",
+          "name": "infiltrator-clock-sidereal_1.0.17_amd64.deb",
+          "size": 6144
         }
       ],
       "draft": false,
       "prerelease": false,
-      "tag_name": "v1.0.16",
-      "target_commitish": "94f0aee869e4103bb30eed5ec9f1699c3bb43e5a"
+      "tag_name": "v1.0.17",
+      "target_commitish": "b87daef2d55c234171904d513464e3fb89a52bf0"
     },
     "Clock-Solar": {
       "assets": [
@@ -1138,42 +1138,42 @@
     "Clock-Standard-24": {
       "assets": [
         {
-          "browser_download_url": "https://github.com/Infiltrator-Projects/Clock-Standard-24/releases/download/v1.0.12/clock-standard-24-1.0.12-native-installer.run",
-          "digest": "sha256:7951a804285619bfee83c049964af1902351b979759ffcf20ce20c4075a5b6e9",
-          "name": "clock-standard-24-1.0.12-native-installer.run",
-          "size": 2038
+          "browser_download_url": "https://github.com/Infiltrator-Projects/Clock-Standard-24/releases/download/v1.0.13/clock-standard-24-1.0.13-native-installer.run",
+          "digest": "sha256:ecc82ce7b1aff4acfe1393fa58067a8dd74c228550dc481cf6c29c39bb87f66a",
+          "name": "clock-standard-24-1.0.13-native-installer.run",
+          "size": 2887
         },
         {
-          "browser_download_url": "https://github.com/Infiltrator-Projects/Clock-Standard-24/releases/download/v1.0.12/infiltrator-clock-standard-24_1.0.12_amd64.deb",
-          "digest": "sha256:55fecba9ef6aee262e17a4bc70dbc1d84f62d26209390d838484fa7deca1b0a7",
-          "name": "infiltrator-clock-standard-24_1.0.12_amd64.deb",
-          "size": 6432
+          "browser_download_url": "https://github.com/Infiltrator-Projects/Clock-Standard-24/releases/download/v1.0.13/infiltrator-clock-standard-24_1.0.13_amd64.deb",
+          "digest": "sha256:bd55e9d79bca9c31e3801555425eab349a288112126e43a2bbbbeadd2140df3b",
+          "name": "infiltrator-clock-standard-24_1.0.13_amd64.deb",
+          "size": 5352
         }
       ],
       "draft": false,
       "prerelease": false,
-      "tag_name": "v1.0.12",
-      "target_commitish": "24dbde01a6770913bd15266c3013b0b606e00dbc"
+      "tag_name": "v1.0.13",
+      "target_commitish": "3c54afa5fd48af9354240e03edf9bb6cea8534e0"
     },
     "Clock-Unix": {
       "assets": [
         {
-          "browser_download_url": "https://github.com/Infiltrator-Projects/Clock-Unix/releases/download/v1.0.12/clock-unix-1.0.12-native-installer.run",
-          "digest": "sha256:1724cda3942f07c6345a6b8b69459c52fdc4dda422f138f4785c052a8837dcd4",
-          "name": "clock-unix-1.0.12-native-installer.run",
-          "size": 2031
+          "browser_download_url": "https://github.com/Infiltrator-Projects/Clock-Unix/releases/download/v1.0.13/clock-unix-1.0.13-native-installer.run",
+          "digest": "sha256:b88bc6e52b6350b09fa9c57f3e489022e310bb575c50b1fd774bde3e077d48ae",
+          "name": "clock-unix-1.0.13-native-installer.run",
+          "size": 2874
         },
         {
-          "browser_download_url": "https://github.com/Infiltrator-Projects/Clock-Unix/releases/download/v1.0.12/infiltrator-clock-unix_1.0.12_amd64.deb",
-          "digest": "sha256:586752048c4546eb0d7b99c3f5b6d0bb0302305692c7e096c87b0b4b99e84602",
-          "name": "infiltrator-clock-unix_1.0.12_amd64.deb",
-          "size": 6148
+          "browser_download_url": "https://github.com/Infiltrator-Projects/Clock-Unix/releases/download/v1.0.13/infiltrator-clock-unix_1.0.13_amd64.deb",
+          "digest": "sha256:5108ef998a46af2eb6023899b135897a2664ac36d2d79234eeb2f2eae3982c91",
+          "name": "infiltrator-clock-unix_1.0.13_amd64.deb",
+          "size": 5392
         }
       ],
       "draft": false,
       "prerelease": false,
-      "tag_name": "v1.0.12",
-      "target_commitish": "7902932211dda8d3eb2983e53cd6059178da3583"
+      "tag_name": "v1.0.13",
+      "target_commitish": "59217218632b2a8638caf98a50976c687de12b4e"
     },
     "Defragmenter": {
       "assets": [
@@ -1748,22 +1748,22 @@
     "Filesystem-NTFS": {
       "assets": [
         {
-          "browser_download_url": "https://github.com/Infiltrator-Projects/Filesystem-NTFS/releases/download/v1.0.43/filesystem-ntfs-1.0.43-native-installer.run",
-          "digest": "sha256:c8fd328ae803c8629c40df4cb52b3afc9abd8ff9ffa7e3caaa8e225e0df9e0ce",
-          "name": "filesystem-ntfs-1.0.43-native-installer.run",
+          "browser_download_url": "https://github.com/Infiltrator-Projects/Filesystem-NTFS/releases/download/v1.0.60/filesystem-ntfs-1.0.60-native-installer.run",
+          "digest": "sha256:cf581847456c6b287e29c65480495bc5b302f3f82bf818d10fe25666f7fbdb4c",
+          "name": "filesystem-ntfs-1.0.60-native-installer.run",
           "size": 1181
         },
         {
-          "browser_download_url": "https://github.com/Infiltrator-Projects/Filesystem-NTFS/releases/download/v1.0.43/infiltrator-filesystem-ntfs_1.0.43_amd64.deb",
-          "digest": "sha256:8381e514811ae249a7e8c6d0a05a7dccccdaa4dcad8480a00e762df848d5b4b5",
-          "name": "infiltrator-filesystem-ntfs_1.0.43_amd64.deb",
-          "size": 72760
+          "browser_download_url": "https://github.com/Infiltrator-Projects/Filesystem-NTFS/releases/download/v1.0.60/infiltrator-filesystem-ntfs_1.0.60_amd64.deb",
+          "digest": "sha256:b524fa0231b47471644bebf8dd6cddb93b52497ef97473bc768282fa7de9d615",
+          "name": "infiltrator-filesystem-ntfs_1.0.60_amd64.deb",
+          "size": 129936
         }
       ],
       "draft": false,
       "prerelease": false,
-      "tag_name": "v1.0.43",
-      "target_commitish": "6b665a3f089693ed1df83d54a797203c7d2d5528"
+      "tag_name": "v1.0.60",
+      "target_commitish": "a587efb1d1bf7575b1ae0db5a1e1122c0f273b91"
     },
     "Filesystem-OCFS2": {
       "assets": [
@@ -2028,22 +2028,22 @@
     "Filesystem-UFS1": {
       "assets": [
         {
-          "browser_download_url": "https://github.com/Infiltrator-Projects/Filesystem-UFS1/releases/download/v1.0.42/filesystem-ufs1-1.0.42-native-installer.run",
-          "digest": "sha256:70040c5d3c8f7fcd157f54292347bb1649731b14b0e3314afd905242d217e4dc",
-          "name": "filesystem-ufs1-1.0.42-native-installer.run",
+          "browser_download_url": "https://github.com/Infiltrator-Projects/Filesystem-UFS1/releases/download/v1.0.58/filesystem-ufs1-1.0.58-native-installer.run",
+          "digest": "sha256:ed7df4e913909ffde5761005f24754ce1c9ffd00f562d03a5468d18d3f8657f4",
+          "name": "filesystem-ufs1-1.0.58-native-installer.run",
           "size": 1181
         },
         {
-          "browser_download_url": "https://github.com/Infiltrator-Projects/Filesystem-UFS1/releases/download/v1.0.42/infiltrator-filesystem-ufs1_1.0.42_amd64.deb",
-          "digest": "sha256:75303b2072bbd9dd8be831e46c5d1104343d4d16489a65074da0b9411efdd20f",
-          "name": "infiltrator-filesystem-ufs1_1.0.42_amd64.deb",
-          "size": 60880
+          "browser_download_url": "https://github.com/Infiltrator-Projects/Filesystem-UFS1/releases/download/v1.0.58/infiltrator-filesystem-ufs1_1.0.58_amd64.deb",
+          "digest": "sha256:53720b14ddf865f393ce7563be073158ea55326b3bef13290c7a470f56375ba6",
+          "name": "infiltrator-filesystem-ufs1_1.0.58_amd64.deb",
+          "size": 92244
         }
       ],
       "draft": false,
       "prerelease": false,
-      "tag_name": "v1.0.42",
-      "target_commitish": "02affbd47ad6166b2ebe16169d6455a866418c91"
+      "tag_name": "v1.0.58",
+      "target_commitish": "5933af016f81c17005dc12529a43d1674355a196"
     },
     "Filesystem-UFS2": {
       "assets": [
