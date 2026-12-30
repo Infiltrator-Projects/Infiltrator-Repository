@@ -1,107 +1,179 @@
 {
-  "reason": "Publish the 17 qualified C++20 clock releases to beta APT. Check the live candidates and package digests against the GitHub releases.",
+  "reason": "Publish the 29 qualified C++20 calendar releases to beta APT. Verify the live Software Centre downloads, APT candidates and package digests against the GitHub releases.",
   "releases": [
     {
-      "repository": "Infiltrator-Projects/Clock-Babylonian-Ancient",
-      "version": "1.0.15",
-      "release_sha": "410102724a7b22b3abde5d2ed66a6d6084598966",
-      "release_published_at": "2026-12-29T23:08:29Z"
+      "repository": "Infiltrator-Projects/Calendar-Bahai",
+      "version": "1.0.19",
+      "release_sha": "8f1c7c980002a7286349e3b0cc5af63076520238",
+      "release_published_at": "2026-12-30T04:02:12Z"
     },
     {
-      "repository": "Infiltrator-Projects/Clock-Babylonian-Hours",
+      "repository": "Infiltrator-Projects/Calendar-Buddhist",
+      "version": "1.0.18",
+      "release_sha": "d33610e533fcbf2656a610a0a9386dbd75000229",
+      "release_published_at": "2026-12-30T04:06:25Z"
+    },
+    {
+      "repository": "Infiltrator-Projects/Calendar-Byzantine",
       "version": "1.0.13",
-      "release_sha": "ef133b5f5e4db3de2881411ae4b72a10e5962a15",
-      "release_published_at": "2026-12-29T23:06:34Z"
+      "release_sha": "03286a9fe861a7569f919cbf24c968566497f220",
+      "release_published_at": "2026-12-30T04:05:19Z"
     },
     {
-      "repository": "Infiltrator-Projects/Clock-Binary",
-      "version": "1.0.15",
-      "release_sha": "ba51dce3d196d481365a1a16450a848d57d5dc9b",
-      "release_published_at": "2026-12-29T23:07:42Z"
+      "repository": "Infiltrator-Projects/Calendar-Chinese",
+      "version": "1.0.21",
+      "release_sha": "308a3c8651ac2464172822a9affb2d792f7f735f",
+      "release_published_at": "2026-12-30T04:02:44Z"
     },
     {
-      "repository": "Infiltrator-Projects/Clock-Chinese-Ke",
-      "version": "1.0.13",
-      "release_sha": "de62374e430b8300620b0f10579f7fe725d040b7",
-      "release_published_at": "2026-12-29T23:06:14Z"
-    },
-    {
-      "repository": "Infiltrator-Projects/Clock-Decimal",
-      "version": "1.0.15",
-      "release_sha": "6d620ad104c67ad9a8633f3fb2442c5dfe271660",
-      "release_published_at": "2026-12-29T23:07:15Z"
-    },
-    {
-      "repository": "Infiltrator-Projects/Clock-Hexadecimal",
-      "version": "1.0.14",
-      "release_sha": "de414b54d41e9cd96152c0e3d676d1390ad94b73",
-      "release_published_at": "2026-12-29T23:10:59Z"
-    },
-    {
-      "repository": "Infiltrator-Projects/Clock-Internet",
-      "version": "1.0.13",
-      "release_sha": "32d5caf324e706902034b408f0f528ae48272073",
-      "release_published_at": "2026-12-29T23:07:05Z"
-    },
-    {
-      "repository": "Infiltrator-Projects/Clock-Italian-Hours",
-      "version": "1.0.14",
-      "release_sha": "761c2f425a30353c00b447eddbb1b6075cff3ea8",
-      "release_published_at": "2026-12-29T23:08:04Z"
-    },
-    {
-      "repository": "Infiltrator-Projects/Clock-Japanese-Temporal",
-      "version": "1.0.14",
-      "release_sha": "344b244109ef969545709740b398848e54673a31",
-      "release_published_at": "2026-12-29T23:06:55Z"
-    },
-    {
-      "repository": "Infiltrator-Projects/Clock-Japanese-Temporal-Early",
-      "version": "1.0.15",
-      "release_sha": "429e921ae743d2a2105a8ad2bd6e67823981ed69",
-      "release_published_at": "2026-12-29T23:07:43Z"
-    },
-    {
-      "repository": "Infiltrator-Projects/Clock-Julian",
-      "version": "1.0.13",
-      "release_sha": "e3af36be8c6e1fa834230375af61063408fb6a50",
-      "release_published_at": "2026-12-29T23:08:34Z"
-    },
-    {
-      "repository": "Infiltrator-Projects/Clock-Mean-Solar",
-      "version": "1.0.15",
-      "release_sha": "e05ac36b6e43d96029fa64f06e57498398a8cbec",
-      "release_published_at": "2026-12-29T23:08:36Z"
-    },
-    {
-      "repository": "Infiltrator-Projects/Clock-Nuremberg-Solar",
-      "version": "1.0.14",
-      "release_sha": "8058110d394df78ffbbd7d2f8f97ef77b6e8a69c",
-      "release_published_at": "2026-12-29T23:08:33Z"
-    },
-    {
-      "repository": "Infiltrator-Projects/Clock-Roman-Temporal",
-      "version": "1.0.14",
-      "release_sha": "a66fe77c19294598312e57643b3626c114ff46c8",
-      "release_published_at": "2026-12-29T23:08:56Z"
-    },
-    {
-      "repository": "Infiltrator-Projects/Clock-Sidereal",
+      "repository": "Infiltrator-Projects/Calendar-Coptic",
       "version": "1.0.17",
-      "release_sha": "b87daef2d55c234171904d513464e3fb89a52bf0",
-      "release_published_at": "2026-12-29T23:08:38Z"
+      "release_sha": "fdaa46f4261ff38186d82b10965b1e9d090efec7",
+      "release_published_at": "2026-12-30T04:03:49Z"
     },
     {
-      "repository": "Infiltrator-Projects/Clock-Standard-24",
-      "version": "1.0.13",
-      "release_sha": "3c54afa5fd48af9354240e03edf9bb6cea8534e0",
-      "release_published_at": "2026-12-29T23:08:15Z"
+      "repository": "Infiltrator-Projects/Calendar-Dangi",
+      "version": "1.0.19",
+      "release_sha": "116b222b00475000a4a52e03dd1cb0fe53f741c9",
+      "release_published_at": "2026-12-30T04:04:27Z"
     },
     {
-      "repository": "Infiltrator-Projects/Clock-Unix",
+      "repository": "Infiltrator-Projects/Calendar-Egyptian-Nabonassar",
+      "version": "1.0.15",
+      "release_sha": "2d152e055b948b10011f3f6dc60688fbb008c090",
+      "release_published_at": "2026-12-30T04:03:54Z"
+    },
+    {
+      "repository": "Infiltrator-Projects/Calendar-Ethiopian",
+      "version": "1.0.20",
+      "release_sha": "1ffa8fd4126abf0ce04c202d7b404c9d19d20bd6",
+      "release_published_at": "2026-12-30T04:05:45Z"
+    },
+    {
+      "repository": "Infiltrator-Projects/Calendar-Ethiopic-Amete-Alem",
+      "version": "1.0.16",
+      "release_sha": "1b58063ad4ab4ea793361e72dc57be9ae5518a47",
+      "release_published_at": "2026-12-30T04:06:44Z"
+    },
+    {
+      "repository": "Infiltrator-Projects/Calendar-French-Republican",
       "version": "1.0.13",
-      "release_sha": "59217218632b2a8638caf98a50976c687de12b4e",
-      "release_published_at": "2026-12-29T23:07:29Z"
+      "release_sha": "68f339747b313ee402f24783570ee42027f92c01",
+      "release_published_at": "2026-12-30T04:07:11Z"
+    },
+    {
+      "repository": "Infiltrator-Projects/Calendar-Gregorian",
+      "version": "1.0.16",
+      "release_sha": "6c44cb2963072a7a1cdbefb905301fe0467efc21",
+      "release_published_at": "2026-12-30T04:06:27Z"
+    },
+    {
+      "repository": "Infiltrator-Projects/Calendar-Hebrew",
+      "version": "1.0.13",
+      "release_sha": "0d49331378225d4e1661341463243e63e5499eb9",
+      "release_published_at": "2026-12-30T04:06:08Z"
+    },
+    {
+      "repository": "Infiltrator-Projects/Calendar-ISO-Week",
+      "version": "1.0.16",
+      "release_sha": "5577917a77132657502f4398695a18dd36b8ba37",
+      "release_published_at": "2026-12-30T04:05:14Z"
+    },
+    {
+      "repository": "Infiltrator-Projects/Calendar-Indian",
+      "version": "1.0.17",
+      "release_sha": "3958f96a09c9b7096506e4d8e761d46e82a1e0b8",
+      "release_published_at": "2026-12-30T04:03:55Z"
+    },
+    {
+      "repository": "Infiltrator-Projects/Calendar-International-Fixed",
+      "version": "1.0.13",
+      "release_sha": "7396824e2b2b543c3cc11689d50f2ffe016b134f",
+      "release_published_at": "2026-12-30T04:05:46Z"
+    },
+    {
+      "repository": "Infiltrator-Projects/Calendar-Islamic",
+      "version": "1.0.15",
+      "release_sha": "28e25d31956ff943aaf6e1f20205eba1c4979d0f",
+      "release_published_at": "2026-12-30T04:04:20Z"
+    },
+    {
+      "repository": "Infiltrator-Projects/Calendar-Islamic-Civil",
+      "version": "1.0.14",
+      "release_sha": "e66a1cd5bd507f65312851286c52eca98ea36f68",
+      "release_published_at": "2026-12-30T04:05:20Z"
+    },
+    {
+      "repository": "Infiltrator-Projects/Calendar-Islamic-TBLA",
+      "version": "1.0.14",
+      "release_sha": "a3d901c5b8dfc6078a21b59d3972a1d022492b20",
+      "release_published_at": "2026-12-30T04:06:50Z"
+    },
+    {
+      "repository": "Infiltrator-Projects/Calendar-Islamic-Umalqura",
+      "version": "1.0.19",
+      "release_sha": "f911db440f297c1ebb70ee15adf3043381569530",
+      "release_published_at": "2026-12-30T04:07:22Z"
+    },
+    {
+      "repository": "Infiltrator-Projects/Calendar-Japanese",
+      "version": "1.0.15",
+      "release_sha": "0285308bb6beabcec8de567dc2266c7fd4824d0c",
+      "release_published_at": "2026-12-30T04:06:23Z"
+    },
+    {
+      "repository": "Infiltrator-Projects/Calendar-Julian",
+      "version": "1.0.16",
+      "release_sha": "9ee285f794cc9a9f379a35de5a67dffe85a218d8",
+      "release_published_at": "2026-12-30T04:04:31Z"
+    },
+    {
+      "repository": "Infiltrator-Projects/Calendar-Mayan",
+      "version": "1.0.14",
+      "release_sha": "4679146dd026760da04f036df3ebe184806b66be",
+      "release_published_at": "2026-12-30T04:07:11Z"
+    },
+    {
+      "repository": "Infiltrator-Projects/Calendar-Minguo",
+      "version": "1.0.17",
+      "release_sha": "2843983e7b3563e1c4f5c3ca91231e90b49bb5c7",
+      "release_published_at": "2026-12-30T04:06:44Z"
+    },
+    {
+      "repository": "Infiltrator-Projects/Calendar-Persian",
+      "version": "1.0.15",
+      "release_sha": "62dbb568153180ff2855d610ec0f50c902dee26c",
+      "release_published_at": "2026-12-30T04:03:07Z"
+    },
+    {
+      "repository": "Infiltrator-Projects/Calendar-Positivist",
+      "version": "1.0.13",
+      "release_sha": "46fa53dce91987b8976884555ecb79dcf3d17bdb",
+      "release_published_at": "2026-12-30T04:05:25Z"
+    },
+    {
+      "repository": "Infiltrator-Projects/Calendar-Revised-Julian",
+      "version": "1.0.13",
+      "release_sha": "955a917169248c6f374818ec197f72577ad880a2",
+      "release_published_at": "2026-12-30T04:05:10Z"
+    },
+    {
+      "repository": "Infiltrator-Projects/Calendar-Roman",
+      "version": "1.0.16",
+      "release_sha": "d472a72e998c49fff61a969a948eb835b509851c",
+      "release_published_at": "2026-12-30T04:06:22Z"
+    },
+    {
+      "repository": "Infiltrator-Projects/Calendar-Swedish-Historical",
+      "version": "1.0.14",
+      "release_sha": "aa31a3aad8e602508de8d8f076e76ef4234d8d06",
+      "release_published_at": "2026-12-30T04:05:31Z"
+    },
+    {
+      "repository": "Infiltrator-Projects/Calendar-Thai-Buddhist-Solar",
+      "version": "1.0.12",
+      "release_sha": "25f2284a0160f5af46d1b3ad209377110a49339b",
+      "release_published_at": "2026-12-30T04:06:22Z"
     }
   ]
 }
