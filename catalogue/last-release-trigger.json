@@ -1,11 +1,11 @@
 {
-  "reason": "Publish the qualified C++20 EXT2 1.0.33 release to beta APT. Verify the live Software Centre download, APT candidate and package digest against the GitHub release.",
+  "reason": "Publish the qualified C++20 EXT2 1.0.34 release to beta APT. Verify the live Software Centre download, APT candidate and package digest against the GitHub release.",
   "releases": [
     {
       "repository": "Infiltrator-Projects/Filesystem-EXT2",
-      "version": "1.0.33",
-      "release_sha": "091f054e8f9e2ba1f840569d83823864be61c544",
-      "release_published_at": "2026-12-30T06:06:18Z"
+      "version": "1.0.34",
+      "release_sha": "d1224697753c5d272434c5bd4cbee6fbe7d84b80",
+      "release_published_at": "2026-12-30T07:07:05Z"
     }
   ]
 }
