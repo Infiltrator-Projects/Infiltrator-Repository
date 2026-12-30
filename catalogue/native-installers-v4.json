@@ -98,1082 +98,1082 @@
     "Calendar-Armenian-Traditional": {
       "assets": [
         {
-          "browser_download_url": "https://github.com/Infiltrator-Projects/Calendar-Armenian-Traditional/releases/download/v1.0.15/calendar-armenian-traditional-1.0.15-native-installer.run",
-          "digest": "sha256:6c70e66c2661f56aaa2fb9e71d2f46d30c457d518aa06cce7376d054d072d1a1",
-          "name": "calendar-armenian-traditional-1.0.15-native-installer.run",
-          "size": 2057
+          "browser_download_url": "https://github.com/Infiltrator-Projects/Calendar-Armenian-Traditional/releases/download/v1.0.16/calendar-armenian-traditional-1.0.16-native-installer.run",
+          "digest": "sha256:a5226418c1415ddce5be9869a21cbf3567549dd510aae416233f2b30b9a8f1d0",
+          "name": "calendar-armenian-traditional-1.0.16-native-installer.run",
+          "size": 1918
         },
         {
-          "browser_download_url": "https://github.com/Infiltrator-Projects/Calendar-Armenian-Traditional/releases/download/v1.0.15/infiltrator-calendar-armenian-traditional_1.0.15_amd64.deb",
-          "digest": "sha256:cf1154280de3e08eaaa9db38e90a0648fb6d209449625021c27030448b8593a1",
-          "name": "infiltrator-calendar-armenian-traditional_1.0.15_amd64.deb",
-          "size": 16252
+          "browser_download_url": "https://github.com/Infiltrator-Projects/Calendar-Armenian-Traditional/releases/download/v1.0.16/infiltrator-calendar-armenian-traditional_1.0.16_amd64.deb",
+          "digest": "sha256:adcbf64c4bacd95bd7eae32dfc1fa152171b7c9533a5fa3345fa0f2f839f4d39",
+          "name": "infiltrator-calendar-armenian-traditional_1.0.16_amd64.deb",
+          "size": 88568
         }
       ],
       "draft": false,
       "prerelease": false,
-      "tag_name": "v1.0.15",
-      "target_commitish": "9b2248116b2cd67ab60022582b749fa8fbea3c7f"
+      "tag_name": "v1.0.16",
+      "target_commitish": "be977edf5580c8ed2a9bcba334fb8742c636fedf"
     },
     "Calendar-Bahai": {
       "assets": [
         {
-          "browser_download_url": "https://github.com/Infiltrator-Projects/Calendar-Bahai/releases/download/v1.0.19/calendar-bahai-1.0.19-native-installer.run",
-          "digest": "sha256:e344527309ecd5d5a3973179834a48f08287f21c84ff36c90e5d09d2257445a4",
-          "name": "calendar-bahai-1.0.19-native-installer.run",
-          "size": 2042
+          "browser_download_url": "https://github.com/Infiltrator-Projects/Calendar-Bahai/releases/download/v1.0.20/calendar-bahai-1.0.20-native-installer.run",
+          "digest": "sha256:a8dd0243a8bc6c5c4520f01ed09f5326c00e1d31239cb0814e4fb336347fad1c",
+          "name": "calendar-bahai-1.0.20-native-installer.run",
+          "size": 1903
         },
         {
-          "browser_download_url": "https://github.com/Infiltrator-Projects/Calendar-Bahai/releases/download/v1.0.19/infiltrator-calendar-bahai_1.0.19_amd64.deb",
-          "digest": "sha256:d6db951fb10b747ee475d98472f71374a8d409457f09e5f9240ac02ab80dc5d3",
-          "name": "infiltrator-calendar-bahai_1.0.19_amd64.deb",
-          "size": 11220
-        }
-      ],
-      "draft": false,
-      "prerelease": false,
-      "tag_name": "v1.0.19",
-      "target_commitish": "8f1c7c980002a7286349e3b0cc5af63076520238"
-    },
-    "Calendar-Buddhist": {
-      "assets": [
-        {
-          "browser_download_url": "https://github.com/Infiltrator-Projects/Calendar-Buddhist/releases/download/v1.0.18/calendar-buddhist-1.0.18-native-installer.run",
-          "digest": "sha256:c7c53018d08f1e5ef1a22bbedf27c1b8aef71c18bf885264fd97be01f70b6b37",
-          "name": "calendar-buddhist-1.0.18-native-installer.run",
-          "size": 2045
-        },
-        {
-          "browser_download_url": "https://github.com/Infiltrator-Projects/Calendar-Buddhist/releases/download/v1.0.18/infiltrator-calendar-buddhist_1.0.18_amd64.deb",
-          "digest": "sha256:9e727dea5efb9e7e86f40456457c298531b56077c83af75316b69e1036b72fcd",
-          "name": "infiltrator-calendar-buddhist_1.0.18_amd64.deb",
-          "size": 9076
-        }
-      ],
-      "draft": false,
-      "prerelease": false,
-      "tag_name": "v1.0.18",
-      "target_commitish": "d33610e533fcbf2656a610a0a9386dbd75000229"
-    },
-    "Calendar-Byzantine": {
-      "assets": [
-        {
-          "browser_download_url": "https://github.com/Infiltrator-Projects/Calendar-Byzantine/releases/download/v1.0.13/calendar-byzantine-1.0.13-native-installer.run",
-          "digest": "sha256:d856f8a9bc8d55a4c3748f56a1e23b9fc98a8977d3dce2c73a926059c95d883b",
-          "name": "calendar-byzantine-1.0.13-native-installer.run",
-          "size": 2046
-        },
-        {
-          "browser_download_url": "https://github.com/Infiltrator-Projects/Calendar-Byzantine/releases/download/v1.0.13/infiltrator-calendar-byzantine_1.0.13_amd64.deb",
-          "digest": "sha256:e4d29a142bd073ba0360e42b17a76876d2de29b08c6db02298c09d52d7c3d72b",
-          "name": "infiltrator-calendar-byzantine_1.0.13_amd64.deb",
-          "size": 8508
-        }
-      ],
-      "draft": false,
-      "prerelease": false,
-      "tag_name": "v1.0.13",
-      "target_commitish": "03286a9fe861a7569f919cbf24c968566497f220"
-    },
-    "Calendar-Chinese": {
-      "assets": [
-        {
-          "browser_download_url": "https://github.com/Infiltrator-Projects/Calendar-Chinese/releases/download/v1.0.21/calendar-chinese-1.0.21-native-installer.run",
-          "digest": "sha256:653e6ec9474a704266dad0f3afee129eac0de5092d17b9d165eec6f49b43e1d0",
-          "name": "calendar-chinese-1.0.21-native-installer.run",
-          "size": 2044
-        },
-        {
-          "browser_download_url": "https://github.com/Infiltrator-Projects/Calendar-Chinese/releases/download/v1.0.21/infiltrator-calendar-chinese_1.0.21_amd64.deb",
-          "digest": "sha256:24384b095bd5c20d633a367e9c1f66df2e3fb15bb892e62d6adbacb2ca7ee516",
-          "name": "infiltrator-calendar-chinese_1.0.21_amd64.deb",
-          "size": 18912
-        }
-      ],
-      "draft": false,
-      "prerelease": false,
-      "tag_name": "v1.0.21",
-      "target_commitish": "308a3c8651ac2464172822a9affb2d792f7f735f"
-    },
-    "Calendar-Coptic": {
-      "assets": [
-        {
-          "browser_download_url": "https://github.com/Infiltrator-Projects/Calendar-Coptic/releases/download/v1.0.17/calendar-coptic-1.0.17-native-installer.run",
-          "digest": "sha256:c8d69004ec59ce41215ff3fde94c58ba959cfd2ac4b87ea4dc7fd620794f6d0e",
-          "name": "calendar-coptic-1.0.17-native-installer.run",
-          "size": 2043
-        },
-        {
-          "browser_download_url": "https://github.com/Infiltrator-Projects/Calendar-Coptic/releases/download/v1.0.17/infiltrator-calendar-coptic_1.0.17_amd64.deb",
-          "digest": "sha256:a881f2f2e0dd9fb21d767da897c120f4888ca5d77bc5566898f6032fb4ae0d46",
-          "name": "infiltrator-calendar-coptic_1.0.17_amd64.deb",
-          "size": 8668
-        }
-      ],
-      "draft": false,
-      "prerelease": false,
-      "tag_name": "v1.0.17",
-      "target_commitish": "fdaa46f4261ff38186d82b10965b1e9d090efec7"
-    },
-    "Calendar-Dangi": {
-      "assets": [
-        {
-          "browser_download_url": "https://github.com/Infiltrator-Projects/Calendar-Dangi/releases/download/v1.0.19/calendar-dangi-1.0.19-native-installer.run",
-          "digest": "sha256:f6b660e452d3511450dfe2438a3d3c7d654d62533117ddd608c456a5719083fc",
-          "name": "calendar-dangi-1.0.19-native-installer.run",
-          "size": 2042
-        },
-        {
-          "browser_download_url": "https://github.com/Infiltrator-Projects/Calendar-Dangi/releases/download/v1.0.19/infiltrator-calendar-dangi_1.0.19_amd64.deb",
-          "digest": "sha256:e4d953dabcd31c61dd1f529b15fdf07c3cfcf17882d28c5704d323222d631c0a",
-          "name": "infiltrator-calendar-dangi_1.0.19_amd64.deb",
-          "size": 19620
-        }
-      ],
-      "draft": false,
-      "prerelease": false,
-      "tag_name": "v1.0.19",
-      "target_commitish": "116b222b00475000a4a52e03dd1cb0fe53f741c9"
-    },
-    "Calendar-Egyptian-Nabonassar": {
-      "assets": [
-        {
-          "browser_download_url": "https://github.com/Infiltrator-Projects/Calendar-Egyptian-Nabonassar/releases/download/v1.0.15/calendar-egyptian-nabonassar-1.0.15-native-installer.run",
-          "digest": "sha256:4b9462891cd47c81d52ca64e0604ab9666d282d6ef07ed13ee1aa9e381cfe59d",
-          "name": "calendar-egyptian-nabonassar-1.0.15-native-installer.run",
-          "size": 2056
-        },
-        {
-          "browser_download_url": "https://github.com/Infiltrator-Projects/Calendar-Egyptian-Nabonassar/releases/download/v1.0.15/infiltrator-calendar-egyptian-nabonassar_1.0.15_amd64.deb",
-          "digest": "sha256:0712cace607b8b28d6781539b1eb56418e7657f7a8db59ca321b933a02a51822",
-          "name": "infiltrator-calendar-egyptian-nabonassar_1.0.15_amd64.deb",
-          "size": 7952
-        }
-      ],
-      "draft": false,
-      "prerelease": false,
-      "tag_name": "v1.0.15",
-      "target_commitish": "2d152e055b948b10011f3f6dc60688fbb008c090"
-    },
-    "Calendar-Ethiopian": {
-      "assets": [
-        {
-          "browser_download_url": "https://github.com/Infiltrator-Projects/Calendar-Ethiopian/releases/download/v1.0.20/calendar-ethiopian-1.0.20-native-installer.run",
-          "digest": "sha256:c55cce54ba24a1bb0fcb592b1f634e7cb35f57a149f8fcba0969b7ca3825dd13",
-          "name": "calendar-ethiopian-1.0.20-native-installer.run",
-          "size": 2046
-        },
-        {
-          "browser_download_url": "https://github.com/Infiltrator-Projects/Calendar-Ethiopian/releases/download/v1.0.20/infiltrator-calendar-ethiopian_1.0.20_amd64.deb",
-          "digest": "sha256:1f95c45c24b3522b1d204ea76a52edac01e8088c1d083aa7421832de3030adcf",
-          "name": "infiltrator-calendar-ethiopian_1.0.20_amd64.deb",
-          "size": 8572
+          "browser_download_url": "https://github.com/Infiltrator-Projects/Calendar-Bahai/releases/download/v1.0.20/infiltrator-calendar-bahai_1.0.20_amd64.deb",
+          "digest": "sha256:3059af57aa2a9941b58e242e15e7a489aacef1657bfae298b5d76a29b46e2525",
+          "name": "infiltrator-calendar-bahai_1.0.20_amd64.deb",
+          "size": 106068
         }
       ],
       "draft": false,
       "prerelease": false,
       "tag_name": "v1.0.20",
-      "target_commitish": "1ffa8fd4126abf0ce04c202d7b404c9d19d20bd6"
+      "target_commitish": "e56867cebfe80ba943c181a59cc8a2712fb9de4d"
+    },
+    "Calendar-Buddhist": {
+      "assets": [
+        {
+          "browser_download_url": "https://github.com/Infiltrator-Projects/Calendar-Buddhist/releases/download/v1.0.19/calendar-buddhist-1.0.19-native-installer.run",
+          "digest": "sha256:fac1c5b767bf193135efc7337ff3c6885591cd1debdf8474427d94ba2fb89464",
+          "name": "calendar-buddhist-1.0.19-native-installer.run",
+          "size": 1906
+        },
+        {
+          "browser_download_url": "https://github.com/Infiltrator-Projects/Calendar-Buddhist/releases/download/v1.0.19/infiltrator-calendar-buddhist_1.0.19_amd64.deb",
+          "digest": "sha256:ba7d420ac98cbfbb66b4d5d72852450918be47c48aae6238d0fcf4e25d801ebe",
+          "name": "infiltrator-calendar-buddhist_1.0.19_amd64.deb",
+          "size": 94480
+        }
+      ],
+      "draft": false,
+      "prerelease": false,
+      "tag_name": "v1.0.19",
+      "target_commitish": "6379a7e7e4ace88b6bb1d2b4a168b84caaa42056"
+    },
+    "Calendar-Byzantine": {
+      "assets": [
+        {
+          "browser_download_url": "https://github.com/Infiltrator-Projects/Calendar-Byzantine/releases/download/v1.0.14/calendar-byzantine-1.0.14-native-installer.run",
+          "digest": "sha256:8138145053ea2612c6fe1177041f3dfe5ebb020ed6e52af11318f3fe9dfd926a",
+          "name": "calendar-byzantine-1.0.14-native-installer.run",
+          "size": 1907
+        },
+        {
+          "browser_download_url": "https://github.com/Infiltrator-Projects/Calendar-Byzantine/releases/download/v1.0.14/infiltrator-calendar-byzantine_1.0.14_amd64.deb",
+          "digest": "sha256:9e32fe12507f04499bf792140ecfba380bfe2a3ec86e783e04888677aa76d762",
+          "name": "infiltrator-calendar-byzantine_1.0.14_amd64.deb",
+          "size": 142468
+        }
+      ],
+      "draft": false,
+      "prerelease": false,
+      "tag_name": "v1.0.14",
+      "target_commitish": "d5b5864c2aaa70924ee1f50ee4f111c37b1834f7"
+    },
+    "Calendar-Chinese": {
+      "assets": [
+        {
+          "browser_download_url": "https://github.com/Infiltrator-Projects/Calendar-Chinese/releases/download/v1.0.22/calendar-chinese-1.0.22-native-installer.run",
+          "digest": "sha256:180fce90c0d81163f2f20245b59d80880cec95d4e616c7f577654309765cf72e",
+          "name": "calendar-chinese-1.0.22-native-installer.run",
+          "size": 1905
+        },
+        {
+          "browser_download_url": "https://github.com/Infiltrator-Projects/Calendar-Chinese/releases/download/v1.0.22/infiltrator-calendar-chinese_1.0.22_amd64.deb",
+          "digest": "sha256:c6090f411dbbb8204f941f2be0c2cc6964efdef2727a7715aa292dc10bf1aec0",
+          "name": "infiltrator-calendar-chinese_1.0.22_amd64.deb",
+          "size": 192768
+        }
+      ],
+      "draft": false,
+      "prerelease": false,
+      "tag_name": "v1.0.22",
+      "target_commitish": "c7e53e2631c6fd9929151e2db814dc8ef2b10727"
+    },
+    "Calendar-Coptic": {
+      "assets": [
+        {
+          "browser_download_url": "https://github.com/Infiltrator-Projects/Calendar-Coptic/releases/download/v1.0.18/calendar-coptic-1.0.18-native-installer.run",
+          "digest": "sha256:7d8bbff37379e4e47351eafe25616520a3c4b887bd8aa8d6528401668bd340e6",
+          "name": "calendar-coptic-1.0.18-native-installer.run",
+          "size": 1904
+        },
+        {
+          "browser_download_url": "https://github.com/Infiltrator-Projects/Calendar-Coptic/releases/download/v1.0.18/infiltrator-calendar-coptic_1.0.18_amd64.deb",
+          "digest": "sha256:6e931251743a5d8867e74587daaebc9d3736021c179e72e6e35b4b294d777e33",
+          "name": "infiltrator-calendar-coptic_1.0.18_amd64.deb",
+          "size": 97752
+        }
+      ],
+      "draft": false,
+      "prerelease": false,
+      "tag_name": "v1.0.18",
+      "target_commitish": "92b282e9ebe261737e2016f7d0c82ad650fbc567"
+    },
+    "Calendar-Dangi": {
+      "assets": [
+        {
+          "browser_download_url": "https://github.com/Infiltrator-Projects/Calendar-Dangi/releases/download/v1.0.20/calendar-dangi-1.0.20-native-installer.run",
+          "digest": "sha256:c0ab327cd3597929281319dfa245e326a7f9f8f25ef57b29e6198eb4e5dd4eab",
+          "name": "calendar-dangi-1.0.20-native-installer.run",
+          "size": 1903
+        },
+        {
+          "browser_download_url": "https://github.com/Infiltrator-Projects/Calendar-Dangi/releases/download/v1.0.20/infiltrator-calendar-dangi_1.0.20_amd64.deb",
+          "digest": "sha256:53f00f3cd50e6d42a6cce1259f9553c0454e009874781968c117956afa07df5e",
+          "name": "infiltrator-calendar-dangi_1.0.20_amd64.deb",
+          "size": 192944
+        }
+      ],
+      "draft": false,
+      "prerelease": false,
+      "tag_name": "v1.0.20",
+      "target_commitish": "59fe73edacf2f2e04b501c4c098f11fb6d96d8d0"
+    },
+    "Calendar-Egyptian-Nabonassar": {
+      "assets": [
+        {
+          "browser_download_url": "https://github.com/Infiltrator-Projects/Calendar-Egyptian-Nabonassar/releases/download/v1.0.16/calendar-egyptian-nabonassar-1.0.16-native-installer.run",
+          "digest": "sha256:33ad9b9e633bff7da834d9043bd891b34b26adec668bdb349620a80dbf743651",
+          "name": "calendar-egyptian-nabonassar-1.0.16-native-installer.run",
+          "size": 1917
+        },
+        {
+          "browser_download_url": "https://github.com/Infiltrator-Projects/Calendar-Egyptian-Nabonassar/releases/download/v1.0.16/infiltrator-calendar-egyptian-nabonassar_1.0.16_amd64.deb",
+          "digest": "sha256:4b7482aa0242ee13e835e2606efa6ed59affb94605d5f87091ded4239b15feeb",
+          "name": "infiltrator-calendar-egyptian-nabonassar_1.0.16_amd64.deb",
+          "size": 140360
+        }
+      ],
+      "draft": false,
+      "prerelease": false,
+      "tag_name": "v1.0.16",
+      "target_commitish": "9364b5a71d4021b8e5809b06c0882c8a2507e063"
+    },
+    "Calendar-Ethiopian": {
+      "assets": [
+        {
+          "browser_download_url": "https://github.com/Infiltrator-Projects/Calendar-Ethiopian/releases/download/v1.0.21/calendar-ethiopian-1.0.21-native-installer.run",
+          "digest": "sha256:d299d9b49f34a6cc8e5778616e6094f412e2bb5494a5b02fca998383ecd9c014",
+          "name": "calendar-ethiopian-1.0.21-native-installer.run",
+          "size": 1907
+        },
+        {
+          "browser_download_url": "https://github.com/Infiltrator-Projects/Calendar-Ethiopian/releases/download/v1.0.21/infiltrator-calendar-ethiopian_1.0.21_amd64.deb",
+          "digest": "sha256:4be4afb57da8e8f5b1ebe70c172b990ec869812dd95b861cadee56cfb4086390",
+          "name": "infiltrator-calendar-ethiopian_1.0.21_amd64.deb",
+          "size": 96452
+        }
+      ],
+      "draft": false,
+      "prerelease": false,
+      "tag_name": "v1.0.21",
+      "target_commitish": "f36e4e205c252f6fb5bf57eb8cfd23185f4abb04"
     },
     "Calendar-Ethiopic-Amete-Alem": {
       "assets": [
         {
-          "browser_download_url": "https://github.com/Infiltrator-Projects/Calendar-Ethiopic-Amete-Alem/releases/download/v1.0.16/calendar-ethiopic-amete-alem-1.0.16-native-installer.run",
-          "digest": "sha256:f8d07e81d4df1e268eae8035962c799d77e07688ee22b9b03ac858cd014b162b",
-          "name": "calendar-ethiopic-amete-alem-1.0.16-native-installer.run",
-          "size": 2056
+          "browser_download_url": "https://github.com/Infiltrator-Projects/Calendar-Ethiopic-Amete-Alem/releases/download/v1.0.17/calendar-ethiopic-amete-alem-1.0.17-native-installer.run",
+          "digest": "sha256:1185ad844530d0445a76b6272bfe7623b69ce824fa4e95be9943d4691ebf2633",
+          "name": "calendar-ethiopic-amete-alem-1.0.17-native-installer.run",
+          "size": 1917
         },
         {
-          "browser_download_url": "https://github.com/Infiltrator-Projects/Calendar-Ethiopic-Amete-Alem/releases/download/v1.0.16/infiltrator-calendar-ethiopic-amete-alem_1.0.16_amd64.deb",
-          "digest": "sha256:ecc85121f7d323ed5f38f19cf2d021992640b800198c140749e1262f7190be01",
-          "name": "infiltrator-calendar-ethiopic-amete-alem_1.0.16_amd64.deb",
-          "size": 8368
+          "browser_download_url": "https://github.com/Infiltrator-Projects/Calendar-Ethiopic-Amete-Alem/releases/download/v1.0.17/infiltrator-calendar-ethiopic-amete-alem_1.0.17_amd64.deb",
+          "digest": "sha256:be39eb8713d2bd3cbcd8f5ffc43eddafcb85d1bb446c517cd4c3347554f4b3d2",
+          "name": "infiltrator-calendar-ethiopic-amete-alem_1.0.17_amd64.deb",
+          "size": 97312
         }
       ],
       "draft": false,
       "prerelease": false,
-      "tag_name": "v1.0.16",
-      "target_commitish": "1b58063ad4ab4ea793361e72dc57be9ae5518a47"
+      "tag_name": "v1.0.17",
+      "target_commitish": "594c6c7a42fb635f090970e1cdd0d68a66a51c83"
     },
     "Calendar-French-Republican": {
       "assets": [
         {
-          "browser_download_url": "https://github.com/Infiltrator-Projects/Calendar-French-Republican/releases/download/v1.0.13/calendar-french-republican-1.0.13-native-installer.run",
-          "digest": "sha256:c2ebf9f5c6eb7277c9fc08a4b4fc89a385b19a8f6efccaf828bbf5efbc454275",
-          "name": "calendar-french-republican-1.0.13-native-installer.run",
-          "size": 2054
+          "browser_download_url": "https://github.com/Infiltrator-Projects/Calendar-French-Republican/releases/download/v1.0.14/calendar-french-republican-1.0.14-native-installer.run",
+          "digest": "sha256:3e4677080ba4e0985c4aeb16e8cab1a670851172ab3d8e53ead58b975f4994aa",
+          "name": "calendar-french-republican-1.0.14-native-installer.run",
+          "size": 1915
         },
         {
-          "browser_download_url": "https://github.com/Infiltrator-Projects/Calendar-French-Republican/releases/download/v1.0.13/infiltrator-calendar-french-republican_1.0.13_amd64.deb",
-          "digest": "sha256:85be2d5eab2d97e7b22c0d443fa47d00e05a0a2a9b49c15bebb42fb5b8de4ada",
-          "name": "infiltrator-calendar-french-republican_1.0.13_amd64.deb",
-          "size": 8944
+          "browser_download_url": "https://github.com/Infiltrator-Projects/Calendar-French-Republican/releases/download/v1.0.14/infiltrator-calendar-french-republican_1.0.14_amd64.deb",
+          "digest": "sha256:53fee55cbc74f63f7c83ff315eacf1fbac6ac8f25731f153814bc927e5daf339",
+          "name": "infiltrator-calendar-french-republican_1.0.14_amd64.deb",
+          "size": 92888
         }
       ],
       "draft": false,
       "prerelease": false,
-      "tag_name": "v1.0.13",
-      "target_commitish": "68f339747b313ee402f24783570ee42027f92c01"
+      "tag_name": "v1.0.14",
+      "target_commitish": "916f6d5b12da55d3d1dd506b435e9c0f9628da07"
     },
     "Calendar-Gregorian": {
       "assets": [
         {
-          "browser_download_url": "https://github.com/Infiltrator-Projects/Calendar-Gregorian/releases/download/v1.0.16/calendar-gregorian-1.0.16-native-installer.run",
-          "digest": "sha256:06e2175ed3002365eab95887c0f740e46ffef8c66a53cd2edbee3c3027443024",
-          "name": "calendar-gregorian-1.0.16-native-installer.run",
-          "size": 2046
+          "browser_download_url": "https://github.com/Infiltrator-Projects/Calendar-Gregorian/releases/download/v1.0.17/calendar-gregorian-1.0.17-native-installer.run",
+          "digest": "sha256:2749e2a11528e642c511408da0b4c2d715e817966e155b799a47f76f267fd433",
+          "name": "calendar-gregorian-1.0.17-native-installer.run",
+          "size": 1907
         },
         {
-          "browser_download_url": "https://github.com/Infiltrator-Projects/Calendar-Gregorian/releases/download/v1.0.16/infiltrator-calendar-gregorian_1.0.16_amd64.deb",
-          "digest": "sha256:7371f3fcad84eb448b152b35f2237e33401d5956a8c3d4442e276a4d77a2a300",
-          "name": "infiltrator-calendar-gregorian_1.0.16_amd64.deb",
-          "size": 8708
+          "browser_download_url": "https://github.com/Infiltrator-Projects/Calendar-Gregorian/releases/download/v1.0.17/infiltrator-calendar-gregorian_1.0.17_amd64.deb",
+          "digest": "sha256:2eb29e893d64feca1b29a16b2b256094b66762dfc76a55ee93975899f2d4ebad",
+          "name": "infiltrator-calendar-gregorian_1.0.17_amd64.deb",
+          "size": 88124
         }
       ],
       "draft": false,
       "prerelease": false,
-      "tag_name": "v1.0.16",
-      "target_commitish": "6c44cb2963072a7a1cdbefb905301fe0467efc21"
+      "tag_name": "v1.0.17",
+      "target_commitish": "020057d7c9a590277a35f88b2185e86d39b4ff89"
     },
     "Calendar-Hebrew": {
       "assets": [
         {
-          "browser_download_url": "https://github.com/Infiltrator-Projects/Calendar-Hebrew/releases/download/v1.0.13/calendar-hebrew-1.0.13-native-installer.run",
-          "digest": "sha256:39d9b2d7c44c5e4f8e27d7e9d62d26ed90ad7318a08eb29751b1bb608342889b",
-          "name": "calendar-hebrew-1.0.13-native-installer.run",
-          "size": 2043
+          "browser_download_url": "https://github.com/Infiltrator-Projects/Calendar-Hebrew/releases/download/v1.0.14/calendar-hebrew-1.0.14-native-installer.run",
+          "digest": "sha256:563f7a89833cda7f8fb40a492447482942c06d4b4cda755030ffa882a2fe9093",
+          "name": "calendar-hebrew-1.0.14-native-installer.run",
+          "size": 1904
         },
         {
-          "browser_download_url": "https://github.com/Infiltrator-Projects/Calendar-Hebrew/releases/download/v1.0.13/infiltrator-calendar-hebrew_1.0.13_amd64.deb",
-          "digest": "sha256:8377d6e0906a3b7d2617fe27470171f5af000394c036c4e6c746fc1aad2c5012",
-          "name": "infiltrator-calendar-hebrew_1.0.13_amd64.deb",
-          "size": 10624
+          "browser_download_url": "https://github.com/Infiltrator-Projects/Calendar-Hebrew/releases/download/v1.0.14/infiltrator-calendar-hebrew_1.0.14_amd64.deb",
+          "digest": "sha256:257f3190af90f8bffc5589545115758601ecd185f40ee2b50eeaed30c54d133d",
+          "name": "infiltrator-calendar-hebrew_1.0.14_amd64.deb",
+          "size": 94452
         }
       ],
       "draft": false,
       "prerelease": false,
-      "tag_name": "v1.0.13",
-      "target_commitish": "0d49331378225d4e1661341463243e63e5499eb9"
+      "tag_name": "v1.0.14",
+      "target_commitish": "40605b9f9b29ebcb99361d6930d6fbe026f8f502"
     },
     "Calendar-ISO-Week": {
       "assets": [
         {
-          "browser_download_url": "https://github.com/Infiltrator-Projects/Calendar-ISO-Week/releases/download/v1.0.16/calendar-iso-week-1.0.16-native-installer.run",
-          "digest": "sha256:22547df15ee4ae86dabb125a37573e86db04393dc61be5a63b1c7193e4b90fa7",
-          "name": "calendar-iso-week-1.0.16-native-installer.run",
-          "size": 2045
+          "browser_download_url": "https://github.com/Infiltrator-Projects/Calendar-ISO-Week/releases/download/v1.0.17/calendar-iso-week-1.0.17-native-installer.run",
+          "digest": "sha256:445b04a94532319d2f0518b8df06cce3f19813e46c0626bcc5f830b7921ebb28",
+          "name": "calendar-iso-week-1.0.17-native-installer.run",
+          "size": 1906
         },
         {
-          "browser_download_url": "https://github.com/Infiltrator-Projects/Calendar-ISO-Week/releases/download/v1.0.16/infiltrator-calendar-iso-week_1.0.16_amd64.deb",
-          "digest": "sha256:877536b1f76854a05f7846c0b43418323a51e7f87098fd10694f831fb75d12a8",
-          "name": "infiltrator-calendar-iso-week_1.0.16_amd64.deb",
-          "size": 7448
+          "browser_download_url": "https://github.com/Infiltrator-Projects/Calendar-ISO-Week/releases/download/v1.0.17/infiltrator-calendar-iso-week_1.0.17_amd64.deb",
+          "digest": "sha256:fba4259664ca233f610f4ce57e3be8879c3d41c51bf6e2721cae94e8541d7a2e",
+          "name": "infiltrator-calendar-iso-week_1.0.17_amd64.deb",
+          "size": 87396
         }
       ],
       "draft": false,
       "prerelease": false,
-      "tag_name": "v1.0.16",
-      "target_commitish": "5577917a77132657502f4398695a18dd36b8ba37"
+      "tag_name": "v1.0.17",
+      "target_commitish": "a76df87bd006f203b33a4b0ad2939dc1172a1c8c"
     },
     "Calendar-Indian": {
       "assets": [
         {
-          "browser_download_url": "https://github.com/Infiltrator-Projects/Calendar-Indian/releases/download/v1.0.17/calendar-indian-1.0.17-native-installer.run",
-          "digest": "sha256:cfb346ad10512f89b8c028d42f683792808c2f0a3896e34100f3cfec3d8adf32",
-          "name": "calendar-indian-1.0.17-native-installer.run",
-          "size": 2043
+          "browser_download_url": "https://github.com/Infiltrator-Projects/Calendar-Indian/releases/download/v1.0.18/calendar-indian-1.0.18-native-installer.run",
+          "digest": "sha256:e755f2029b12585fb206cd41acdd29d8be834e9cf09d429357291d3b48a242e9",
+          "name": "calendar-indian-1.0.18-native-installer.run",
+          "size": 1904
         },
         {
-          "browser_download_url": "https://github.com/Infiltrator-Projects/Calendar-Indian/releases/download/v1.0.17/infiltrator-calendar-indian_1.0.17_amd64.deb",
-          "digest": "sha256:a432f107202f65bb303e043ffc4821a74eb18450fcccdff74badddd4df958755",
-          "name": "infiltrator-calendar-indian_1.0.17_amd64.deb",
-          "size": 8844
+          "browser_download_url": "https://github.com/Infiltrator-Projects/Calendar-Indian/releases/download/v1.0.18/infiltrator-calendar-indian_1.0.18_amd64.deb",
+          "digest": "sha256:07bcb72963e6d438d05a3d789a43b1a07efc94f9b0527fb2b5620e6c79be6c1c",
+          "name": "infiltrator-calendar-indian_1.0.18_amd64.deb",
+          "size": 98048
         }
       ],
       "draft": false,
       "prerelease": false,
-      "tag_name": "v1.0.17",
-      "target_commitish": "3958f96a09c9b7096506e4d8e761d46e82a1e0b8"
+      "tag_name": "v1.0.18",
+      "target_commitish": "fa353fd998fef41e978aabf04948e0ad8543f684"
     },
     "Calendar-International-Fixed": {
       "assets": [
         {
-          "browser_download_url": "https://github.com/Infiltrator-Projects/Calendar-International-Fixed/releases/download/v1.0.13/calendar-international-fixed-1.0.13-native-installer.run",
-          "digest": "sha256:99ebe9285374829e46333a42d2742ffadb95c8a8d322ed04f4a21c36e9a180a7",
-          "name": "calendar-international-fixed-1.0.13-native-installer.run",
-          "size": 2056
+          "browser_download_url": "https://github.com/Infiltrator-Projects/Calendar-International-Fixed/releases/download/v1.0.14/calendar-international-fixed-1.0.14-native-installer.run",
+          "digest": "sha256:00190dbd0e069fa82932c57bd14a235d4db66801d2fc6294f3f9fe2f8d0f5505",
+          "name": "calendar-international-fixed-1.0.14-native-installer.run",
+          "size": 1917
         },
         {
-          "browser_download_url": "https://github.com/Infiltrator-Projects/Calendar-International-Fixed/releases/download/v1.0.13/infiltrator-calendar-international-fixed_1.0.13_amd64.deb",
-          "digest": "sha256:f09c4a18b954039e163b745053b23604c5b64e64aecd1d3d69ae73ba76ab9bb9",
-          "name": "infiltrator-calendar-international-fixed_1.0.13_amd64.deb",
-          "size": 9160
+          "browser_download_url": "https://github.com/Infiltrator-Projects/Calendar-International-Fixed/releases/download/v1.0.14/infiltrator-calendar-international-fixed_1.0.14_amd64.deb",
+          "digest": "sha256:5165d3c45e5b7dc64cee66bfb349c8e831e9c2fd350a63bad884c752b39424e7",
+          "name": "infiltrator-calendar-international-fixed_1.0.14_amd64.deb",
+          "size": 145344
         }
       ],
       "draft": false,
       "prerelease": false,
-      "tag_name": "v1.0.13",
-      "target_commitish": "7396824e2b2b543c3cc11689d50f2ffe016b134f"
+      "tag_name": "v1.0.14",
+      "target_commitish": "93c6515e9e7f9d4c9f7db18507bd7f53b4bc9eaf"
     },
     "Calendar-Islamic": {
       "assets": [
         {
-          "browser_download_url": "https://github.com/Infiltrator-Projects/Calendar-Islamic/releases/download/v1.0.15/calendar-islamic-1.0.15-native-installer.run",
-          "digest": "sha256:f4c01539831078f9728bd6fc3a7ed8beeb810283617caf9367eb8bd939a5ec75",
-          "name": "calendar-islamic-1.0.15-native-installer.run",
-          "size": 2044
+          "browser_download_url": "https://github.com/Infiltrator-Projects/Calendar-Islamic/releases/download/v1.0.16/calendar-islamic-1.0.16-native-installer.run",
+          "digest": "sha256:d3d622dd40a1240ea3ba6dba11f41ec574268c2206da9b11851800e98a2b97b4",
+          "name": "calendar-islamic-1.0.16-native-installer.run",
+          "size": 1905
         },
         {
-          "browser_download_url": "https://github.com/Infiltrator-Projects/Calendar-Islamic/releases/download/v1.0.15/infiltrator-calendar-islamic_1.0.15_amd64.deb",
-          "digest": "sha256:3d5fb1c356380386e4c123d097ba2a33fd2df4a383592f6b08378b1ee8d65626",
-          "name": "infiltrator-calendar-islamic_1.0.15_amd64.deb",
-          "size": 11644
+          "browser_download_url": "https://github.com/Infiltrator-Projects/Calendar-Islamic/releases/download/v1.0.16/infiltrator-calendar-islamic_1.0.16_amd64.deb",
+          "digest": "sha256:c9991a3347685600b80152ac55cfe2f703005d949cb826b99e7e986c69614382",
+          "name": "infiltrator-calendar-islamic_1.0.16_amd64.deb",
+          "size": 108816
         }
       ],
       "draft": false,
       "prerelease": false,
-      "tag_name": "v1.0.15",
-      "target_commitish": "28e25d31956ff943aaf6e1f20205eba1c4979d0f"
+      "tag_name": "v1.0.16",
+      "target_commitish": "d7b364093f9f70702a2c7d6e4dc2a279c5226f42"
     },
     "Calendar-Islamic-Civil": {
       "assets": [
         {
-          "browser_download_url": "https://github.com/Infiltrator-Projects/Calendar-Islamic-Civil/releases/download/v1.0.14/calendar-islamic-civil-1.0.14-native-installer.run",
-          "digest": "sha256:7860ec9a78e9feb4b3d5cf82575d372f786afc3ca3b932164b9732c71d135e81",
-          "name": "calendar-islamic-civil-1.0.14-native-installer.run",
-          "size": 2050
+          "browser_download_url": "https://github.com/Infiltrator-Projects/Calendar-Islamic-Civil/releases/download/v1.0.15/calendar-islamic-civil-1.0.15-native-installer.run",
+          "digest": "sha256:98f6c3cc93aee642f57647b330bdc8c87eeed32a2555f4f7fad24420fb3a8e1a",
+          "name": "calendar-islamic-civil-1.0.15-native-installer.run",
+          "size": 1911
         },
         {
-          "browser_download_url": "https://github.com/Infiltrator-Projects/Calendar-Islamic-Civil/releases/download/v1.0.14/infiltrator-calendar-islamic-civil_1.0.14_amd64.deb",
-          "digest": "sha256:decf92a22ed3b19193a9b014a166542035f7a132e365326d3375f6c223388aec",
-          "name": "infiltrator-calendar-islamic-civil_1.0.14_amd64.deb",
-          "size": 9008
+          "browser_download_url": "https://github.com/Infiltrator-Projects/Calendar-Islamic-Civil/releases/download/v1.0.15/infiltrator-calendar-islamic-civil_1.0.15_amd64.deb",
+          "digest": "sha256:c8797e40fffc287b2eb25de32f4893e23cb0fe340fc66a67710ed82b3a05bb82",
+          "name": "infiltrator-calendar-islamic-civil_1.0.15_amd64.deb",
+          "size": 101140
         }
       ],
       "draft": false,
       "prerelease": false,
-      "tag_name": "v1.0.14",
-      "target_commitish": "e66a1cd5bd507f65312851286c52eca98ea36f68"
+      "tag_name": "v1.0.15",
+      "target_commitish": "c7d540d0d2d5ac7c7b887b9c465bdc3db54772cc"
     },
     "Calendar-Islamic-TBLA": {
       "assets": [
         {
-          "browser_download_url": "https://github.com/Infiltrator-Projects/Calendar-Islamic-TBLA/releases/download/v1.0.14/calendar-islamic-tbla-1.0.14-native-installer.run",
-          "digest": "sha256:d0742b0d3e5854288e37b3ffc84e5a8a337bfe8d9d9caed59635395805c0e049",
-          "name": "calendar-islamic-tbla-1.0.14-native-installer.run",
-          "size": 2049
+          "browser_download_url": "https://github.com/Infiltrator-Projects/Calendar-Islamic-TBLA/releases/download/v1.0.15/calendar-islamic-tbla-1.0.15-native-installer.run",
+          "digest": "sha256:b6dfbe7a2dd41e7ae3528bffbd4614d98c7938c8c2f3fef1d5d58352a4fe0102",
+          "name": "calendar-islamic-tbla-1.0.15-native-installer.run",
+          "size": 1910
         },
         {
-          "browser_download_url": "https://github.com/Infiltrator-Projects/Calendar-Islamic-TBLA/releases/download/v1.0.14/infiltrator-calendar-islamic-tbla_1.0.14_amd64.deb",
-          "digest": "sha256:66c06eac570bfa1ce3c1ac404f48bc5f493b1fcd6578e1fd56ad3a68ae0978c1",
-          "name": "infiltrator-calendar-islamic-tbla_1.0.14_amd64.deb",
-          "size": 9016
+          "browser_download_url": "https://github.com/Infiltrator-Projects/Calendar-Islamic-TBLA/releases/download/v1.0.15/infiltrator-calendar-islamic-tbla_1.0.15_amd64.deb",
+          "digest": "sha256:a0e261cc5ba7300f2b7cce5617fca27da468e8659edd4283979c6f70557bdde0",
+          "name": "infiltrator-calendar-islamic-tbla_1.0.15_amd64.deb",
+          "size": 101568
         }
       ],
       "draft": false,
       "prerelease": false,
-      "tag_name": "v1.0.14",
-      "target_commitish": "a3d901c5b8dfc6078a21b59d3972a1d022492b20"
+      "tag_name": "v1.0.15",
+      "target_commitish": "34a0d61e921ad87e31f784059d26f1242973d397"
     },
     "Calendar-Islamic-Umalqura": {
       "assets": [
         {
-          "browser_download_url": "https://github.com/Infiltrator-Projects/Calendar-Islamic-Umalqura/releases/download/v1.0.19/calendar-islamic-umalqura-1.0.19-native-installer.run",
-          "digest": "sha256:64c7bc5dfd78819345a8dd61b3a0e5ebb80b5bf4df2d89a69d7c21b86239b336",
-          "name": "calendar-islamic-umalqura-1.0.19-native-installer.run",
-          "size": 2053
+          "browser_download_url": "https://github.com/Infiltrator-Projects/Calendar-Islamic-Umalqura/releases/download/v1.0.20/calendar-islamic-umalqura-1.0.20-native-installer.run",
+          "digest": "sha256:7544f717f17c51b9ae767233fbd95d4405e96e54471d39519378bc0ff60dacc0",
+          "name": "calendar-islamic-umalqura-1.0.20-native-installer.run",
+          "size": 1914
         },
         {
-          "browser_download_url": "https://github.com/Infiltrator-Projects/Calendar-Islamic-Umalqura/releases/download/v1.0.19/infiltrator-calendar-islamic-umalqura_1.0.19_amd64.deb",
-          "digest": "sha256:dcc96c08b0d4061cbdb4290b9c26a36af279d22ccd6147bba73244cdd0d09da5",
-          "name": "infiltrator-calendar-islamic-umalqura_1.0.19_amd64.deb",
-          "size": 11908
+          "browser_download_url": "https://github.com/Infiltrator-Projects/Calendar-Islamic-Umalqura/releases/download/v1.0.20/infiltrator-calendar-islamic-umalqura_1.0.20_amd64.deb",
+          "digest": "sha256:94979d49bfee95a2adc81fabf2eeeae1729231ad70bd6b44154254fab4950a4a",
+          "name": "infiltrator-calendar-islamic-umalqura_1.0.20_amd64.deb",
+          "size": 114704
         }
       ],
       "draft": false,
       "prerelease": false,
-      "tag_name": "v1.0.19",
-      "target_commitish": "f911db440f297c1ebb70ee15adf3043381569530"
+      "tag_name": "v1.0.20",
+      "target_commitish": "4b0064e99a705749c40cffea2fc3d9181fbaddc5"
     },
     "Calendar-Japanese": {
       "assets": [
         {
-          "browser_download_url": "https://github.com/Infiltrator-Projects/Calendar-Japanese/releases/download/v1.0.15/calendar-japanese-1.0.15-native-installer.run",
-          "digest": "sha256:cd581a25d975c21c1a971a3d64936c5bba364a8266b35296260f8b34375fb55f",
-          "name": "calendar-japanese-1.0.15-native-installer.run",
-          "size": 2045
+          "browser_download_url": "https://github.com/Infiltrator-Projects/Calendar-Japanese/releases/download/v1.0.16/calendar-japanese-1.0.16-native-installer.run",
+          "digest": "sha256:6b1310bba48d49b23e1fedcd443f9a352ce7fdaa25e2d782f5421d6e892b54e4",
+          "name": "calendar-japanese-1.0.16-native-installer.run",
+          "size": 1906
         },
         {
-          "browser_download_url": "https://github.com/Infiltrator-Projects/Calendar-Japanese/releases/download/v1.0.15/infiltrator-calendar-japanese_1.0.15_amd64.deb",
-          "digest": "sha256:1dc33ae623054298cfe5298b99838d99c6407cf5e9d83429612e3cf16cb91c65",
-          "name": "infiltrator-calendar-japanese_1.0.15_amd64.deb",
-          "size": 9880
+          "browser_download_url": "https://github.com/Infiltrator-Projects/Calendar-Japanese/releases/download/v1.0.16/infiltrator-calendar-japanese_1.0.16_amd64.deb",
+          "digest": "sha256:1700c1d9ef62ae51a2888d156e18e05268b7114259baaf4cb15d05ad2494359e",
+          "name": "infiltrator-calendar-japanese_1.0.16_amd64.deb",
+          "size": 140860
         }
       ],
       "draft": false,
       "prerelease": false,
-      "tag_name": "v1.0.15",
-      "target_commitish": "0285308bb6beabcec8de567dc2266c7fd4824d0c"
+      "tag_name": "v1.0.16",
+      "target_commitish": "bb5f4aed27004f4a50b027a6dfacbe8561a5ca5a"
     },
     "Calendar-Julian": {
       "assets": [
         {
-          "browser_download_url": "https://github.com/Infiltrator-Projects/Calendar-Julian/releases/download/v1.0.16/calendar-julian-1.0.16-native-installer.run",
-          "digest": "sha256:1501da70b276b64347202f0864dc086c96392af2053d1f070646a690e15e3c13",
-          "name": "calendar-julian-1.0.16-native-installer.run",
-          "size": 2043
+          "browser_download_url": "https://github.com/Infiltrator-Projects/Calendar-Julian/releases/download/v1.0.17/calendar-julian-1.0.17-native-installer.run",
+          "digest": "sha256:a557c4b4a124aac34ccb7548ef3c26828a7ade8dd1b5077d2172a33b19d55b8d",
+          "name": "calendar-julian-1.0.17-native-installer.run",
+          "size": 1904
         },
         {
-          "browser_download_url": "https://github.com/Infiltrator-Projects/Calendar-Julian/releases/download/v1.0.16/infiltrator-calendar-julian_1.0.16_amd64.deb",
-          "digest": "sha256:cfbcf86e3d37a1542db58f09f74040eda17b1f1ddda5f53d6bf63d45b91ed143",
-          "name": "infiltrator-calendar-julian_1.0.16_amd64.deb",
-          "size": 8336
+          "browser_download_url": "https://github.com/Infiltrator-Projects/Calendar-Julian/releases/download/v1.0.17/infiltrator-calendar-julian_1.0.17_amd64.deb",
+          "digest": "sha256:86fe8b9758ab744dd44bf3a286a4a17a90bf25c634edd2ed51a0a51f1c986e55",
+          "name": "infiltrator-calendar-julian_1.0.17_amd64.deb",
+          "size": 140860
         }
       ],
       "draft": false,
       "prerelease": false,
-      "tag_name": "v1.0.16",
-      "target_commitish": "9ee285f794cc9a9f379a35de5a67dffe85a218d8"
+      "tag_name": "v1.0.17",
+      "target_commitish": "0b88df331f5cf1aa5c300fbe0f6ebcf0a1897201"
     },
     "Calendar-Mayan": {
       "assets": [
         {
-          "browser_download_url": "https://github.com/Infiltrator-Projects/Calendar-Mayan/releases/download/v1.0.14/calendar-mayan-1.0.14-native-installer.run",
-          "digest": "sha256:a94114c36063bcc8a89b702a9113e3355c0ceeb7530748732c1ba33bd7228ee7",
-          "name": "calendar-mayan-1.0.14-native-installer.run",
-          "size": 2042
+          "browser_download_url": "https://github.com/Infiltrator-Projects/Calendar-Mayan/releases/download/v1.0.15/calendar-mayan-1.0.15-native-installer.run",
+          "digest": "sha256:e1a69f393cf129fd40bc0b9c4523d9bb72b8f6ce72379a18ff1307196b4131e3",
+          "name": "calendar-mayan-1.0.15-native-installer.run",
+          "size": 1903
         },
         {
-          "browser_download_url": "https://github.com/Infiltrator-Projects/Calendar-Mayan/releases/download/v1.0.14/infiltrator-calendar-mayan_1.0.14_amd64.deb",
-          "digest": "sha256:b600203cc1a07135fb01712c929a1270b724da4b5baea6c0cae55a7104c14df4",
-          "name": "infiltrator-calendar-mayan_1.0.14_amd64.deb",
-          "size": 7548
+          "browser_download_url": "https://github.com/Infiltrator-Projects/Calendar-Mayan/releases/download/v1.0.15/infiltrator-calendar-mayan_1.0.15_amd64.deb",
+          "digest": "sha256:54837f78c338d6478777e8d2c3a5b4adabedecf35c5c9c6a231a3d713d620b4a",
+          "name": "infiltrator-calendar-mayan_1.0.15_amd64.deb",
+          "size": 88288
         }
       ],
       "draft": false,
       "prerelease": false,
-      "tag_name": "v1.0.14",
-      "target_commitish": "4679146dd026760da04f036df3ebe184806b66be"
+      "tag_name": "v1.0.15",
+      "target_commitish": "5d8de77be9d8be9705484ca84f20e7c74938be75"
     },
     "Calendar-Minguo": {
       "assets": [
         {
-          "browser_download_url": "https://github.com/Infiltrator-Projects/Calendar-Minguo/releases/download/v1.0.17/calendar-minguo-1.0.17-native-installer.run",
-          "digest": "sha256:e963de7e040a571d8322d46e8d206331aca0313a6f7cf6e916730cb9cc17836f",
-          "name": "calendar-minguo-1.0.17-native-installer.run",
-          "size": 2043
+          "browser_download_url": "https://github.com/Infiltrator-Projects/Calendar-Minguo/releases/download/v1.0.18/calendar-minguo-1.0.18-native-installer.run",
+          "digest": "sha256:68d0fbadc5dfe7fe58174b2deabf19e34542f1d0462cfb8c8cc1ac70a9dd866c",
+          "name": "calendar-minguo-1.0.18-native-installer.run",
+          "size": 1904
         },
         {
-          "browser_download_url": "https://github.com/Infiltrator-Projects/Calendar-Minguo/releases/download/v1.0.17/infiltrator-calendar-minguo_1.0.17_amd64.deb",
-          "digest": "sha256:b03c9729101956a717cd59f6e759e5963fd5f6b16ebe1f4359bb3fb1213c129a",
-          "name": "infiltrator-calendar-minguo_1.0.17_amd64.deb",
-          "size": 9544
+          "browser_download_url": "https://github.com/Infiltrator-Projects/Calendar-Minguo/releases/download/v1.0.18/infiltrator-calendar-minguo_1.0.18_amd64.deb",
+          "digest": "sha256:a46af1600c2b0ec0518ff48108ea0a671380f106fd256744d2dc4695c9fe6976",
+          "name": "infiltrator-calendar-minguo_1.0.18_amd64.deb",
+          "size": 137660
         }
       ],
       "draft": false,
       "prerelease": false,
-      "tag_name": "v1.0.17",
-      "target_commitish": "2843983e7b3563e1c4f5c3ca91231e90b49bb5c7"
+      "tag_name": "v1.0.18",
+      "target_commitish": "fff4240d1ec686f1b1e301dcbb6ab2c7f7875d1c"
     },
     "Calendar-Persian": {
       "assets": [
         {
-          "browser_download_url": "https://github.com/Infiltrator-Projects/Calendar-Persian/releases/download/v1.0.15/calendar-persian-1.0.15-native-installer.run",
-          "digest": "sha256:9b28aaa97496b4ac0b87c979ee52ee94465a6b8c1699ab93afc582ab663f1a6e",
-          "name": "calendar-persian-1.0.15-native-installer.run",
-          "size": 2044
+          "browser_download_url": "https://github.com/Infiltrator-Projects/Calendar-Persian/releases/download/v1.0.16/calendar-persian-1.0.16-native-installer.run",
+          "digest": "sha256:9c1e605c9c136ea8b899dd74a3b177339c1441f45526346e23efd52661a8fbc7",
+          "name": "calendar-persian-1.0.16-native-installer.run",
+          "size": 1905
         },
         {
-          "browser_download_url": "https://github.com/Infiltrator-Projects/Calendar-Persian/releases/download/v1.0.15/infiltrator-calendar-persian_1.0.15_amd64.deb",
-          "digest": "sha256:478f29bc08ee85973811f14c7b94e0becc59d6991d36afd33d5759a9a757092d",
-          "name": "infiltrator-calendar-persian_1.0.15_amd64.deb",
-          "size": 9440
-        }
-      ],
-      "draft": false,
-      "prerelease": false,
-      "tag_name": "v1.0.15",
-      "target_commitish": "62dbb568153180ff2855d610ec0f50c902dee26c"
-    },
-    "Calendar-Positivist": {
-      "assets": [
-        {
-          "browser_download_url": "https://github.com/Infiltrator-Projects/Calendar-Positivist/releases/download/v1.0.13/calendar-positivist-1.0.13-native-installer.run",
-          "digest": "sha256:84c9c0423de3473fa70112ba3e79d820006d44e7f5a750b1c5bda1d5dc7c7428",
-          "name": "calendar-positivist-1.0.13-native-installer.run",
-          "size": 2047
-        },
-        {
-          "browser_download_url": "https://github.com/Infiltrator-Projects/Calendar-Positivist/releases/download/v1.0.13/infiltrator-calendar-positivist_1.0.13_amd64.deb",
-          "digest": "sha256:3bdd947bcc51c39a513a99f4ebefdc61d482a273eeec41843e2dd01a5c9c5207",
-          "name": "infiltrator-calendar-positivist_1.0.13_amd64.deb",
-          "size": 8504
-        }
-      ],
-      "draft": false,
-      "prerelease": false,
-      "tag_name": "v1.0.13",
-      "target_commitish": "46fa53dce91987b8976884555ecb79dcf3d17bdb"
-    },
-    "Calendar-Revised-Julian": {
-      "assets": [
-        {
-          "browser_download_url": "https://github.com/Infiltrator-Projects/Calendar-Revised-Julian/releases/download/v1.0.13/calendar-revised-julian-1.0.13-native-installer.run",
-          "digest": "sha256:286f79c5eb518f4972dd21e9a67c4a63594018ff2930ae82ecb0abe1f03fb747",
-          "name": "calendar-revised-julian-1.0.13-native-installer.run",
-          "size": 2051
-        },
-        {
-          "browser_download_url": "https://github.com/Infiltrator-Projects/Calendar-Revised-Julian/releases/download/v1.0.13/infiltrator-calendar-revised-julian_1.0.13_amd64.deb",
-          "digest": "sha256:16005dbbb5572cff75ef6a6fcce160e4b75ad48a257f8c800bdf3ed00bf5ad2d",
-          "name": "infiltrator-calendar-revised-julian_1.0.13_amd64.deb",
-          "size": 7900
-        }
-      ],
-      "draft": false,
-      "prerelease": false,
-      "tag_name": "v1.0.13",
-      "target_commitish": "955a917169248c6f374818ec197f72577ad880a2"
-    },
-    "Calendar-Roman": {
-      "assets": [
-        {
-          "browser_download_url": "https://github.com/Infiltrator-Projects/Calendar-Roman/releases/download/v1.0.16/calendar-roman-1.0.16-native-installer.run",
-          "digest": "sha256:acfae4527b17bfc655979ea6678d196ed63bf40cb670874b3022b8480495fdda",
-          "name": "calendar-roman-1.0.16-native-installer.run",
-          "size": 2042
-        },
-        {
-          "browser_download_url": "https://github.com/Infiltrator-Projects/Calendar-Roman/releases/download/v1.0.16/infiltrator-calendar-roman_1.0.16_amd64.deb",
-          "digest": "sha256:7d049af652adb10cee6760eb23d1115dad1e8fa6e2a173791b6f7c7a449a5de2",
-          "name": "infiltrator-calendar-roman_1.0.16_amd64.deb",
-          "size": 8628
+          "browser_download_url": "https://github.com/Infiltrator-Projects/Calendar-Persian/releases/download/v1.0.16/infiltrator-calendar-persian_1.0.16_amd64.deb",
+          "digest": "sha256:6ad561a6950b759046c0b3e7a7e76cbaef8fd14a442c14174aad9af81183d358",
+          "name": "infiltrator-calendar-persian_1.0.16_amd64.deb",
+          "size": 97652
         }
       ],
       "draft": false,
       "prerelease": false,
       "tag_name": "v1.0.16",
-      "target_commitish": "d472a72e998c49fff61a969a948eb835b509851c"
+      "target_commitish": "e4d29ce436b91bab4aa5f65ae283011c694be24c"
     },
-    "Calendar-Swedish-Historical": {
+    "Calendar-Positivist": {
       "assets": [
         {
-          "browser_download_url": "https://github.com/Infiltrator-Projects/Calendar-Swedish-Historical/releases/download/v1.0.14/calendar-swedish-historical-1.0.14-native-installer.run",
-          "digest": "sha256:067e0d69dcf2d79160509eb5e92581f1126c4930a288b035e81e0fdf8cdcb74a",
-          "name": "calendar-swedish-historical-1.0.14-native-installer.run",
-          "size": 2055
+          "browser_download_url": "https://github.com/Infiltrator-Projects/Calendar-Positivist/releases/download/v1.0.14/calendar-positivist-1.0.14-native-installer.run",
+          "digest": "sha256:31426e62facf2230e63bba7f05eca4ad47d67324e30612b8e0235047e00551d7",
+          "name": "calendar-positivist-1.0.14-native-installer.run",
+          "size": 1908
         },
         {
-          "browser_download_url": "https://github.com/Infiltrator-Projects/Calendar-Swedish-Historical/releases/download/v1.0.14/infiltrator-calendar-swedish-historical_1.0.14_amd64.deb",
-          "digest": "sha256:2e533d89b17a70e713f69b9708e5fe2198b00fb155371bd55561789a4638b288",
-          "name": "infiltrator-calendar-swedish-historical_1.0.14_amd64.deb",
-          "size": 8544
+          "browser_download_url": "https://github.com/Infiltrator-Projects/Calendar-Positivist/releases/download/v1.0.14/infiltrator-calendar-positivist_1.0.14_amd64.deb",
+          "digest": "sha256:9ab443077724ceed3f6562886d4121438c5cecc3181e3a471ff874a55b9aea0f",
+          "name": "infiltrator-calendar-positivist_1.0.14_amd64.deb",
+          "size": 92628
         }
       ],
       "draft": false,
       "prerelease": false,
       "tag_name": "v1.0.14",
-      "target_commitish": "aa31a3aad8e602508de8d8f076e76ef4234d8d06"
+      "target_commitish": "6aca957200910270376c4416d3f2b1984b2dcd21"
     },
-    "Calendar-Thai-Buddhist-Solar": {
+    "Calendar-Revised-Julian": {
       "assets": [
         {
-          "browser_download_url": "https://github.com/Infiltrator-Projects/Calendar-Thai-Buddhist-Solar/releases/download/v1.0.12/calendar-thai-buddhist-solar-1.0.12-native-installer.run",
-          "digest": "sha256:d2dd1fda47ec4ab784c467d002219c97478ca89a0a628aff9119dca5d3b3e1d2",
-          "name": "calendar-thai-buddhist-solar-1.0.12-native-installer.run",
-          "size": 2056
+          "browser_download_url": "https://github.com/Infiltrator-Projects/Calendar-Revised-Julian/releases/download/v1.0.14/calendar-revised-julian-1.0.14-native-installer.run",
+          "digest": "sha256:cb3cd9e13113224454d1df5704ed24465124cb503dde1fcdea35fa0057fa1578",
+          "name": "calendar-revised-julian-1.0.14-native-installer.run",
+          "size": 1912
         },
         {
-          "browser_download_url": "https://github.com/Infiltrator-Projects/Calendar-Thai-Buddhist-Solar/releases/download/v1.0.12/infiltrator-calendar-thai-buddhist-solar_1.0.12_amd64.deb",
-          "digest": "sha256:65cf2ad403420eef04902601830899df6469c7128fae898bd20f4fed1842b8a0",
-          "name": "infiltrator-calendar-thai-buddhist-solar_1.0.12_amd64.deb",
-          "size": 7796
-        }
-      ],
-      "draft": false,
-      "prerelease": false,
-      "tag_name": "v1.0.12",
-      "target_commitish": "25f2284a0160f5af46d1b3ad209377110a49339b"
-    },
-    "Calendar-World": {
-      "assets": [
-        {
-          "browser_download_url": "https://github.com/Infiltrator-Projects/Calendar-World/releases/download/v1.0.14/calendar-world-1.0.14-native-installer.run",
-          "digest": "sha256:09d12dac9ceb09218f82c1c91362d27539e41783232d1cba66c94eb28ea40966",
-          "name": "calendar-world-1.0.14-native-installer.run",
-          "size": 2042
-        },
-        {
-          "browser_download_url": "https://github.com/Infiltrator-Projects/Calendar-World/releases/download/v1.0.14/infiltrator-calendar-world_1.0.14_amd64.deb",
-          "digest": "sha256:4f61b73e161db038dd87cff280bb1a64ec36a3e9afbd836fb248d0799e2f1b23",
-          "name": "infiltrator-calendar-world_1.0.14_amd64.deb",
-          "size": 17500
+          "browser_download_url": "https://github.com/Infiltrator-Projects/Calendar-Revised-Julian/releases/download/v1.0.14/infiltrator-calendar-revised-julian_1.0.14_amd64.deb",
+          "digest": "sha256:0f0d247ec1fdf01b64e31051031b4ebb7ee689f7fa0c74dc8e4f90d94827d862",
+          "name": "infiltrator-calendar-revised-julian_1.0.14_amd64.deb",
+          "size": 141496
         }
       ],
       "draft": false,
       "prerelease": false,
       "tag_name": "v1.0.14",
-      "target_commitish": "0e51c80148dc7918831b73d3823919ad3961d1d7"
+      "target_commitish": "362455b42d3a62c71b37e7ce29cf86c38987850d"
     },
-    "Clock-Babylonian-Ancient": {
+    "Calendar-Roman": {
       "assets": [
         {
-          "browser_download_url": "https://github.com/Infiltrator-Projects/Clock-Babylonian-Ancient/releases/download/v1.0.15/clock-babylonian-ancient-1.0.15-native-installer.run",
-          "digest": "sha256:6028004fb375347bbb8fe8a466799f865c18a14beca341d7b4e3142c4398507a",
-          "name": "clock-babylonian-ancient-1.0.15-native-installer.run",
-          "size": 2904
+          "browser_download_url": "https://github.com/Infiltrator-Projects/Calendar-Roman/releases/download/v1.0.17/calendar-roman-1.0.17-native-installer.run",
+          "digest": "sha256:b2431e2fde80d4fca1e50331da538a2c591b28985b261c5a1e3213ccf950e345",
+          "name": "calendar-roman-1.0.17-native-installer.run",
+          "size": 1903
         },
         {
-          "browser_download_url": "https://github.com/Infiltrator-Projects/Clock-Babylonian-Ancient/releases/download/v1.0.15/infiltrator-clock-babylonian-ancient_1.0.15_amd64.deb",
-          "digest": "sha256:b0b5248f95b9178ce4d036a91438cf39e26140ae9f6a9153199c23ba2f9659ce",
-          "name": "infiltrator-clock-babylonian-ancient_1.0.15_amd64.deb",
-          "size": 8156
-        }
-      ],
-      "draft": false,
-      "prerelease": false,
-      "tag_name": "v1.0.15",
-      "target_commitish": "410102724a7b22b3abde5d2ed66a6d6084598966"
-    },
-    "Clock-Babylonian-Hours": {
-      "assets": [
-        {
-          "browser_download_url": "https://github.com/Infiltrator-Projects/Clock-Babylonian-Hours/releases/download/v1.0.13/clock-babylonian-hours-1.0.13-native-installer.run",
-          "digest": "sha256:f70bd56683042066c3597104cb9c20da6b6457457b0f2f2b80cd8d34fcc827cf",
-          "name": "clock-babylonian-hours-1.0.13-native-installer.run",
-          "size": 2904
-        },
-        {
-          "browser_download_url": "https://github.com/Infiltrator-Projects/Clock-Babylonian-Hours/releases/download/v1.0.13/infiltrator-clock-babylonian-hours_1.0.13_amd64.deb",
-          "digest": "sha256:e4c313d159f4383fab4740560e03ed4c54df6affefe09e96f4fcbd6d7fa94963",
-          "name": "infiltrator-clock-babylonian-hours_1.0.13_amd64.deb",
-          "size": 8044
-        }
-      ],
-      "draft": false,
-      "prerelease": false,
-      "tag_name": "v1.0.13",
-      "target_commitish": "ef133b5f5e4db3de2881411ae4b72a10e5962a15"
-    },
-    "Clock-Binary": {
-      "assets": [
-        {
-          "browser_download_url": "https://github.com/Infiltrator-Projects/Clock-Binary/releases/download/v1.0.15/clock-binary-1.0.15-native-installer.run",
-          "digest": "sha256:f662758f2c3e26f223d9f8bc296e515dc1835869b5c1cbec8f7d39b68fec8351",
-          "name": "clock-binary-1.0.15-native-installer.run",
-          "size": 2880
-        },
-        {
-          "browser_download_url": "https://github.com/Infiltrator-Projects/Clock-Binary/releases/download/v1.0.15/infiltrator-clock-binary_1.0.15_amd64.deb",
-          "digest": "sha256:580a3d7f8fdc2342e3cd070e2b3a50e504e89f63fe5e033bf4cf6d14fa510a35",
-          "name": "infiltrator-clock-binary_1.0.15_amd64.deb",
-          "size": 5652
-        }
-      ],
-      "draft": false,
-      "prerelease": false,
-      "tag_name": "v1.0.15",
-      "target_commitish": "ba51dce3d196d481365a1a16450a848d57d5dc9b"
-    },
-    "Clock-Chinese-Ke": {
-      "assets": [
-        {
-          "browser_download_url": "https://github.com/Infiltrator-Projects/Clock-Chinese-Ke/releases/download/v1.0.13/clock-chinese-ke-1.0.13-native-installer.run",
-          "digest": "sha256:a367ca0b1254af66a3713f11144fbe60463e3ddb9fc3acb043ecbcd1635c64c1",
-          "name": "clock-chinese-ke-1.0.13-native-installer.run",
-          "size": 2900
-        },
-        {
-          "browser_download_url": "https://github.com/Infiltrator-Projects/Clock-Chinese-Ke/releases/download/v1.0.13/infiltrator-clock-chinese-ke_1.0.13_amd64.deb",
-          "digest": "sha256:b595dd0a69c24e9335bbd2b65acb81f80531c12473506cff55c0086bb5ffe9e5",
-          "name": "infiltrator-clock-chinese-ke_1.0.13_amd64.deb",
-          "size": 5860
-        }
-      ],
-      "draft": false,
-      "prerelease": false,
-      "tag_name": "v1.0.13",
-      "target_commitish": "de62374e430b8300620b0f10579f7fe725d040b7"
-    },
-    "Clock-Chinese-Time": {
-      "assets": [
-        {
-          "browser_download_url": "https://github.com/Infiltrator-Projects/Clock-Chinese-Time/releases/download/v1.0.13/clock-chinese-time-1.0.13-native-installer.run",
-          "digest": "sha256:5ddf62b808dc6d29cde273716d5b09c275c9ced56a9a27c478b33e2e1c6f5354",
-          "name": "clock-chinese-time-1.0.13-native-installer.run",
-          "size": 2903
-        },
-        {
-          "browser_download_url": "https://github.com/Infiltrator-Projects/Clock-Chinese-Time/releases/download/v1.0.13/infiltrator-clock-chinese-time_1.0.13_amd64.deb",
-          "digest": "sha256:267ff545064e726025bc6530b5710ad82483958d9693c8d849d4bf388c70f719",
-          "name": "infiltrator-clock-chinese-time_1.0.13_amd64.deb",
-          "size": 13964
-        }
-      ],
-      "draft": false,
-      "prerelease": false,
-      "tag_name": "v1.0.13",
-      "target_commitish": "1a7e0c86281e9fa2faf67c272c629cdb473bb6ce"
-    },
-    "Clock-Decimal": {
-      "assets": [
-        {
-          "browser_download_url": "https://github.com/Infiltrator-Projects/Clock-Decimal/releases/download/v1.0.15/clock-decimal-1.0.15-native-installer.run",
-          "digest": "sha256:00c9d70e85e90ae490407b3bf15055b485222d4b2900cc0e552711dda579041f",
-          "name": "clock-decimal-1.0.15-native-installer.run",
-          "size": 2895
-        },
-        {
-          "browser_download_url": "https://github.com/Infiltrator-Projects/Clock-Decimal/releases/download/v1.0.15/infiltrator-clock-decimal_1.0.15_amd64.deb",
-          "digest": "sha256:0045a29be3f57ff04c7c2413d253a7dcc34ed1b8090c195c4d834427374439b3",
-          "name": "infiltrator-clock-decimal_1.0.15_amd64.deb",
-          "size": 5468
-        }
-      ],
-      "draft": false,
-      "prerelease": false,
-      "tag_name": "v1.0.15",
-      "target_commitish": "6d620ad104c67ad9a8633f3fb2442c5dfe271660"
-    },
-    "Clock-Hexadecimal": {
-      "assets": [
-        {
-          "browser_download_url": "https://github.com/Infiltrator-Projects/Clock-Hexadecimal/releases/download/v1.0.14/clock-hexadecimal-1.0.14-native-installer.run",
-          "digest": "sha256:b17b031dace45f60dd6b0cacad629f1d63e4139446a8ab0b47065cf09da0b663",
-          "name": "clock-hexadecimal-1.0.14-native-installer.run",
-          "size": 2886
-        },
-        {
-          "browser_download_url": "https://github.com/Infiltrator-Projects/Clock-Hexadecimal/releases/download/v1.0.14/infiltrator-clock-hexadecimal_1.0.14_amd64.deb",
-          "digest": "sha256:0afb4f948e50060325339cfe12e8b335ec15de9dc6686bafd94326088588e748",
-          "name": "infiltrator-clock-hexadecimal_1.0.14_amd64.deb",
-          "size": 5288
-        }
-      ],
-      "draft": false,
-      "prerelease": false,
-      "tag_name": "v1.0.14",
-      "target_commitish": "de414b54d41e9cd96152c0e3d676d1390ad94b73"
-    },
-    "Clock-Indian-Ghati": {
-      "assets": [
-        {
-          "browser_download_url": "https://github.com/Infiltrator-Projects/Clock-Indian-Ghati/releases/download/v1.0.13/clock-indian-ghati-1.0.13-native-installer.run",
-          "digest": "sha256:ff0da0b5c379e5664bcf765db7c13cca142c97c3eebfe62395a76cc7aa4fbfde",
-          "name": "clock-indian-ghati-1.0.13-native-installer.run",
-          "size": 2896
-        },
-        {
-          "browser_download_url": "https://github.com/Infiltrator-Projects/Clock-Indian-Ghati/releases/download/v1.0.13/infiltrator-clock-indian-ghati_1.0.13_amd64.deb",
-          "digest": "sha256:caa272df1d8a61ec0d67ea1dbf858f4d74174d46779ede79e6f91f77e9d8d57e",
-          "name": "infiltrator-clock-indian-ghati_1.0.13_amd64.deb",
-          "size": 12308
-        }
-      ],
-      "draft": false,
-      "prerelease": false,
-      "tag_name": "v1.0.13",
-      "target_commitish": "c4d6f390e8ae0b491740e9611c8f507d66a35cb1"
-    },
-    "Clock-Internet": {
-      "assets": [
-        {
-          "browser_download_url": "https://github.com/Infiltrator-Projects/Clock-Internet/releases/download/v1.0.13/clock-internet-1.0.13-native-installer.run",
-          "digest": "sha256:46a58b4802ffc82de4291931d4b7b478b4fd8af7ba5738128211649d75365483",
-          "name": "clock-internet-1.0.13-native-installer.run",
-          "size": 2888
-        },
-        {
-          "browser_download_url": "https://github.com/Infiltrator-Projects/Clock-Internet/releases/download/v1.0.13/infiltrator-clock-internet_1.0.13_amd64.deb",
-          "digest": "sha256:4cf67e87c7eac8b239d13ba9ae2e62aab5a94f4552a45f81c27ab350ff28bf23",
-          "name": "infiltrator-clock-internet_1.0.13_amd64.deb",
-          "size": 5416
-        }
-      ],
-      "draft": false,
-      "prerelease": false,
-      "tag_name": "v1.0.13",
-      "target_commitish": "32d5caf324e706902034b408f0f528ae48272073"
-    },
-    "Clock-Italian-Hours": {
-      "assets": [
-        {
-          "browser_download_url": "https://github.com/Infiltrator-Projects/Clock-Italian-Hours/releases/download/v1.0.14/clock-italian-hours-1.0.14-native-installer.run",
-          "digest": "sha256:8643c414f365a3494bfcc152e2e17ce84762c60f56ac3b4ef1b0f724a039fe5f",
-          "name": "clock-italian-hours-1.0.14-native-installer.run",
-          "size": 2897
-        },
-        {
-          "browser_download_url": "https://github.com/Infiltrator-Projects/Clock-Italian-Hours/releases/download/v1.0.14/infiltrator-clock-italian-hours_1.0.14_amd64.deb",
-          "digest": "sha256:603b91e7055937f80e2c5f92093ede9c01d7e622f37ef114cec4bb55c1433874",
-          "name": "infiltrator-clock-italian-hours_1.0.14_amd64.deb",
-          "size": 7836
-        }
-      ],
-      "draft": false,
-      "prerelease": false,
-      "tag_name": "v1.0.14",
-      "target_commitish": "761c2f425a30353c00b447eddbb1b6075cff3ea8"
-    },
-    "Clock-Japanese-Temporal": {
-      "assets": [
-        {
-          "browser_download_url": "https://github.com/Infiltrator-Projects/Clock-Japanese-Temporal/releases/download/v1.0.14/clock-japanese-temporal-1.0.14-native-installer.run",
-          "digest": "sha256:4cf6b3c3643f2c5d6b029050f53e56d1e6ff61cc41b00075cb80aa861aa1e504",
-          "name": "clock-japanese-temporal-1.0.14-native-installer.run",
-          "size": 2903
-        },
-        {
-          "browser_download_url": "https://github.com/Infiltrator-Projects/Clock-Japanese-Temporal/releases/download/v1.0.14/infiltrator-clock-japanese-temporal_1.0.14_amd64.deb",
-          "digest": "sha256:8608f9f496be837634561c2b010da0079ac91b0c1bf174782fb98434cdac6768",
-          "name": "infiltrator-clock-japanese-temporal_1.0.14_amd64.deb",
-          "size": 10292
-        }
-      ],
-      "draft": false,
-      "prerelease": false,
-      "tag_name": "v1.0.14",
-      "target_commitish": "344b244109ef969545709740b398848e54673a31"
-    },
-    "Clock-Japanese-Temporal-Early": {
-      "assets": [
-        {
-          "browser_download_url": "https://github.com/Infiltrator-Projects/Clock-Japanese-Temporal-Early/releases/download/v1.0.15/clock-japanese-temporal-early-1.0.15-native-installer.run",
-          "digest": "sha256:3f46ac6c9c32970f150865ef3104ce3a81edd5c0f2f2290dfb452538e68f894c",
-          "name": "clock-japanese-temporal-early-1.0.15-native-installer.run",
-          "size": 2910
-        },
-        {
-          "browser_download_url": "https://github.com/Infiltrator-Projects/Clock-Japanese-Temporal-Early/releases/download/v1.0.15/infiltrator-clock-japanese-temporal-early_1.0.15_amd64.deb",
-          "digest": "sha256:dad4bb43ca992404c4e69c02fcf3e0992bd41980812f721314bb2abacf746aff",
-          "name": "infiltrator-clock-japanese-temporal-early_1.0.15_amd64.deb",
-          "size": 10400
-        }
-      ],
-      "draft": false,
-      "prerelease": false,
-      "tag_name": "v1.0.15",
-      "target_commitish": "429e921ae743d2a2105a8ad2bd6e67823981ed69"
-    },
-    "Clock-Julian": {
-      "assets": [
-        {
-          "browser_download_url": "https://github.com/Infiltrator-Projects/Clock-Julian/releases/download/v1.0.13/clock-julian-1.0.13-native-installer.run",
-          "digest": "sha256:e1a69825d42da0b6450469dbae195f8aaa2f4b378b7dddc57b5f2d8b80de3475",
-          "name": "clock-julian-1.0.13-native-installer.run",
-          "size": 2890
-        },
-        {
-          "browser_download_url": "https://github.com/Infiltrator-Projects/Clock-Julian/releases/download/v1.0.13/infiltrator-clock-julian_1.0.13_amd64.deb",
-          "digest": "sha256:8d11c7a88b0f04dbed378f53ca6818163048cc04d189f2332678be7d8a439be6",
-          "name": "infiltrator-clock-julian_1.0.13_amd64.deb",
-          "size": 6144
-        }
-      ],
-      "draft": false,
-      "prerelease": false,
-      "tag_name": "v1.0.13",
-      "target_commitish": "e3af36be8c6e1fa834230375af61063408fb6a50"
-    },
-    "Clock-Mean-Solar": {
-      "assets": [
-        {
-          "browser_download_url": "https://github.com/Infiltrator-Projects/Clock-Mean-Solar/releases/download/v1.0.15/clock-mean-solar-1.0.15-native-installer.run",
-          "digest": "sha256:2c7ed429282df2a980354b19138fd3ddd7258371ceeadf891880783171a95c79",
-          "name": "clock-mean-solar-1.0.15-native-installer.run",
-          "size": 2886
-        },
-        {
-          "browser_download_url": "https://github.com/Infiltrator-Projects/Clock-Mean-Solar/releases/download/v1.0.15/infiltrator-clock-mean-solar_1.0.15_amd64.deb",
-          "digest": "sha256:58fd65e7f804f7aab7eb771e47d13dbfeeedc2281d6f4b1e144c00a55a152e48",
-          "name": "infiltrator-clock-mean-solar_1.0.15_amd64.deb",
-          "size": 5908
-        }
-      ],
-      "draft": false,
-      "prerelease": false,
-      "tag_name": "v1.0.15",
-      "target_commitish": "e05ac36b6e43d96029fa64f06e57498398a8cbec"
-    },
-    "Clock-Modified-Julian": {
-      "assets": [
-        {
-          "browser_download_url": "https://github.com/Infiltrator-Projects/Clock-Modified-Julian/releases/download/v1.0.13/clock-modified-julian-1.0.13-native-installer.run",
-          "digest": "sha256:1aa890c874bbd89351ef03dc456df7ce7ff715bf7f1805541b8a30f59f064d5f",
-          "name": "clock-modified-julian-1.0.13-native-installer.run",
-          "size": 2895
-        },
-        {
-          "browser_download_url": "https://github.com/Infiltrator-Projects/Clock-Modified-Julian/releases/download/v1.0.13/infiltrator-clock-modified-julian_1.0.13_amd64.deb",
-          "digest": "sha256:5ed730faadfba3f6362b2d4c12811d3ba3218c8b4c9aac53ced938e7abeb7199",
-          "name": "infiltrator-clock-modified-julian_1.0.13_amd64.deb",
-          "size": 6792
-        }
-      ],
-      "draft": false,
-      "prerelease": false,
-      "tag_name": "v1.0.13",
-      "target_commitish": "482c542775e645915d30237e8f357a0ce35dbd98"
-    },
-    "Clock-Nuremberg-Hours": {
-      "assets": [
-        {
-          "browser_download_url": "https://github.com/Infiltrator-Projects/Clock-Nuremberg-Hours/releases/download/v1.0.19/clock-nuremberg-hours-1.0.19-native-installer.run",
-          "digest": "sha256:9628db21fcd5b91168d8686a2b126a72cbffbfb455d25813984e5f8d3432febd",
-          "name": "clock-nuremberg-hours-1.0.19-native-installer.run",
-          "size": 2901
-        },
-        {
-          "browser_download_url": "https://github.com/Infiltrator-Projects/Clock-Nuremberg-Hours/releases/download/v1.0.19/infiltrator-clock-nuremberg-hours_1.0.19_amd64.deb",
-          "digest": "sha256:88e755044cbe6245650031ea23098c40327e7738ebe558e6797ebad0581106d5",
-          "name": "infiltrator-clock-nuremberg-hours_1.0.19_amd64.deb",
-          "size": 12108
-        }
-      ],
-      "draft": false,
-      "prerelease": false,
-      "tag_name": "v1.0.19",
-      "target_commitish": "95edfa82e7fb2e834793e75324d1f3671a33147c"
-    },
-    "Clock-Nuremberg-Solar": {
-      "assets": [
-        {
-          "browser_download_url": "https://github.com/Infiltrator-Projects/Clock-Nuremberg-Solar/releases/download/v1.0.14/clock-nuremberg-solar-1.0.14-native-installer.run",
-          "digest": "sha256:a46cdde0c326faf46a0084f48607abba7280d34d9fbca0c57503f756bb43af77",
-          "name": "clock-nuremberg-solar-1.0.14-native-installer.run",
-          "size": 2896
-        },
-        {
-          "browser_download_url": "https://github.com/Infiltrator-Projects/Clock-Nuremberg-Solar/releases/download/v1.0.14/infiltrator-clock-nuremberg-solar_1.0.14_amd64.deb",
-          "digest": "sha256:bf8304c7bdc0c1fc548408f6f51c6fb32b857f87f8a9a7a3e170c67630b69bc6",
-          "name": "infiltrator-clock-nuremberg-solar_1.0.14_amd64.deb",
-          "size": 9096
-        }
-      ],
-      "draft": false,
-      "prerelease": false,
-      "tag_name": "v1.0.14",
-      "target_commitish": "8058110d394df78ffbbd7d2f8f97ef77b6e8a69c"
-    },
-    "Clock-Roman-Temporal": {
-      "assets": [
-        {
-          "browser_download_url": "https://github.com/Infiltrator-Projects/Clock-Roman-Temporal/releases/download/v1.0.14/clock-roman-temporal-1.0.14-native-installer.run",
-          "digest": "sha256:d07bad61b333fc91b4e99771d01e7253578c1706b0a416e21eaeb6c2f7525f69",
-          "name": "clock-roman-temporal-1.0.14-native-installer.run",
-          "size": 2896
-        },
-        {
-          "browser_download_url": "https://github.com/Infiltrator-Projects/Clock-Roman-Temporal/releases/download/v1.0.14/infiltrator-clock-roman-temporal_1.0.14_amd64.deb",
-          "digest": "sha256:4f07f9f8f7ae8310e06af634850126f9b383ed926b44cfc0171e73dcaed493f7",
-          "name": "infiltrator-clock-roman-temporal_1.0.14_amd64.deb",
-          "size": 9736
-        }
-      ],
-      "draft": false,
-      "prerelease": false,
-      "tag_name": "v1.0.14",
-      "target_commitish": "a66fe77c19294598312e57643b3626c114ff46c8"
-    },
-    "Clock-Sidereal": {
-      "assets": [
-        {
-          "browser_download_url": "https://github.com/Infiltrator-Projects/Clock-Sidereal/releases/download/v1.0.17/clock-sidereal-1.0.17-native-installer.run",
-          "digest": "sha256:972d7b08d9b3a02cc144b1e7cfb569080efa389e3103b964adf154fc52920a6b",
-          "name": "clock-sidereal-1.0.17-native-installer.run",
-          "size": 2882
-        },
-        {
-          "browser_download_url": "https://github.com/Infiltrator-Projects/Clock-Sidereal/releases/download/v1.0.17/infiltrator-clock-sidereal_1.0.17_amd64.deb",
-          "digest": "sha256:c0867ba3397a8dd3bfb694877ff9f184d1f96529e1485b3bc572cff27818ec56",
-          "name": "infiltrator-clock-sidereal_1.0.17_amd64.deb",
-          "size": 6144
+          "browser_download_url": "https://github.com/Infiltrator-Projects/Calendar-Roman/releases/download/v1.0.17/infiltrator-calendar-roman_1.0.17_amd64.deb",
+          "digest": "sha256:c27b5ae2b73041cfac23f7fe9ee4f908ccd40313ec4573a35af0b4f7dbf5debd",
+          "name": "infiltrator-calendar-roman_1.0.17_amd64.deb",
+          "size": 139544
         }
       ],
       "draft": false,
       "prerelease": false,
       "tag_name": "v1.0.17",
-      "target_commitish": "b87daef2d55c234171904d513464e3fb89a52bf0"
+      "target_commitish": "9d46568fc7c7b7bbf108869de1f6020fe67ce209"
     },
-    "Clock-Solar": {
+    "Calendar-Swedish-Historical": {
       "assets": [
         {
-          "browser_download_url": "https://github.com/Infiltrator-Projects/Clock-Solar/releases/download/v1.0.13/clock-solar-1.0.13-native-installer.run",
-          "digest": "sha256:5748a16a5bda189313934a9f8917937acc62688e7426d6d9a795a532ad2bc5fe",
-          "name": "clock-solar-1.0.13-native-installer.run",
-          "size": 2879
+          "browser_download_url": "https://github.com/Infiltrator-Projects/Calendar-Swedish-Historical/releases/download/v1.0.15/calendar-swedish-historical-1.0.15-native-installer.run",
+          "digest": "sha256:e4236a5fbd7c32326a8e8a9873a23562f716ea4aec223c31c5d5521b378b7f74",
+          "name": "calendar-swedish-historical-1.0.15-native-installer.run",
+          "size": 1916
         },
         {
-          "browser_download_url": "https://github.com/Infiltrator-Projects/Clock-Solar/releases/download/v1.0.13/infiltrator-clock-solar_1.0.13_amd64.deb",
-          "digest": "sha256:949430e29e36769589415100b380228e2bc56268cf6ce45fccd26c20029dfd67",
-          "name": "infiltrator-clock-solar_1.0.13_amd64.deb",
-          "size": 7720
+          "browser_download_url": "https://github.com/Infiltrator-Projects/Calendar-Swedish-Historical/releases/download/v1.0.15/infiltrator-calendar-swedish-historical_1.0.15_amd64.deb",
+          "digest": "sha256:8de61d469aa0ea0ad9ca04e65e60c31ea2581f9fcdaedcb02c569b9535f422a7",
+          "name": "infiltrator-calendar-swedish-historical_1.0.15_amd64.deb",
+          "size": 142012
+        }
+      ],
+      "draft": false,
+      "prerelease": false,
+      "tag_name": "v1.0.15",
+      "target_commitish": "7b85f3f74e4d54eaf2b365c1fc5e9480aa51790b"
+    },
+    "Calendar-Thai-Buddhist-Solar": {
+      "assets": [
+        {
+          "browser_download_url": "https://github.com/Infiltrator-Projects/Calendar-Thai-Buddhist-Solar/releases/download/v1.0.13/calendar-thai-buddhist-solar-1.0.13-native-installer.run",
+          "digest": "sha256:a12b4a2af82d28dde0f6d92aa72ece9a09b5fa40706f620401e58332d361595a",
+          "name": "calendar-thai-buddhist-solar-1.0.13-native-installer.run",
+          "size": 1917
+        },
+        {
+          "browser_download_url": "https://github.com/Infiltrator-Projects/Calendar-Thai-Buddhist-Solar/releases/download/v1.0.13/infiltrator-calendar-thai-buddhist-solar_1.0.13_amd64.deb",
+          "digest": "sha256:f8c7112c3704c5feb74a3e19a76baaa2a30cd8abf23adc9858510e57cae28f0a",
+          "name": "infiltrator-calendar-thai-buddhist-solar_1.0.13_amd64.deb",
+          "size": 87372
         }
       ],
       "draft": false,
       "prerelease": false,
       "tag_name": "v1.0.13",
-      "target_commitish": "3c067afe80cebc99b0ccea9a4eae68683ad24f04"
+      "target_commitish": "59b76231d55e7d01129011654872d2a34d0e38a7"
     },
-    "Clock-Standard-12": {
+    "Calendar-World": {
       "assets": [
         {
-          "browser_download_url": "https://github.com/Infiltrator-Projects/Clock-Standard-12/releases/download/v1.0.16/clock-standard-12-1.0.16-native-installer.run",
-          "digest": "sha256:a80fb19a7e21a90235d441e9b94f84ff84239717adbd5d1dd3136e17ecd8980d",
-          "name": "clock-standard-12-1.0.16-native-installer.run",
-          "size": 2887
+          "browser_download_url": "https://github.com/Infiltrator-Projects/Calendar-World/releases/download/v1.0.15/calendar-world-1.0.15-native-installer.run",
+          "digest": "sha256:4c2f1564e6a362e17d44db44489ecdd000a38b8441289a579a1888fd67a7e9cc",
+          "name": "calendar-world-1.0.15-native-installer.run",
+          "size": 1903
         },
         {
-          "browser_download_url": "https://github.com/Infiltrator-Projects/Clock-Standard-12/releases/download/v1.0.16/infiltrator-clock-standard-12_1.0.16_amd64.deb",
-          "digest": "sha256:98ad0c4d4bd771c76e544c951f788506eb970d4850554a428cee78f2c750b9de",
-          "name": "infiltrator-clock-standard-12_1.0.16_amd64.deb",
-          "size": 11368
+          "browser_download_url": "https://github.com/Infiltrator-Projects/Calendar-World/releases/download/v1.0.15/infiltrator-calendar-world_1.0.15_amd64.deb",
+          "digest": "sha256:bd2b0782608815f088fb9d792d83922e955fa6fff21d48aa438954f9f2c7338c",
+          "name": "infiltrator-calendar-world_1.0.15_amd64.deb",
+          "size": 146144
+        }
+      ],
+      "draft": false,
+      "prerelease": false,
+      "tag_name": "v1.0.15",
+      "target_commitish": "d8d6ed35e0d5eed65a1f54d84f1e230d3d056fd5"
+    },
+    "Clock-Babylonian-Ancient": {
+      "assets": [
+        {
+          "browser_download_url": "https://github.com/Infiltrator-Projects/Clock-Babylonian-Ancient/releases/download/v1.0.16/clock-babylonian-ancient-1.0.16-native-installer.run",
+          "digest": "sha256:88b6e07db0f6a5bcd2a29b59f0d5038c957622b01015501b8899aeb8202ec88c",
+          "name": "clock-babylonian-ancient-1.0.16-native-installer.run",
+          "size": 2808
+        },
+        {
+          "browser_download_url": "https://github.com/Infiltrator-Projects/Clock-Babylonian-Ancient/releases/download/v1.0.16/infiltrator-clock-babylonian-ancient_1.0.16_amd64.deb",
+          "digest": "sha256:5b38573191d9b845e4d922958fc78a6197a7c6c96b87664beca846e6397e2156",
+          "name": "infiltrator-clock-babylonian-ancient_1.0.16_amd64.deb",
+          "size": 95924
         }
       ],
       "draft": false,
       "prerelease": false,
       "tag_name": "v1.0.16",
-      "target_commitish": "aa9fdf002e7328c7198d801f9a759b4e9ee316e5"
+      "target_commitish": "5209c24fa1f6d430fe06a604b92eb83d6e69b761"
+    },
+    "Clock-Babylonian-Hours": {
+      "assets": [
+        {
+          "browser_download_url": "https://github.com/Infiltrator-Projects/Clock-Babylonian-Hours/releases/download/v1.0.14/clock-babylonian-hours-1.0.14-native-installer.run",
+          "digest": "sha256:899bea5940dc86a962eb3cb4c08378d68fc2f6ebf7f0cbcd25243c2485725919",
+          "name": "clock-babylonian-hours-1.0.14-native-installer.run",
+          "size": 2808
+        },
+        {
+          "browser_download_url": "https://github.com/Infiltrator-Projects/Clock-Babylonian-Hours/releases/download/v1.0.14/infiltrator-clock-babylonian-hours_1.0.14_amd64.deb",
+          "digest": "sha256:142b5a8faa433a115396bf29fc55755c0d262a5620039f9900f9c4bce4a4ebcb",
+          "name": "infiltrator-clock-babylonian-hours_1.0.14_amd64.deb",
+          "size": 95328
+        }
+      ],
+      "draft": false,
+      "prerelease": false,
+      "tag_name": "v1.0.14",
+      "target_commitish": "325972c8201e5d8609becc3ae08d133f6c80e0b1"
+    },
+    "Clock-Binary": {
+      "assets": [
+        {
+          "browser_download_url": "https://github.com/Infiltrator-Projects/Clock-Binary/releases/download/v1.0.16/clock-binary-1.0.16-native-installer.run",
+          "digest": "sha256:4d0c0a1325e94cf33cd0c6f1fe3002e64888f8c2c2dbac491bf9a3272b1a9035",
+          "name": "clock-binary-1.0.16-native-installer.run",
+          "size": 2784
+        },
+        {
+          "browser_download_url": "https://github.com/Infiltrator-Projects/Clock-Binary/releases/download/v1.0.16/infiltrator-clock-binary_1.0.16_amd64.deb",
+          "digest": "sha256:5ee56104aaac487265054e4303c25139866a99b1c764deb9d17fdd4feda30df6",
+          "name": "infiltrator-clock-binary_1.0.16_amd64.deb",
+          "size": 82608
+        }
+      ],
+      "draft": false,
+      "prerelease": false,
+      "tag_name": "v1.0.16",
+      "target_commitish": "0aba6d7f10f8852138ed614702624f9acd75d6ef"
+    },
+    "Clock-Chinese-Ke": {
+      "assets": [
+        {
+          "browser_download_url": "https://github.com/Infiltrator-Projects/Clock-Chinese-Ke/releases/download/v1.0.14/clock-chinese-ke-1.0.14-native-installer.run",
+          "digest": "sha256:a4ab7fa281c64cc14410d3c4cf5b8ddaf7340ecbd5a12c9a4d2de9673bddcee3",
+          "name": "clock-chinese-ke-1.0.14-native-installer.run",
+          "size": 2804
+        },
+        {
+          "browser_download_url": "https://github.com/Infiltrator-Projects/Clock-Chinese-Ke/releases/download/v1.0.14/infiltrator-clock-chinese-ke_1.0.14_amd64.deb",
+          "digest": "sha256:c164fff549510a592979fe61139e7f0dc5d3846e805fa92dbae400259494a4d8",
+          "name": "infiltrator-clock-chinese-ke_1.0.14_amd64.deb",
+          "size": 131776
+        }
+      ],
+      "draft": false,
+      "prerelease": false,
+      "tag_name": "v1.0.14",
+      "target_commitish": "b82830dda0205fd91b343f73f99317267e5325c8"
+    },
+    "Clock-Chinese-Time": {
+      "assets": [
+        {
+          "browser_download_url": "https://github.com/Infiltrator-Projects/Clock-Chinese-Time/releases/download/v1.0.14/clock-chinese-time-1.0.14-native-installer.run",
+          "digest": "sha256:992ab3de70d6893dcbcf87c6cbebc775dc57a5b88d7e117344b51ae0e04ac805",
+          "name": "clock-chinese-time-1.0.14-native-installer.run",
+          "size": 2807
+        },
+        {
+          "browser_download_url": "https://github.com/Infiltrator-Projects/Clock-Chinese-Time/releases/download/v1.0.14/infiltrator-clock-chinese-time_1.0.14_amd64.deb",
+          "digest": "sha256:1074bc490b491a2462d94bdaceefa31aea746b8c03d6d68f0077e424cc93a65e",
+          "name": "infiltrator-clock-chinese-time_1.0.14_amd64.deb",
+          "size": 139376
+        }
+      ],
+      "draft": false,
+      "prerelease": false,
+      "tag_name": "v1.0.14",
+      "target_commitish": "28b42fb098bac90dd5e8d43698bdaa848e4d0e77"
+    },
+    "Clock-Decimal": {
+      "assets": [
+        {
+          "browser_download_url": "https://github.com/Infiltrator-Projects/Clock-Decimal/releases/download/v1.0.16/clock-decimal-1.0.16-native-installer.run",
+          "digest": "sha256:6444a3f4bf11f70b4b82a7215f3264a5616d4008f0cf928d6c2a55efcc1b1aa3",
+          "name": "clock-decimal-1.0.16-native-installer.run",
+          "size": 2799
+        },
+        {
+          "browser_download_url": "https://github.com/Infiltrator-Projects/Clock-Decimal/releases/download/v1.0.16/infiltrator-clock-decimal_1.0.16_amd64.deb",
+          "digest": "sha256:e4776fccd90b484e7ad624c42a6639f0b430a402f4df517f28e14e5062703746",
+          "name": "infiltrator-clock-decimal_1.0.16_amd64.deb",
+          "size": 82336
+        }
+      ],
+      "draft": false,
+      "prerelease": false,
+      "tag_name": "v1.0.16",
+      "target_commitish": "ea225178ca84e1d022d6778b9333fa2490fe55bd"
+    },
+    "Clock-Hexadecimal": {
+      "assets": [
+        {
+          "browser_download_url": "https://github.com/Infiltrator-Projects/Clock-Hexadecimal/releases/download/v1.0.15/clock-hexadecimal-1.0.15-native-installer.run",
+          "digest": "sha256:e9bf9a9f2375cd59ef8c521ba8615730a2b3f32241a7149fd45fe57b0b43f6ff",
+          "name": "clock-hexadecimal-1.0.15-native-installer.run",
+          "size": 2790
+        },
+        {
+          "browser_download_url": "https://github.com/Infiltrator-Projects/Clock-Hexadecimal/releases/download/v1.0.15/infiltrator-clock-hexadecimal_1.0.15_amd64.deb",
+          "digest": "sha256:8e6564c473c122f1ee52ab3465be15d86d030278b68fa7297c6f6d0467616f10",
+          "name": "infiltrator-clock-hexadecimal_1.0.15_amd64.deb",
+          "size": 82344
+        }
+      ],
+      "draft": false,
+      "prerelease": false,
+      "tag_name": "v1.0.15",
+      "target_commitish": "74683bfcfa0cab40b9949da212abcde67007f907"
+    },
+    "Clock-Indian-Ghati": {
+      "assets": [
+        {
+          "browser_download_url": "https://github.com/Infiltrator-Projects/Clock-Indian-Ghati/releases/download/v1.0.14/clock-indian-ghati-1.0.14-native-installer.run",
+          "digest": "sha256:373573596698063671290278c3bd0c8079d85eb7844febd1020978c92afe4f52",
+          "name": "clock-indian-ghati-1.0.14-native-installer.run",
+          "size": 2800
+        },
+        {
+          "browser_download_url": "https://github.com/Infiltrator-Projects/Clock-Indian-Ghati/releases/download/v1.0.14/infiltrator-clock-indian-ghati_1.0.14_amd64.deb",
+          "digest": "sha256:1f78ed1de36a07eb49a2c460ff68c4176929e8a08d74ba80f92eb17b85d968cc",
+          "name": "infiltrator-clock-indian-ghati_1.0.14_amd64.deb",
+          "size": 95052
+        }
+      ],
+      "draft": false,
+      "prerelease": false,
+      "tag_name": "v1.0.14",
+      "target_commitish": "11608e2e855aec413ba9fade6d498f92a500886b"
+    },
+    "Clock-Internet": {
+      "assets": [
+        {
+          "browser_download_url": "https://github.com/Infiltrator-Projects/Clock-Internet/releases/download/v1.0.14/clock-internet-1.0.14-native-installer.run",
+          "digest": "sha256:4c83d49203f1eabb17ae6cbe3a066f3a8752c5cda622143017ee1db9005aa9a0",
+          "name": "clock-internet-1.0.14-native-installer.run",
+          "size": 2792
+        },
+        {
+          "browser_download_url": "https://github.com/Infiltrator-Projects/Clock-Internet/releases/download/v1.0.14/infiltrator-clock-internet_1.0.14_amd64.deb",
+          "digest": "sha256:c4a11eab82d25c2d03ff9bd0e430298081c23928ddb49f4d4bc606a812ee5f7f",
+          "name": "infiltrator-clock-internet_1.0.14_amd64.deb",
+          "size": 82556
+        }
+      ],
+      "draft": false,
+      "prerelease": false,
+      "tag_name": "v1.0.14",
+      "target_commitish": "bb754573854eb02009ff36184c0dd256413b3d91"
+    },
+    "Clock-Italian-Hours": {
+      "assets": [
+        {
+          "browser_download_url": "https://github.com/Infiltrator-Projects/Clock-Italian-Hours/releases/download/v1.0.15/clock-italian-hours-1.0.15-native-installer.run",
+          "digest": "sha256:1a7be3f35f88e55a0bace691113589390c553ca59f01fb860c56c138aaade92f",
+          "name": "clock-italian-hours-1.0.15-native-installer.run",
+          "size": 2801
+        },
+        {
+          "browser_download_url": "https://github.com/Infiltrator-Projects/Clock-Italian-Hours/releases/download/v1.0.15/infiltrator-clock-italian-hours_1.0.15_amd64.deb",
+          "digest": "sha256:d92dca5ffe0d5ed1426d017e8ba98a4ee04de5f6db56617d7353d92c71eaebd1",
+          "name": "infiltrator-clock-italian-hours_1.0.15_amd64.deb",
+          "size": 95152
+        }
+      ],
+      "draft": false,
+      "prerelease": false,
+      "tag_name": "v1.0.15",
+      "target_commitish": "009077ba0a73e4b60c6849b225e2e25bd8c8b0b0"
+    },
+    "Clock-Japanese-Temporal": {
+      "assets": [
+        {
+          "browser_download_url": "https://github.com/Infiltrator-Projects/Clock-Japanese-Temporal/releases/download/v1.0.15/clock-japanese-temporal-1.0.15-native-installer.run",
+          "digest": "sha256:0178f90b24cdffe1ada64a374b1059409c00104e8bb7731307f4ccd2ab1b3d42",
+          "name": "clock-japanese-temporal-1.0.15-native-installer.run",
+          "size": 2807
+        },
+        {
+          "browser_download_url": "https://github.com/Infiltrator-Projects/Clock-Japanese-Temporal/releases/download/v1.0.15/infiltrator-clock-japanese-temporal_1.0.15_amd64.deb",
+          "digest": "sha256:21dd638cff0d3c86c9b06d1d4528f0b4c1be7e1791bbf4013579e00293e3c1bc",
+          "name": "infiltrator-clock-japanese-temporal_1.0.15_amd64.deb",
+          "size": 168712
+        }
+      ],
+      "draft": false,
+      "prerelease": false,
+      "tag_name": "v1.0.15",
+      "target_commitish": "78278230dd8d8ae4f8873a915e2352b9dc0b1e8c"
+    },
+    "Clock-Japanese-Temporal-Early": {
+      "assets": [
+        {
+          "browser_download_url": "https://github.com/Infiltrator-Projects/Clock-Japanese-Temporal-Early/releases/download/v1.0.16/clock-japanese-temporal-early-1.0.16-native-installer.run",
+          "digest": "sha256:6505f169e4b097662cf1ed14b777df8bcf9632acc08e30e9f9b1dc52e91fd5cb",
+          "name": "clock-japanese-temporal-early-1.0.16-native-installer.run",
+          "size": 2814
+        },
+        {
+          "browser_download_url": "https://github.com/Infiltrator-Projects/Clock-Japanese-Temporal-Early/releases/download/v1.0.16/infiltrator-clock-japanese-temporal-early_1.0.16_amd64.deb",
+          "digest": "sha256:76b4d3a482e5977c3aa24a4795f863a79538df2efb247bcc232aeac799253958",
+          "name": "infiltrator-clock-japanese-temporal-early_1.0.16_amd64.deb",
+          "size": 168668
+        }
+      ],
+      "draft": false,
+      "prerelease": false,
+      "tag_name": "v1.0.16",
+      "target_commitish": "383cb65b076f7b21a6ae55b35023519629577293"
+    },
+    "Clock-Julian": {
+      "assets": [
+        {
+          "browser_download_url": "https://github.com/Infiltrator-Projects/Clock-Julian/releases/download/v1.0.14/clock-julian-1.0.14-native-installer.run",
+          "digest": "sha256:e6ecb3399f17ae34f23c2eb4fc3c5fba703e2d189682886e596b2a61e1d54830",
+          "name": "clock-julian-1.0.14-native-installer.run",
+          "size": 2794
+        },
+        {
+          "browser_download_url": "https://github.com/Infiltrator-Projects/Clock-Julian/releases/download/v1.0.14/infiltrator-clock-julian_1.0.14_amd64.deb",
+          "digest": "sha256:b4fb5e3a98df19683fa6fe06122e218f7802eb5b2406f2e8a7a2bec22f9963a3",
+          "name": "infiltrator-clock-julian_1.0.14_amd64.deb",
+          "size": 83364
+        }
+      ],
+      "draft": false,
+      "prerelease": false,
+      "tag_name": "v1.0.14",
+      "target_commitish": "9d1e3d523cb4a278176f1eef7d60f8ac74247a45"
+    },
+    "Clock-Mean-Solar": {
+      "assets": [
+        {
+          "browser_download_url": "https://github.com/Infiltrator-Projects/Clock-Mean-Solar/releases/download/v1.0.16/clock-mean-solar-1.0.16-native-installer.run",
+          "digest": "sha256:bb21ff85e5746001d2938f939bc116049a0d6f25b0fe43ec881ffa792face9fe",
+          "name": "clock-mean-solar-1.0.16-native-installer.run",
+          "size": 2790
+        },
+        {
+          "browser_download_url": "https://github.com/Infiltrator-Projects/Clock-Mean-Solar/releases/download/v1.0.16/infiltrator-clock-mean-solar_1.0.16_amd64.deb",
+          "digest": "sha256:0239278539333442726a119d40c2d04c28c61caab2dab67ff8e5e0ab63ed8cdd",
+          "name": "infiltrator-clock-mean-solar_1.0.16_amd64.deb",
+          "size": 82764
+        }
+      ],
+      "draft": false,
+      "prerelease": false,
+      "tag_name": "v1.0.16",
+      "target_commitish": "08eb45b18da396b98727ff34f0f1a86f4bf569b9"
+    },
+    "Clock-Modified-Julian": {
+      "assets": [
+        {
+          "browser_download_url": "https://github.com/Infiltrator-Projects/Clock-Modified-Julian/releases/download/v1.0.14/clock-modified-julian-1.0.14-native-installer.run",
+          "digest": "sha256:ced53738cdca92164900abb551153c3684ffa044b83339b7adce2470184b48a4",
+          "name": "clock-modified-julian-1.0.14-native-installer.run",
+          "size": 2799
+        },
+        {
+          "browser_download_url": "https://github.com/Infiltrator-Projects/Clock-Modified-Julian/releases/download/v1.0.14/infiltrator-clock-modified-julian_1.0.14_amd64.deb",
+          "digest": "sha256:9b65ce14c6ec93e8053ed86024891a38b6ce95e8d4e287b611fd4f0e8074f25f",
+          "name": "infiltrator-clock-modified-julian_1.0.14_amd64.deb",
+          "size": 83104
+        }
+      ],
+      "draft": false,
+      "prerelease": false,
+      "tag_name": "v1.0.14",
+      "target_commitish": "410fe2ed74fc088660db4fcf806b582b06218d20"
+    },
+    "Clock-Nuremberg-Hours": {
+      "assets": [
+        {
+          "browser_download_url": "https://github.com/Infiltrator-Projects/Clock-Nuremberg-Hours/releases/download/v1.0.20/clock-nuremberg-hours-1.0.20-native-installer.run",
+          "digest": "sha256:6d481c4f30f6eb09cab52166c219a7b636ee222f499dcc6c90d6b61ae3bdf034",
+          "name": "clock-nuremberg-hours-1.0.20-native-installer.run",
+          "size": 2805
+        },
+        {
+          "browser_download_url": "https://github.com/Infiltrator-Projects/Clock-Nuremberg-Hours/releases/download/v1.0.20/infiltrator-clock-nuremberg-hours_1.0.20_amd64.deb",
+          "digest": "sha256:294a5b4a396d59818684034b4c378616fed1b6fe7b03dfa11faaca6a6f9499d7",
+          "name": "infiltrator-clock-nuremberg-hours_1.0.20_amd64.deb",
+          "size": 91824
+        }
+      ],
+      "draft": false,
+      "prerelease": false,
+      "tag_name": "v1.0.20",
+      "target_commitish": "226c66665f7134c3324586aef0fe974a8f7cdc28"
+    },
+    "Clock-Nuremberg-Solar": {
+      "assets": [
+        {
+          "browser_download_url": "https://github.com/Infiltrator-Projects/Clock-Nuremberg-Solar/releases/download/v1.0.15/clock-nuremberg-solar-1.0.15-native-installer.run",
+          "digest": "sha256:ac8eb7f561a6f0abf7a5e05fa551e46fdd8aae069c84036a7a29d633aa6c0d16",
+          "name": "clock-nuremberg-solar-1.0.15-native-installer.run",
+          "size": 2800
+        },
+        {
+          "browser_download_url": "https://github.com/Infiltrator-Projects/Clock-Nuremberg-Solar/releases/download/v1.0.15/infiltrator-clock-nuremberg-solar_1.0.15_amd64.deb",
+          "digest": "sha256:b469e8c739bef66d68c8ae151728ab79321fb5ce63f2321025508fe99a1d370c",
+          "name": "infiltrator-clock-nuremberg-solar_1.0.15_amd64.deb",
+          "size": 95840
+        }
+      ],
+      "draft": false,
+      "prerelease": false,
+      "tag_name": "v1.0.15",
+      "target_commitish": "b54d6271e215f51e9d644674e09fea22790c75f0"
+    },
+    "Clock-Roman-Temporal": {
+      "assets": [
+        {
+          "browser_download_url": "https://github.com/Infiltrator-Projects/Clock-Roman-Temporal/releases/download/v1.0.15/clock-roman-temporal-1.0.15-native-installer.run",
+          "digest": "sha256:554ca6f25360a88a99d5f70ffa7d4b18f11a8f3a83d690850589902624936559",
+          "name": "clock-roman-temporal-1.0.15-native-installer.run",
+          "size": 2800
+        },
+        {
+          "browser_download_url": "https://github.com/Infiltrator-Projects/Clock-Roman-Temporal/releases/download/v1.0.15/infiltrator-clock-roman-temporal_1.0.15_amd64.deb",
+          "digest": "sha256:72933e2770f1348dedbb92e76829f1d1bcdcae5182657f8a0d9a90b90533d09f",
+          "name": "infiltrator-clock-roman-temporal_1.0.15_amd64.deb",
+          "size": 147016
+        }
+      ],
+      "draft": false,
+      "prerelease": false,
+      "tag_name": "v1.0.15",
+      "target_commitish": "cc09f01c3667a9cceeed98c7f65c752840bdc14a"
+    },
+    "Clock-Sidereal": {
+      "assets": [
+        {
+          "browser_download_url": "https://github.com/Infiltrator-Projects/Clock-Sidereal/releases/download/v1.0.18/clock-sidereal-1.0.18-native-installer.run",
+          "digest": "sha256:282f732d4e6fd1854db36ecb9dbe4eba94d2b07d48dc061600bfe3e4e5ecd61b",
+          "name": "clock-sidereal-1.0.18-native-installer.run",
+          "size": 2786
+        },
+        {
+          "browser_download_url": "https://github.com/Infiltrator-Projects/Clock-Sidereal/releases/download/v1.0.18/infiltrator-clock-sidereal_1.0.18_amd64.deb",
+          "digest": "sha256:7c4eb8ca76a351fda4a7161dfc5f5af737a7615921495d83007a672ef72daee2",
+          "name": "infiltrator-clock-sidereal_1.0.18_amd64.deb",
+          "size": 85944
+        }
+      ],
+      "draft": false,
+      "prerelease": false,
+      "tag_name": "v1.0.18",
+      "target_commitish": "21f02b4424f1a943aa43a884e3ec4a7c3a8cea46"
+    },
+    "Clock-Solar": {
+      "assets": [
+        {
+          "browser_download_url": "https://github.com/Infiltrator-Projects/Clock-Solar/releases/download/v1.0.14/clock-solar-1.0.14-native-installer.run",
+          "digest": "sha256:e9ce09072cc73af1203f29713c69d7f6d31c3af2ed4bc188a8ddb23266790fd0",
+          "name": "clock-solar-1.0.14-native-installer.run",
+          "size": 2783
+        },
+        {
+          "browser_download_url": "https://github.com/Infiltrator-Projects/Clock-Solar/releases/download/v1.0.14/infiltrator-clock-solar_1.0.14_amd64.deb",
+          "digest": "sha256:c01913d617af5b6c3d1b47a9c70b7c19650db83b85a3aae06cdbeb467cc90d9f",
+          "name": "infiltrator-clock-solar_1.0.14_amd64.deb",
+          "size": 88892
+        }
+      ],
+      "draft": false,
+      "prerelease": false,
+      "tag_name": "v1.0.14",
+      "target_commitish": "3694b1e11eee212eddd26e7f9e1ee9f69145cdf7"
+    },
+    "Clock-Standard-12": {
+      "assets": [
+        {
+          "browser_download_url": "https://github.com/Infiltrator-Projects/Clock-Standard-12/releases/download/v1.0.17/clock-standard-12-1.0.17-native-installer.run",
+          "digest": "sha256:13bc9ce66528711050f188883cf83a75eebe9962b74b3243b73514ef0ff4fd41",
+          "name": "clock-standard-12-1.0.17-native-installer.run",
+          "size": 2791
+        },
+        {
+          "browser_download_url": "https://github.com/Infiltrator-Projects/Clock-Standard-12/releases/download/v1.0.17/infiltrator-clock-standard-12_1.0.17_amd64.deb",
+          "digest": "sha256:cf668ba88cd8e6faa1d782d67020bdfec49ffc3f874ec904f303af2b9590a8a5",
+          "name": "infiltrator-clock-standard-12_1.0.17_amd64.deb",
+          "size": 199244
+        }
+      ],
+      "draft": false,
+      "prerelease": false,
+      "tag_name": "v1.0.17",
+      "target_commitish": "2ceb0fa04d414b3d35eda95bd4f44ed4fb33da1e"
     },
     "Clock-Standard-24": {
       "assets": [
         {
-          "browser_download_url": "https://github.com/Infiltrator-Projects/Clock-Standard-24/releases/download/v1.0.13/clock-standard-24-1.0.13-native-installer.run",
-          "digest": "sha256:ecc82ce7b1aff4acfe1393fa58067a8dd74c228550dc481cf6c29c39bb87f66a",
-          "name": "clock-standard-24-1.0.13-native-installer.run",
-          "size": 2887
+          "browser_download_url": "https://github.com/Infiltrator-Projects/Clock-Standard-24/releases/download/v1.0.14/clock-standard-24-1.0.14-native-installer.run",
+          "digest": "sha256:d1e817692ac46c23fa2d5b243af274731a3561eb1348e2a8b96e068ea509809a",
+          "name": "clock-standard-24-1.0.14-native-installer.run",
+          "size": 2791
         },
         {
-          "browser_download_url": "https://github.com/Infiltrator-Projects/Clock-Standard-24/releases/download/v1.0.13/infiltrator-clock-standard-24_1.0.13_amd64.deb",
-          "digest": "sha256:bd55e9d79bca9c31e3801555425eab349a288112126e43a2bbbbeadd2140df3b",
-          "name": "infiltrator-clock-standard-24_1.0.13_amd64.deb",
-          "size": 5352
+          "browser_download_url": "https://github.com/Infiltrator-Projects/Clock-Standard-24/releases/download/v1.0.14/infiltrator-clock-standard-24_1.0.14_amd64.deb",
+          "digest": "sha256:7ee5af5e97b7ad577340ae784f1552a04dbc7b04335417a000d565bc96cde60a",
+          "name": "infiltrator-clock-standard-24_1.0.14_amd64.deb",
+          "size": 82136
         }
       ],
       "draft": false,
       "prerelease": false,
-      "tag_name": "v1.0.13",
-      "target_commitish": "3c54afa5fd48af9354240e03edf9bb6cea8534e0"
+      "tag_name": "v1.0.14",
+      "target_commitish": "0e180da63b2276cd89ee5828173b78dfc387c37e"
     },
     "Clock-Unix": {
       "assets": [
         {
-          "browser_download_url": "https://github.com/Infiltrator-Projects/Clock-Unix/releases/download/v1.0.13/clock-unix-1.0.13-native-installer.run",
-          "digest": "sha256:b88bc6e52b6350b09fa9c57f3e489022e310bb575c50b1fd774bde3e077d48ae",
-          "name": "clock-unix-1.0.13-native-installer.run",
-          "size": 2874
+          "browser_download_url": "https://github.com/Infiltrator-Projects/Clock-Unix/releases/download/v1.0.14/clock-unix-1.0.14-native-installer.run",
+          "digest": "sha256:f4f20850b3543261de26d83632a3ad07bdcfb8933b83aa987215346a8aefd434",
+          "name": "clock-unix-1.0.14-native-installer.run",
+          "size": 2778
         },
         {
-          "browser_download_url": "https://github.com/Infiltrator-Projects/Clock-Unix/releases/download/v1.0.13/infiltrator-clock-unix_1.0.13_amd64.deb",
-          "digest": "sha256:5108ef998a46af2eb6023899b135897a2664ac36d2d79234eeb2f2eae3982c91",
-          "name": "infiltrator-clock-unix_1.0.13_amd64.deb",
-          "size": 5392
+          "browser_download_url": "https://github.com/Infiltrator-Projects/Clock-Unix/releases/download/v1.0.14/infiltrator-clock-unix_1.0.14_amd64.deb",
+          "digest": "sha256:418b20c69769e90d65b8d062ecb387879e63861ee19f6aac16dc67e530308578",
+          "name": "infiltrator-clock-unix_1.0.14_amd64.deb",
+          "size": 82176
         }
       ],
       "draft": false,
       "prerelease": false,
-      "tag_name": "v1.0.13",
-      "target_commitish": "59217218632b2a8638caf98a50976c687de12b4e"
+      "tag_name": "v1.0.14",
+      "target_commitish": "341236f26ac14043f003aabcb759270193e16d6d"
     },
     "Defragmenter": {
       "assets": [
@@ -1748,22 +1748,22 @@
     "Filesystem-NTFS": {
       "assets": [
         {
-          "browser_download_url": "https://github.com/Infiltrator-Projects/Filesystem-NTFS/releases/download/v1.0.71/filesystem-ntfs-1.0.71-native-installer.run",
-          "digest": "sha256:be7638efa3f2755733c58352399ae29982a5fb332811c8d0c3639465cd66c2fa",
-          "name": "filesystem-ntfs-1.0.71-native-installer.run",
+          "browser_download_url": "https://github.com/Infiltrator-Projects/Filesystem-NTFS/releases/download/v1.0.74/filesystem-ntfs-1.0.74-native-installer.run",
+          "digest": "sha256:99aeeb098b9a6e5bd2ecd35091a7858ffa1e1a779f469917021ec090374cdaf3",
+          "name": "filesystem-ntfs-1.0.74-native-installer.run",
           "size": 1181
         },
         {
-          "browser_download_url": "https://github.com/Infiltrator-Projects/Filesystem-NTFS/releases/download/v1.0.71/infiltrator-filesystem-ntfs_1.0.71_amd64.deb",
-          "digest": "sha256:1ad33853052e118ce473f690ed1e0a5b7bc33e4733624fd60c851fcb27b55971",
-          "name": "infiltrator-filesystem-ntfs_1.0.71_amd64.deb",
-          "size": 171280
+          "browser_download_url": "https://github.com/Infiltrator-Projects/Filesystem-NTFS/releases/download/v1.0.74/infiltrator-filesystem-ntfs_1.0.74_amd64.deb",
+          "digest": "sha256:6c8ff767c78c8ce43f8f7b4efd9908e0779ccb6c7c1b4b012ccf7e71513f89bd",
+          "name": "infiltrator-filesystem-ntfs_1.0.74_amd64.deb",
+          "size": 174560
         }
       ],
       "draft": false,
       "prerelease": false,
-      "tag_name": "v1.0.71",
-      "target_commitish": "d7eba73bd6508489470a0681ad52d4ae12f26c83"
+      "tag_name": "v1.0.74",
+      "target_commitish": "af136a443bbd65885f59200376009f8bd824167d"
     },
     "Filesystem-OCFS2": {
       "assets": [
@@ -2028,22 +2028,22 @@
     "Filesystem-UFS1": {
       "assets": [
         {
-          "browser_download_url": "https://github.com/Infiltrator-Projects/Filesystem-UFS1/releases/download/v1.0.69/filesystem-ufs1-1.0.69-native-installer.run",
-          "digest": "sha256:8aecbc0423c0bb07d81a409bef11bc6eb76e4d86a95a842d81affa3bbadc125d",
-          "name": "filesystem-ufs1-1.0.69-native-installer.run",
+          "browser_download_url": "https://github.com/Infiltrator-Projects/Filesystem-UFS1/releases/download/v1.0.71/filesystem-ufs1-1.0.71-native-installer.run",
+          "digest": "sha256:a3c423734eb22ea692f4767cab9b8ab97220d4f471e6b003604f4280061549f7",
+          "name": "filesystem-ufs1-1.0.71-native-installer.run",
           "size": 1181
         },
         {
-          "browser_download_url": "https://github.com/Infiltrator-Projects/Filesystem-UFS1/releases/download/v1.0.69/infiltrator-filesystem-ufs1_1.0.69_amd64.deb",
-          "digest": "sha256:0d1244edac5b5748b88829e5509c436c20acf58fca9d01e7ad5235b2e06fc9b4",
-          "name": "infiltrator-filesystem-ufs1_1.0.69_amd64.deb",
-          "size": 126176
+          "browser_download_url": "https://github.com/Infiltrator-Projects/Filesystem-UFS1/releases/download/v1.0.71/infiltrator-filesystem-ufs1_1.0.71_amd64.deb",
+          "digest": "sha256:0e06a7d5d1e0771e7e63f67bf453223dfbab477f883447679bcb4dc2bdcfb377",
+          "name": "infiltrator-filesystem-ufs1_1.0.71_amd64.deb",
+          "size": 130820
         }
       ],
       "draft": false,
       "prerelease": false,
-      "tag_name": "v1.0.69",
-      "target_commitish": "2a4e5a7114daf2394b7a66c051f64f0aacc37f9e"
+      "tag_name": "v1.0.71",
+      "target_commitish": "9c6822ef070104c8da1f1f3208ec9801edf3e73b"
     },
     "Filesystem-UFS2": {
       "assets": [
