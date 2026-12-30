@@ -181,6 +181,18 @@
     "minimum_version": "1.0.1"
   },
   {
+    "id": "infiltrator-filesystem-ext",
+    "name": "EXT",
+    "repo": "Filesystem-EXT",
+    "category": "Filesystems",
+    "description": "Original Linux Extended File System (EXT) for InfiltratorOS. Includes the Common V2 module and illustrated PDF. The source RUN builds a CPU-native package.",
+    "deb_regex": "^infiltrator\\-filesystem\\-ext_[^_]+_amd64\\.deb$",
+    "icon": "filesystem",
+    "expected_package_regex": "^infiltrator\\-filesystem\\-ext$",
+    "expected_architecture": "amd64",
+    "minimum_version": "1.0.1"
+  },
+  {
     "id": "infiltrator-filesystem-ext2",
     "name": "EXT2",
     "repo": "Filesystem-EXT2",
