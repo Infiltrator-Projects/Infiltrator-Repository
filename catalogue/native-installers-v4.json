@@ -1385,6 +1385,26 @@
       "tag_name": "v0.1.21",
       "target_commitish": "c91e8a8907201fbafcde9e67b5c7263bc0cb4132"
     },
+    "Filesystem-EXT": {
+      "assets": [
+        {
+          "browser_download_url": "https://github.com/Infiltrator-Projects/Filesystem-EXT/releases/download/v1.0.1/filesystem-ext-1.0.1-native-installer.run",
+          "digest": "sha256:8ce3fd4bc521ee65c229687b3135568a2c94d6a3bae50a7f165809ced7bcf428",
+          "name": "filesystem-ext-1.0.1-native-installer.run",
+          "size": 1913
+        },
+        {
+          "browser_download_url": "https://github.com/Infiltrator-Projects/Filesystem-EXT/releases/download/v1.0.1/infiltrator-filesystem-ext_1.0.1_amd64.deb",
+          "digest": "sha256:1e71e7faba03673a1a01a084bf948e1af53a5caec121cf7d9a1307a232b5b1f7",
+          "name": "infiltrator-filesystem-ext_1.0.1_amd64.deb",
+          "size": 52026
+        }
+      ],
+      "draft": false,
+      "prerelease": false,
+      "tag_name": "v1.0.1",
+      "target_commitish": "13b0fab412207c49a52044eb6d38e8f67aca38d4"
+    },
     "Filesystem-EXT2": {
       "assets": [
         {
@@ -1748,22 +1768,22 @@
     "Filesystem-NTFS": {
       "assets": [
         {
-          "browser_download_url": "https://github.com/Infiltrator-Projects/Filesystem-NTFS/releases/download/v1.0.74/filesystem-ntfs-1.0.74-native-installer.run",
-          "digest": "sha256:99aeeb098b9a6e5bd2ecd35091a7858ffa1e1a779f469917021ec090374cdaf3",
-          "name": "filesystem-ntfs-1.0.74-native-installer.run",
-          "size": 1181
+          "browser_download_url": "https://github.com/Infiltrator-Projects/Filesystem-NTFS/releases/download/v1.0.76/filesystem-ntfs-1.0.76-native-installer.run",
+          "digest": "sha256:c2b76ec697ed07ed655fa45769e9744d12e825d223e02c402e02d3f7f2a7ee3c",
+          "name": "filesystem-ntfs-1.0.76-native-installer.run",
+          "size": 775784
         },
         {
-          "browser_download_url": "https://github.com/Infiltrator-Projects/Filesystem-NTFS/releases/download/v1.0.74/infiltrator-filesystem-ntfs_1.0.74_amd64.deb",
-          "digest": "sha256:6c8ff767c78c8ce43f8f7b4efd9908e0779ccb6c7c1b4b012ccf7e71513f89bd",
-          "name": "infiltrator-filesystem-ntfs_1.0.74_amd64.deb",
-          "size": 174560
+          "browser_download_url": "https://github.com/Infiltrator-Projects/Filesystem-NTFS/releases/download/v1.0.76/infiltrator-filesystem-ntfs_1.0.76_amd64.deb",
+          "digest": "sha256:3c7a99291c12c56f0c7bfca32ffe136b1f72fc6dcc36df6c2cb9f1281b36f0bf",
+          "name": "infiltrator-filesystem-ntfs_1.0.76_amd64.deb",
+          "size": 178900
         }
       ],
       "draft": false,
       "prerelease": false,
-      "tag_name": "v1.0.74",
-      "target_commitish": "af136a443bbd65885f59200376009f8bd824167d"
+      "tag_name": "v1.0.76",
+      "target_commitish": "0d26f2ececbdac3221d003736431bf4e527c9e24"
     },
     "Filesystem-OCFS2": {
       "assets": [
@@ -2028,22 +2048,22 @@
     "Filesystem-UFS1": {
       "assets": [
         {
-          "browser_download_url": "https://github.com/Infiltrator-Projects/Filesystem-UFS1/releases/download/v1.0.71/filesystem-ufs1-1.0.71-native-installer.run",
-          "digest": "sha256:a3c423734eb22ea692f4767cab9b8ab97220d4f471e6b003604f4280061549f7",
-          "name": "filesystem-ufs1-1.0.71-native-installer.run",
-          "size": 1181
+          "browser_download_url": "https://github.com/Infiltrator-Projects/Filesystem-UFS1/releases/download/v1.0.73/filesystem-ufs1-1.0.73-native-installer.run",
+          "digest": "sha256:e9347f5513f88f2e2a525e95320e25824d8cc7fbe0d321dbd1073c701109e8e2",
+          "name": "filesystem-ufs1-1.0.73-native-installer.run",
+          "size": 554457
         },
         {
-          "browser_download_url": "https://github.com/Infiltrator-Projects/Filesystem-UFS1/releases/download/v1.0.71/infiltrator-filesystem-ufs1_1.0.71_amd64.deb",
-          "digest": "sha256:0e06a7d5d1e0771e7e63f67bf453223dfbab477f883447679bcb4dc2bdcfb377",
-          "name": "infiltrator-filesystem-ufs1_1.0.71_amd64.deb",
-          "size": 130820
+          "browser_download_url": "https://github.com/Infiltrator-Projects/Filesystem-UFS1/releases/download/v1.0.73/infiltrator-filesystem-ufs1_1.0.73_amd64.deb",
+          "digest": "sha256:41c5e606afd5fcb1e0aae4c9860b9b1ead7e1ab400d3fa60c113f6b4a2880de5",
+          "name": "infiltrator-filesystem-ufs1_1.0.73_amd64.deb",
+          "size": 132592
         }
       ],
       "draft": false,
       "prerelease": false,
-      "tag_name": "v1.0.71",
-      "target_commitish": "9c6822ef070104c8da1f1f3208ec9801edf3e73b"
+      "tag_name": "v1.0.73",
+      "target_commitish": "21fb6bdb4bae53427c879318e74da222bb0bdd4d"
     },
     "Filesystem-UFS2": {
       "assets": [
