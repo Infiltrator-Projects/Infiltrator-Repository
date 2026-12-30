@@ -1,11 +1,17 @@
 {
-  "reason": "Publish the original Linux EXT 1.0.1 C++20 provider to beta APT. Verify the live Software Centre download, APT candidate and package digest against the GitHub release.",
+  "reason": "Publish EXT 1.0.2 and EXT2 1.0.36 with their illustrated manuals and the EXT2 FAT32 reformat fix to beta APT. Refresh the native installer catalogue and verify both beta candidates against the GitHub releases.",
   "releases": [
     {
       "repository": "Infiltrator-Projects/Filesystem-EXT",
-      "version": "1.0.1",
-      "release_sha": "13b0fab412207c49a52044eb6d38e8f67aca38d4",
-      "release_published_at": "2026-12-30T16:16:18Z"
+      "version": "1.0.2",
+      "release_sha": "20ed5fc661cdaeb73e9ff57db560b1767e142efd",
+      "release_published_at": "2026-12-30T20:22:02Z"
+    },
+    {
+      "repository": "Infiltrator-Projects/Filesystem-EXT2",
+      "version": "1.0.36",
+      "release_sha": "a65b4e9e94b6ce26b28156442c3bf3d13610f78f",
+      "release_published_at": "2026-12-30T20:22:46Z"
     }
   ]
 }
