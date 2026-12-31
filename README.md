@@ -19,6 +19,7 @@ The project values deterministic, explainable publication over novelty. A new de
 - System Settings
 - Software
 - Files
+- FileRequester (shared library)
 - Image Viewer
 - Calendar
 - Slicer
@@ -40,7 +41,7 @@ InfiltratorFS also publishes three separately versioned support packages through
 
 The 31 `Calendar-*` and 23 `Clock-*` repositories each own their copied implementation, tests, generic Debian package, aggressive native source installer and complete source ZIP. Common (`Libraries`) retains its original implementations and owns the shared resource ABIs, discovery, validation, loading and policy integration. Each independent provider package owns one module and its documentation; its `Replaces` declaration transfers that module from the earlier `infiltrator-calendar-resources` package. Removing Calendar, Files or another consumer leaves the individual provider packages installed. InfiltratorOS 1.0.34 builds and installs all 54 from their published source RUNs. The central APT index publishes their generic Debian packages. Common’s combined package is retired from current APT indexes; historical Common release assets remain unchanged.
 
-The beta APT index and Software Centre list Image Viewer and the 21 file providers as separate packages. JPEG, PNG and SVG decode real images. The other 18 providers currently accept sample records. InfiltratorOS 1.0.179 installs the viewer and all 21 providers by default through their independent native installers.
+The beta APT index and Software Centre list FileRequester, Image Viewer and the 21 file providers as separate packages. Image Viewer 0.1.1 requires the shared library at `/System/Libraries/FileRequester.so`. APT installs `infiltrator-file-requester` with the viewer. JPEG, PNG and SVG decode real images. The other 18 providers currently accept sample records. InfiltratorOS 1.0.179 installs the viewer and all 21 providers by default through their independent native installers.
 
 The allow-list lives in `catalogue/apps-source.json`. A catalogue application is published only when a release contains exactly the expected primary `.deb` asset. Product-owned supplemental `.deb` packages may also be declared for APT-only publication; they are independently verified and indexed without creating duplicate Software Centre cards. Entries marked pending remain hidden until their first eligible release appears. Multi-package releases can declare an asset-version extraction rule so every Debian package is validated against its own package version rather than being assumed to share the parent release tag.
 

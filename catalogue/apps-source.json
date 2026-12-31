@@ -1500,16 +1500,28 @@
     "minimum_version": "0.1.0"
   },
   {
+    "id": "infiltrator-file-requester",
+    "name": "FileRequester",
+    "repo": "FileRequester",
+    "category": "System",
+    "description": "Shared Open, Save As and folder selection dialogs for InfiltratorOS applications.",
+    "deb_regex": "^infiltrator\\-file\\-requester_[^_]+_amd64\\.deb$",
+    "icon": "filesystem",
+    "expected_package_regex": "^infiltrator\\-file\\-requester$",
+    "expected_architecture": "amd64",
+    "minimum_version": "0.1.0"
+  },
+  {
     "id": "image-viewer",
     "name": "Image Viewer",
     "repo": "Image-Viewer",
     "category": "Images",
-    "description": "Open local images using installed Image v1 providers. The viewer uses GTK 3 for its window and controls.",
+    "description": "Open local pictures through FileRequester and the installed Image v1 providers.",
     "deb_regex": "^image\\-viewer_[^_]+_amd64\\.deb$",
     "icon": "monitor",
     "expected_package_regex": "^image\\-viewer$",
     "expected_architecture": "amd64",
-    "minimum_version": "0.1.0"
+    "minimum_version": "0.1.1"
   },
   {
     "id": "infiltrator-image-jpeg",
