@@ -52,12 +52,12 @@
     "name": "InfiltratorOS",
     "repo": "InfiltratorOS",
     "category": "System",
-    "description": "Install InfiltratorOS desktop integration, Image Viewer and the latest native applications, calendars, clocks, filesystems and file providers.",
+    "description": "Install the desktop and build FileRequester, Image Viewer, calendars, clocks, filesystems and file providers from their own native installers.",
     "deb_regex": "^infiltratoros_.*_amd64\\.deb$",
     "icon": "settings",
     "expected_package_regex": "^infiltratoros$",
     "expected_architecture": "amd64",
-    "minimum_version": "1.0.35"
+    "minimum_version": "1.0.180"
   },
   {
     "id": "infiltrator-boot",
@@ -1516,12 +1516,12 @@
     "name": "Image Viewer",
     "repo": "Image-Viewer",
     "category": "Images",
-    "description": "Open local pictures through FileRequester and the installed Image v1 providers.",
+    "description": "View pictures using the installed Image v1 providers. Open uses the system file requester when available.",
     "deb_regex": "^image\\-viewer_[^_]+_amd64\\.deb$",
     "icon": "monitor",
     "expected_package_regex": "^image\\-viewer$",
     "expected_architecture": "amd64",
-    "minimum_version": "0.1.1"
+    "minimum_version": "0.1.2"
   },
   {
     "id": "infiltrator-image-jpeg",

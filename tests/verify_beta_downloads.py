@@ -31,9 +31,11 @@ def verify_dependencies(deb, app, directory=None, label='Beta'):
         required = report['depends'] + ', ' + report['pre_depends']
         if re.search(r'(?:^|[\s,|])(?:util-linux|fdisk)(?:[\s,|:]|$)', required):
             raise ValueError(f"Unexpected partition utility prerequisite in {app['package']}")
-    if app['package'] == 'image-viewer' and not re.search(
-            r'(?:^|,)[ ]*infiltrator-file-requester(?:[ (,]|$)', report['depends']):
-        raise ValueError('Missing FileRequester dependency in Image Viewer')
+    if app['package'] in ('image-viewer', 'infiltratoros', 'infiltrator-file-requester'):
+        related = ', '.join([report['depends'], report['pre_depends'], field('Recommends')])
+        unwanted = 'image-viewer' if app['package'] == 'infiltrator-file-requester' else 'infiltrator-file-requester'
+        if re.search(r'(?:^|[\s,|])' + unwanted + r'(?:[\s,|:(]|$)', related):
+            raise ValueError(f"{app['package']} must install independently of {unwanted}")
     desktop = app['package'] in ('calendar', 'image-viewer')
     temporal = app['package'] == 'calendar' or directory in ('System/Resources/Calendars', 'System/Resources/Clocks')
     if temporal or app['package'] == 'infiltratoros':
@@ -52,6 +54,8 @@ def verify_dependencies(deb, app, directory=None, label='Beta'):
             with tarfile.open(fileobj=proc.stdout, mode='r|') as archive:
                 for member in archive:
                     path = PurePosixPath(member.name)
+                    if app['package'] == 'image-viewer' and path.name == 'FileRequester.so':
+                        raise ValueError('Only the FileRequester package may install its library')
                     if desktop:
                         if path not in targets:
                             continue
@@ -78,6 +82,8 @@ def verify_dependencies(deb, app, directory=None, label='Beta'):
             needed = re.findall(r'\(NEEDED\).*?\[([^\]]+)\]', dynamic)
             if dynamic.count('(NEEDED)') != len(needed):
                 raise ValueError(f"Unreadable dependencies in {app['package']}")
+            if app['package'] == 'image-viewer' and 'FileRequester.so' in needed:
+                raise ValueError('Image Viewer must load the requester on demand')
             if directory == 'System/Libraries':
                 if path.name != 'FileRequester.so' or set(needed) - {
                         'libc.so.6', 'libgcc_s.so.1', 'libstdc++.so.6', 'libm.so.6'}:
@@ -165,7 +171,7 @@ def check_staged(root):
     releases = json.loads((root / 'catalogue/native-installers-v3.json').read_text())['releases']
     calendar, calendars, clocks, viewer, requester, files, repositories = provider_apps(apps)
     installer, = [app for app in apps if app['package'] == 'infiltratoros']
-    subprocess.run(['dpkg', '--compare-versions', installer['version'], 'ge', '1.0.179'], check=True)
+    subprocess.run(['dpkg', '--compare-versions', installer['version'], 'ge', '1.0.180'], check=True)
     for directory, packages in ((None, [calendar, installer, viewer]),
                                 ('System/Libraries', [requester]),
                                 ('System/Resources/Calendars', calendars),
