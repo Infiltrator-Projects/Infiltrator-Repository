@@ -38,3 +38,4 @@ infiltratoros 1.0.170 (106 components including all 46 independent filesystem pr
 temporal-providers 2026-12-30 (31 calendars and 23 clocks with independent conformance tests and PDF manuals)
 infiltrator-filesystem-ext 1.0.2
 infiltrator-filesystem-ext2 1.0.36
+calendar 1.0.134 (full panel date)
