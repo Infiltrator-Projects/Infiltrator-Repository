@@ -116,6 +116,7 @@ static void site_setup_contract(const fs::path& root) {
     })reject(block,needle,contract);
     for(const char* needle:{
         R"JS(var cmd="sudo apt install "+a.package+"="+a.version;)JS",
+        R"JS(if(a.package==="image-viewer")cmd+=" infiltrator-file-requester";)JS",
         R"JS(var base="https://infiltrator-projects.github.io/Infiltrator-Repository";)JS",
         "assets/infiltrator-web-v1.css?v=common-1.19.42",
         "assets/site.css?v=family-20261016-refined",

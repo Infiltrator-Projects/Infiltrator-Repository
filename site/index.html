@@ -224,6 +224,7 @@ function showDetails(a,installFirst){
   document.getElementById("modalName").textContent=a.name;
   document.getElementById("modalVersion").textContent="Version "+a.version;
   var cmd="sudo apt install "+a.package+"="+a.version;
+  if(a.package==="image-viewer")cmd+=" infiltrator-file-requester";
   var history=(a.history||[]).map(function(v){
     return '<tr><td>'+esc(v.version)+'</td><td>'+esc(v.architecture)+'</td><td>'+fmtBytes(v.download_size)+'</td><td>'+fmtDate(v.published_at)+'</td><td><a href="'+esc(v.release_url)+'">Release</a></td></tr>';
   }).join("");

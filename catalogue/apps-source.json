@@ -57,7 +57,7 @@
     "icon": "settings",
     "expected_package_regex": "^infiltratoros$",
     "expected_architecture": "amd64",
-    "minimum_version": "1.0.180"
+    "minimum_version": "1.0.181"
   },
   {
     "id": "infiltrator-boot",
@@ -1509,19 +1509,19 @@
     "icon": "filesystem",
     "expected_package_regex": "^infiltrator\\-file\\-requester$",
     "expected_architecture": "amd64",
-    "minimum_version": "0.1.0"
+    "minimum_version": "0.1.1"
   },
   {
     "id": "image-viewer",
     "name": "Image Viewer",
     "repo": "Image-Viewer",
     "category": "Images",
-    "description": "View pictures using the installed Image v1 providers. Open uses the system file requester when available.",
+    "description": "Browse thumbnails and open pictures recognised by the image providers you choose. This install command includes FileRequester. Image formats are installed separately.",
     "deb_regex": "^image\\-viewer_[^_]+_amd64\\.deb$",
     "icon": "monitor",
     "expected_package_regex": "^image\\-viewer$",
     "expected_architecture": "amd64",
-    "minimum_version": "0.1.2"
+    "minimum_version": "0.1.5"
   },
   {
     "id": "infiltrator-image-jpeg",
