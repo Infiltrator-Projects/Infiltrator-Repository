@@ -31,15 +31,18 @@ def verify_dependencies(deb, app, directory=None, label='Beta'):
         required = report['depends'] + ', ' + report['pre_depends']
         if re.search(r'(?:^|[\s,|])(?:util-linux|fdisk)(?:[\s,|:]|$)', required):
             raise ValueError(f"Unexpected partition utility prerequisite in {app['package']}")
-    desktop = app['package'] == 'calendar'
-    temporal = desktop or directory in ('System/Resources/Calendars', 'System/Resources/Clocks')
+    desktop = app['package'] in ('calendar', 'image-viewer')
+    temporal = app['package'] == 'calendar' or directory in ('System/Resources/Calendars', 'System/Resources/Clocks')
     if temporal or app['package'] == 'infiltratoros':
         required = report['depends'] + ', ' + report['pre_depends']
         if re.search(r'(?:^|[\s,|])(?:libicu[\w.+-]*|icu-devtools)(?:[\s,|:]|$)', required):
             raise ValueError(f"Unexpected ICU prerequisite in {app['package']}")
     if directory or desktop:
-        targets = {PurePosixPath('usr/lib/x86_64-linux-gnu/libcalendar.so.0.0.0'),
-                   PurePosixPath('usr/libexec/calendar-about')} if desktop else set()
+        targets = {
+            'calendar': {PurePosixPath('usr/lib/x86_64-linux-gnu/libcalendar.so.0.0.0'),
+                         PurePosixPath('usr/libexec/calendar-about')},
+            'image-viewer': {PurePosixPath('Programs/image-viewer')},
+        }.get(app['package'], set())
         found = {}
         with subprocess.Popen(['dpkg-deb', '--fsys-tarfile', deb],
                               stdout=subprocess.PIPE, env=ENV) as proc:
@@ -49,6 +52,8 @@ def verify_dependencies(deb, app, directory=None, label='Beta'):
                     if desktop:
                         if path not in targets:
                             continue
+                        if app['package'] == 'image-viewer' and not member.mode & 0o111:
+                            raise ValueError('Image Viewer is not executable')
                     elif path.suffix != '.so':
                         continue
                     elif found or path.parent != PurePosixPath(directory):
@@ -70,6 +75,10 @@ def verify_dependencies(deb, app, directory=None, label='Beta'):
             needed = re.findall(r'\(NEEDED\).*?\[([^\]]+)\]', dynamic)
             if dynamic.count('(NEEDED)') != len(needed):
                 raise ValueError(f"Unreadable dependencies in {app['package']}")
+            if directory and directory.startswith('System/Resources/DataTypes/'):
+                expected = 'sample-' + app['package'].removeprefix('infiltrator-') + '.so'
+                if path.name != expected or needed:
+                    raise ValueError(f"Unexpected module or library dependency in {app['package']}")
             if temporal and (any(name.startswith('libicu') for name in needed)
                              or re.search(rb'libicu\w*\.so|ucal_open|udat_format', binary.read_bytes())):
                 raise ValueError(f"Unexpected ICU reference in {app['package']} {path}")
@@ -114,12 +123,13 @@ def check_download(app, aptroot, base, directory=None):
     print(f'Beta candidate and download verified for {package} {version}', flush=True)
 
 
-def temporal_apps(apps):
+def provider_apps(apps):
     source = json.loads(
         (Path(__file__).resolve().parents[1] / 'catalogue/apps-source.json').read_text())
 
     def providers(prefix):
-        expected = {entry['id'] for entry in source if entry['repo'].startswith(prefix)}
+        expected = {entry['id'] for entry in source if entry['repo'].startswith(prefix)
+                    and entry['id'] != 'image-viewer'}
         selected = [app for app in apps if app['package'] in expected]
         if (not expected or len(selected) != len(expected)
                 or {app['package'] for app in selected} != expected):
@@ -129,18 +139,23 @@ def temporal_apps(apps):
     calendars = providers('Calendar-')
     clocks = providers('Clock-')
     calendar, = [app for app in apps if app['package'] == 'calendar']
-    return calendar, calendars, clocks, {entry['id']: entry['repo'] for entry in source}
+    viewer, = [app for app in apps if app['package'] == 'image-viewer']
+    files = [('System/Resources/DataTypes/' + folder, providers(prefix))
+             for prefix, folder in (('Image-', 'Images'), ('Video-', 'Video'), ('Audio-', 'Audio'),
+                                    ('Archive-', 'Archives'), ('Document-', 'Documents'))]
+    return calendar, calendars, clocks, viewer, files, {entry['id']: entry['repo'] for entry in source}
 
 
 def check_staged(root):
     """Reject a regression before publishing it to APT or the desktop catalogue."""
     apps = json.loads((root / 'catalogue/apps.json').read_text())
     releases = json.loads((root / 'catalogue/native-installers-v3.json').read_text())['releases']
-    calendar, calendars, clocks, repositories = temporal_apps(apps)
+    calendar, calendars, clocks, viewer, files, repositories = provider_apps(apps)
     installer, = [app for app in apps if app['package'] == 'infiltratoros']
-    for directory, packages in ((None, [calendar, installer]),
+    subprocess.run(['dpkg', '--compare-versions', installer['version'], 'ge', '1.0.179'], check=True)
+    for directory, packages in ((None, [calendar, installer, viewer]),
                                 ('System/Resources/Calendars', calendars),
-                                ('System/Resources/Clocks', clocks)):
+                                ('System/Resources/Clocks', clocks), *files):
         for app in packages:
             asset = app['asset']
             if not re.fullmatch(r'[a-z0-9][a-z0-9.+~_-]*\.deb', asset):
@@ -149,7 +164,7 @@ def check_staged(root):
             data = deb.read_bytes()
             if hashlib.sha256(data).hexdigest() != app['sha256']:
                 raise ValueError(f'Staged package digest mismatch for {asset}')
-            if directory:
+            if directory in ('System/Resources/Calendars', 'System/Resources/Clocks'):
                 release = releases[repositories[app['package']]]
                 matching = [a['digest'] for a in release['assets'] if a['name'] == asset]
                 if (release['tag_name'] != 'v' + app['version']
@@ -160,14 +175,15 @@ def check_staged(root):
                 candidate = Path(tmp) / 'candidate.deb'
                 candidate.write_bytes(data)
                 verify_dependencies(candidate, app, directory, label='Staged')
-    print(f"Verified Calendar, InfiltratorOS and {len(calendars) + len(clocks)} "
-          "matching native and APT provider releases before deployment")
+    print(f"Verified Calendar, InfiltratorOS {installer['version']}, Image Viewer, "
+          f"{sum(len(group) for _, group in files)} file providers and "
+          f"{len(calendars) + len(clocks)} calendar and clock providers before deployment")
 
 
 def main(catalogue, aptroot, base, installer_path):
     apps = json.loads(Path(catalogue).read_text())
     drivers = [app for app in apps if app['package'].startswith('infiltrator-filesystem-')]
-    calendar, calendars, clocks, _ = temporal_apps(apps)
+    calendar, calendars, clocks, viewer, files, _ = provider_apps(apps)
     defragmenter, = [app for app in apps if app['package'] == 'defragmenter']
     installer, = [app for app in apps if app['package'] == 'infiltratoros']
     if not drivers or len({app['package'] for app in drivers}) != len(drivers):
@@ -179,6 +195,9 @@ def main(catalogue, aptroot, base, installer_path):
                  for app in calendars]
         jobs += [pool.submit(check_download, app, aptroot, base, 'System/Resources/Clocks')
                  for app in clocks]
+        jobs += [pool.submit(check_download, app, aptroot, base, directory)
+                 for directory, group in files for app in group]
+        jobs.append(pool.submit(check_download, viewer, aptroot, base))
         jobs.append(pool.submit(check_download, calendar, aptroot, base))
         jobs.append(pool.submit(check_download, defragmenter, aptroot, base))
         for job in jobs:
@@ -190,7 +209,8 @@ def main(catalogue, aptroot, base, installer_path):
     verify_dependencies(deployed, installer)
     print(f"Verified live Software Centre and beta APT downloads for InfiltratorOS "
           f"{installer['version']}, Defragmenter {defragmenter['version']}, {len(drivers)} filesystem drivers, "
-          f"Calendar {calendar['version']}, {len(calendars)} calendar providers and {len(clocks)} clocks")
+          f"Calendar {calendar['version']}, {len(calendars)} calendar providers, {len(clocks)} clocks, "
+          f"Image Viewer {viewer['version']} and {sum(len(group) for _, group in files)} file providers")
 
 
 if __name__ == '__main__':
