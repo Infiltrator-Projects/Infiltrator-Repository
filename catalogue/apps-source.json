@@ -1516,12 +1516,12 @@
     "name": "Image Viewer",
     "repo": "Image-Viewer",
     "category": "Images",
-    "description": "Command-line build. Decodes local pictures and prints their dimensions, format and frame count. This version removes the graphical window and launcher. Install image providers separately.",
+    "description": "Open pictures from the Graphics menu or file manager. Browse pictures, zoom, rotate and run a slideshow. Install image providers separately.",
     "deb_regex": "^image\\-viewer_[^_]+_amd64\\.deb$",
     "icon": "monitor",
     "expected_package_regex": "^image\\-viewer$",
     "expected_architecture": "amd64",
-    "minimum_version": "0.2.3"
+    "minimum_version": "0.2.4"
   },
   {
     "id": "infiltrator-image-jpeg",
