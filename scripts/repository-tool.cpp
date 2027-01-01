@@ -889,11 +889,11 @@ static void retain_index_history(const fs::path& current, std::string previous_b
         repository_indexes::retain(current, load, index_digest, now));
 }
 
-// Desktop publication refreshes the viewer and three library records. Use the last
+// Desktop publication refreshes the viewer and four library records. Use the last
 // successful, digest-checked Pages artifact only when it is still the live site.
 // The workflow also checks the source diff before selecting this mode.
 static bool desktop_package(const std::string& name) {
-  return name == "image-viewer" || name == "intuition" || name == "gadtools" || name == "asl";
+  return name == "image-viewer" || name == "intuition" || name == "gadtools" || name == "asl" || name == "graphics";
 }
 
 static std::string reuse_unchanged_pool(const fs::path& previous, const fs::path& current,

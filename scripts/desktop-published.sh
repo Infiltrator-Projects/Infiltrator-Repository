@@ -6,7 +6,7 @@ index=dists/beta/main/binary-amd64/Packages
 work=$(mktemp -d)
 trap 'rm -rf -- "$work"' EXIT
 files=()
-for package in image-viewer intuition gadtools asl; do
+for package in image-viewer graphics intuition gadtools asl; do
     file=$(build/repository-tool app-field public/catalogue/apps.json "$package" asset)
     version=$(build/repository-tool app-field public/catalogue/apps.json "$package" version)
     [[ "$file" == "${package}_${version}_amd64.deb" ]]
@@ -20,6 +20,7 @@ for package in image-viewer intuition gadtools asl; do
     [[ -z $(dpkg-deb -f "$deb" Depends Pre-Depends Recommends Suggests Enhances) ]]
     case "$package" in
         image-viewer) target=./Programs/image-viewer; symbol="" ;;
+        graphics) target=./System/Libraries/graphics.so; symbol=RectFill ;;
         intuition) target=./System/Libraries/intuition.so; symbol=OpenWindow ;;
         gadtools) target=./System/Libraries/gadtools.so; symbol=CreateMenusA ;;
         asl) target=./System/Libraries/asl.so; symbol=AslRequest ;;

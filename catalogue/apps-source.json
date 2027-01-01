@@ -52,12 +52,12 @@
     "name": "InfiltratorOS",
     "repo": "InfiltratorOS",
     "category": "System",
-    "description": "Install the desktop and build Intuition, GadTools, ASL, Image Viewer, calendars, clocks, filesystems and file providers from their own native installers.",
+    "description": "Install the desktop and build Graphics, Intuition, GadTools, ASL, Image Viewer, calendars, clocks, filesystems and file providers from their own native installers.",
     "deb_regex": "^infiltratoros_.*_amd64\\.deb$",
     "icon": "settings",
     "expected_package_regex": "^infiltratoros$",
     "expected_architecture": "amd64",
-    "minimum_version": "1.0.185"
+    "minimum_version": "1.0.186"
   },
   {
     "id": "infiltrator-boot",
@@ -1500,6 +1500,18 @@
     "minimum_version": "0.1.0"
   },
   {
+    "id": "graphics",
+    "name": "Graphics",
+    "repo": "Graphics",
+    "category": "System",
+    "description": "Pixel fills, lines and ellipses in /System/Libraries/graphics.so.",
+    "deb_regex": "^graphics_[^_]+_amd64\\.deb$",
+    "icon": "filesystem",
+    "expected_package_regex": "^graphics$",
+    "expected_architecture": "amd64",
+    "minimum_version": "0.1.0"
+  },
+  {
     "id": "intuition",
     "name": "Intuition",
     "repo": "Intuition",
@@ -1509,7 +1521,7 @@
     "icon": "filesystem",
     "expected_package_regex": "^intuition$",
     "expected_architecture": "amd64",
-    "minimum_version": "0.3.0"
+    "minimum_version": "0.4.1"
   },
   {
     "id": "gadtools",
@@ -1521,7 +1533,7 @@
     "icon": "filesystem",
     "expected_package_regex": "^gadtools$",
     "expected_architecture": "amd64",
-    "minimum_version": "0.3.0"
+    "minimum_version": "0.4.1"
   },
   {
     "id": "asl",
@@ -1533,19 +1545,19 @@
     "icon": "filesystem",
     "expected_package_regex": "^asl$",
     "expected_architecture": "amd64",
-    "minimum_version": "0.3.1"
+    "minimum_version": "0.4.0"
   },
   {
     "id": "image-viewer",
     "name": "Image Viewer",
     "repo": "Image-Viewer",
     "category": "Images",
-    "description": "Browse, edit, save and print pictures. Choose File → Open, press Ctrl+O or drop pictures or folders onto the window. Uses Intuition, GadTools and the ASL file chooser.",
+    "description": "Browse, edit, save and print pictures. Choose File → Open, press Ctrl+O or drop pictures or folders onto the window. Uses Graphics, Intuition, GadTools and the ASL file chooser.",
     "deb_regex": "^image\\-viewer_[^_]+_amd64\\.deb$",
     "icon": "monitor",
     "expected_package_regex": "^image\\-viewer$",
     "expected_architecture": "amd64",
-    "minimum_version": "0.2.9"
+    "minimum_version": "0.2.10"
   },
   {
     "id": "infiltrator-image-jpeg",

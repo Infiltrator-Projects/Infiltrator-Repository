@@ -19,10 +19,10 @@ jq -e '
       .filename=="catalogue/native-installers-v4.json"))' "$work/diff" >/dev/null
 gh api -H "Accept: application/vnd.github.raw+json" "$api/contents/catalogue/apps-source.json?ref=$sha" > "$work/catalogue"
 jq -e --slurpfile old "$work/catalogue" '
-  def desktop: .id=="image-viewer" or .id=="intuition" or .id=="gadtools" or .id=="asl";
+  def desktop: .id=="image-viewer" or .id=="intuition" or .id=="gadtools" or .id=="asl" or .id=="graphics";
   def stable: map(if desktop then del(.minimum_version,.description) else . end);
   def desktop_versions: map(select(desktop) | [.id,.minimum_version]);
-  (stable==($old[0]|stable)) and (desktop_versions|length)==4 and
+  (stable==($old[0]|stable)) and (desktop_versions|length)==5 and
     (desktop_versions!=($old[0]|desktop_versions))' catalogue/apps-source.json >/dev/null
 gh api "$api/actions/runs/$id/artifacts?per_page=100" > "$work/artifacts"
 read -r artifact digest < <(jq -er --arg sha "$sha" '

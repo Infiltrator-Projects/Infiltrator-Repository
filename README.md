@@ -19,6 +19,7 @@ The project values deterministic, explainable publication over novelty. A new de
 - System Settings
 - Software
 - Files
+- Graphics (shared library)
 - Intuition (shared library)
 - GadTools (shared library)
 - ASL (shared library)
@@ -43,9 +44,9 @@ InfiltratorFS also publishes three separately versioned support packages through
 
 The 31 `Calendar-*` and 23 `Clock-*` repositories each own their copied implementation, tests, generic Debian package, aggressive native source installer and complete source ZIP. Common (`Libraries`) retains its original implementations and owns the shared resource ABIs, discovery, validation, loading and policy integration. Each independent provider package owns one module and its documentation; its `Replaces` declaration transfers that module from the earlier `infiltrator-calendar-resources` package. Removing Calendar, Files or another consumer leaves the individual provider packages installed. InfiltratorOS 1.0.34 builds and installs all 54 from their published source RUNs. The central APT index publishes their generic Debian packages. Common’s combined package is retired from current APT indexes; historical Common release assets remain unchanged.
 
-InfiltratorOS 1.0.185 builds Intuition, GadTools, ASL, Image Viewer and all 25 file providers from their own native installers by default. The seven image providers are JPEG, PNG, SVG, BMP, AVIF, GIF and TIFF. Each offers thumbnails, reading and writing. Standalone installers install only the selected package. Image formats are a separate choice.
+InfiltratorOS 1.0.186 builds Graphics, Intuition, GadTools, ASL, Image Viewer and all 25 file providers from their own native installers by default. The seven image providers are JPEG, PNG, SVG, BMP, AVIF, GIF and TIFF. Each offers thumbnails, reading and writing. Standalone installers install only the selected package. Image formats are a separate choice.
 
-Image Viewer 0.2.9 uses Intuition for windows, drawing and input, GadTools for menus and controls, and ASL for the graphical file chooser. Intuition 0.3.0, GadTools 0.3.0 and ASL 0.3.1 each install their own file in `/System/Libraries`. Choose File → Open, press Ctrl+O or drop pictures or folders onto the viewer.
+Image Viewer 0.2.10 uses Graphics for lines, ellipses and fills, Intuition for windows, text and input, GadTools for menus and controls, and ASL for the graphical file chooser. Graphics 0.1.0, Intuition 0.4.1, GadTools 0.4.1 and ASL 0.4.0 each install their own file in `/System/Libraries`. Choose File → Open, press Ctrl+O or drop pictures or folders onto the viewer.
 
 JPEG, PNG and BMP 0.2.0 support reading and writing. SVG and AVIF 0.1.0 support reading. Use **Save As** with a writable format to save a rotated or flipped copy. Re-encoding omits metadata. The other 18 file providers currently accept sample records.
 
@@ -236,8 +237,8 @@ The native snapshot at `catalogue/native-installers-v2.json` adds OFS to the
 61-component set for existing OS releases. Both are generated in one pass
 from the same catalogue and verified immutable assets.
 
-### Publishing Image Viewer, Intuition, GadTools and ASL
+### Publishing Image Viewer, Graphics, Intuition, GadTools and ASL
 
-A main-branch catalogue version update with Image Viewer, Intuition, GadTools or ASL in its commit message can reuse the last successful deployment. The publisher compares the source revisions and app records and requires a matching live repository, catalogue and compressed package index. It accepts only changes to these four descriptions and version floors, the README and the independently maintained native installer catalogue.
+A main-branch catalogue version update with Image Viewer, Graphics, Intuition, GadTools or ASL in its commit message can reuse the last successful deployment. The publisher compares the source revisions and app records and requires a matching live repository, catalogue and compressed package index. It accepts only changes to these five descriptions and version floors, the README and the independently maintained native installer catalogue.
 
-When the previous snapshot is current, the publisher downloads its verified Pages archive once and replaces just the four desktop package families. It retains the other package files and index records, signs both suites and preserves clients' older by-hash indexes. Missing, expired or mismatched archives use the full build. Scheduled and manual rebuilds still discover all releases.
+When the previous snapshot is current, the publisher downloads its verified Pages archive once and replaces just the five desktop package families. It retains the other package files and index records, signs both suites and preserves clients' older by-hash indexes. Missing, expired or mismatched archives use the full build. Scheduled and manual rebuilds still discover all releases.

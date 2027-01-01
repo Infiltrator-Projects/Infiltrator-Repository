@@ -35,7 +35,7 @@ def verify_dependencies(deb, app, directory=None, label='Beta'):
     if name in ('image-viewer', 'infiltratoros') or name.startswith('infiltrator-image-'):
         choices = ', '.join([report['depends'], report['pre_depends'], field('Recommends'),
                              field('Suggests'), field('Enhances')])
-        references = set(re.findall(r'(?<![\w.+-])(?:image-viewer|asl|gadtools|intuition|infiltrator-image-[\w.+-]+)(?![\w.+-])', choices))
+        references = set(re.findall(r'(?<![\w.+-])(?:image-viewer|asl|gadtools|intuition|graphics|infiltrator-image-[\w.+-]+)(?![\w.+-])', choices))
         if references:
             raise ValueError(f'Unexpected install relationship for {name}: {sorted(references)}')
     desktop = app['package'] in ('calendar', 'image-viewer')
@@ -159,7 +159,7 @@ def check_staged(root):
     releases = json.loads((root / 'catalogue/native-installers-v3.json').read_text())['releases']
     calendar, calendars, clocks, viewer, files, repositories = provider_apps(apps)
     installer, = [app for app in apps if app['package'] == 'infiltratoros']
-    subprocess.run(['dpkg', '--compare-versions', installer['version'], 'ge', '1.0.185'], check=True)
+    subprocess.run(['dpkg', '--compare-versions', installer['version'], 'ge', '1.0.186'], check=True)
     for directory, packages in ((None, [calendar, installer, viewer]),
                                 ('System/Resources/Calendars', calendars),
                                 ('System/Resources/Clocks', clocks), *files):
