@@ -158,22 +158,22 @@
     "Calendar-Byzantine": {
       "assets": [
         {
-          "browser_download_url": "https://github.com/Infiltrator-Projects/Calendar-Byzantine/releases/download/v1.0.15/calendar-byzantine-1.0.15-native-installer.run",
-          "digest": "sha256:c54b000028e39af7598dac3dca9c36d420ce079d2e2ee15cc5435bf506eb5da8",
-          "name": "calendar-byzantine-1.0.15-native-installer.run",
+          "browser_download_url": "https://github.com/Infiltrator-Projects/Calendar-Byzantine/releases/download/v1.0.16/calendar-byzantine-1.0.16-native-installer.run",
+          "digest": "sha256:23e31e98491f30d997d5b009841c331e405deb04d15b048b5b65b1af8be1b8c8",
+          "name": "calendar-byzantine-1.0.16-native-installer.run",
           "size": 1907
         },
         {
-          "browser_download_url": "https://github.com/Infiltrator-Projects/Calendar-Byzantine/releases/download/v1.0.15/infiltrator-calendar-byzantine_1.0.15_amd64.deb",
-          "digest": "sha256:ef0255674897732ef55a9b9312e69e8ad473374779ab9eee5ebdc009552b19ec",
-          "name": "infiltrator-calendar-byzantine_1.0.15_amd64.deb",
-          "size": 228932
+          "browser_download_url": "https://github.com/Infiltrator-Projects/Calendar-Byzantine/releases/download/v1.0.16/infiltrator-calendar-byzantine_1.0.16_amd64.deb",
+          "digest": "sha256:78b2e556c6b18dfe36d0bc1a6dc12ecc2e29b42211e1a62920e901b267ac0de1",
+          "name": "infiltrator-calendar-byzantine_1.0.16_amd64.deb",
+          "size": 272808
         }
       ],
       "draft": false,
       "prerelease": false,
-      "tag_name": "v1.0.15",
-      "target_commitish": "36892ce41a4a68247b28418e794591bcefcc91d9"
+      "tag_name": "v1.0.16",
+      "target_commitish": "b5a105fc094a370ca4f6f6dfdbe496dbcc9193b1"
     },
     "Calendar-Chinese": {
       "assets": [
@@ -218,22 +218,22 @@
     "Calendar-Dangi": {
       "assets": [
         {
-          "browser_download_url": "https://github.com/Infiltrator-Projects/Calendar-Dangi/releases/download/v1.0.21/calendar-dangi-1.0.21-native-installer.run",
-          "digest": "sha256:7ef9a5239afab06fcf5065a7f606ca36a1679786fe3bf3fdfc34072ee92db8a4",
-          "name": "calendar-dangi-1.0.21-native-installer.run",
+          "browser_download_url": "https://github.com/Infiltrator-Projects/Calendar-Dangi/releases/download/v1.0.22/calendar-dangi-1.0.22-native-installer.run",
+          "digest": "sha256:14efff566775061207f8e0bcb715f09097f0d8e8d6a9192d1557a557c4355a0c",
+          "name": "calendar-dangi-1.0.22-native-installer.run",
           "size": 1903
         },
         {
-          "browser_download_url": "https://github.com/Infiltrator-Projects/Calendar-Dangi/releases/download/v1.0.21/infiltrator-calendar-dangi_1.0.21_amd64.deb",
-          "digest": "sha256:2ae016e52fdef894b96c30571f8943f48d34b5318a362b784ecda8a85e6d1c05",
-          "name": "infiltrator-calendar-dangi_1.0.21_amd64.deb",
-          "size": 269232
+          "browser_download_url": "https://github.com/Infiltrator-Projects/Calendar-Dangi/releases/download/v1.0.22/infiltrator-calendar-dangi_1.0.22_amd64.deb",
+          "digest": "sha256:45c8d5f0551552f7efbc524d3fec4673f2bfc63bba14e40d4a17c83685f577e9",
+          "name": "infiltrator-calendar-dangi_1.0.22_amd64.deb",
+          "size": 312996
         }
       ],
       "draft": false,
       "prerelease": false,
-      "tag_name": "v1.0.21",
-      "target_commitish": "d93e03bd05817a8c27f257ae50930dd4ceeeb673"
+      "tag_name": "v1.0.22",
+      "target_commitish": "9e2084ea142d181304055c538e851e6a8cebba5e"
     },
     "Calendar-Egyptian-Nabonassar": {
       "assets": [
@@ -298,22 +298,22 @@
     "Calendar-French-Republican": {
       "assets": [
         {
-          "browser_download_url": "https://github.com/Infiltrator-Projects/Calendar-French-Republican/releases/download/v1.0.15/calendar-french-republican-1.0.15-native-installer.run",
-          "digest": "sha256:e080ddf5e790bc5799412a118a1ccc8b09e753dfa9b035834e4fb970d8ae27ae",
-          "name": "calendar-french-republican-1.0.15-native-installer.run",
+          "browser_download_url": "https://github.com/Infiltrator-Projects/Calendar-French-Republican/releases/download/v1.0.16/calendar-french-republican-1.0.16-native-installer.run",
+          "digest": "sha256:2bc866b3a24b8b4665a3a91a9ec48c5171ff1c43efc44a6f4b6b1c2c2626a610",
+          "name": "calendar-french-republican-1.0.16-native-installer.run",
           "size": 1915
         },
         {
-          "browser_download_url": "https://github.com/Infiltrator-Projects/Calendar-French-Republican/releases/download/v1.0.15/infiltrator-calendar-french-republican_1.0.15_amd64.deb",
-          "digest": "sha256:929223a72ceeb592b2591669f0a115dddc53947c217f770f6c198731e424f3a1",
-          "name": "infiltrator-calendar-french-republican_1.0.15_amd64.deb",
-          "size": 175952
+          "browser_download_url": "https://github.com/Infiltrator-Projects/Calendar-French-Republican/releases/download/v1.0.16/infiltrator-calendar-french-republican_1.0.16_amd64.deb",
+          "digest": "sha256:03177988fe7abb935ffca96d84e3612055b58d01afb20e3ac1c1172b22c60944",
+          "name": "infiltrator-calendar-french-republican_1.0.16_amd64.deb",
+          "size": 221852
         }
       ],
       "draft": false,
       "prerelease": false,
-      "tag_name": "v1.0.15",
-      "target_commitish": "3290246b3f1b2333da4d9db5975eac964eaa0c0e"
+      "tag_name": "v1.0.16",
+      "target_commitish": "b49ed957252f3450786f175028476e25b61f34cb"
     },
     "Calendar-Gregorian": {
       "assets": [
@@ -398,22 +398,22 @@
     "Calendar-International-Fixed": {
       "assets": [
         {
-          "browser_download_url": "https://github.com/Infiltrator-Projects/Calendar-International-Fixed/releases/download/v1.0.15/calendar-international-fixed-1.0.15-native-installer.run",
-          "digest": "sha256:5d61cbdc23cfa491a495753b49efdd07d28db57ce46efe60cff6235bcb59ab64",
-          "name": "calendar-international-fixed-1.0.15-native-installer.run",
+          "browser_download_url": "https://github.com/Infiltrator-Projects/Calendar-International-Fixed/releases/download/v1.0.16/calendar-international-fixed-1.0.16-native-installer.run",
+          "digest": "sha256:45350c495837c3b2238d507385f89fcdaedc3d52131cdbaad3de63fed58b81e3",
+          "name": "calendar-international-fixed-1.0.16-native-installer.run",
           "size": 1917
         },
         {
-          "browser_download_url": "https://github.com/Infiltrator-Projects/Calendar-International-Fixed/releases/download/v1.0.15/infiltrator-calendar-international-fixed_1.0.15_amd64.deb",
-          "digest": "sha256:95c653c26084f694c8f65513c2ff76c701f1cb359371124c144af4c76ac7c0d1",
-          "name": "infiltrator-calendar-international-fixed_1.0.15_amd64.deb",
-          "size": 229676
+          "browser_download_url": "https://github.com/Infiltrator-Projects/Calendar-International-Fixed/releases/download/v1.0.16/infiltrator-calendar-international-fixed_1.0.16_amd64.deb",
+          "digest": "sha256:1e415bee88881b81904722d93a556030a08086fac89523190c789e3ab7316d8e",
+          "name": "infiltrator-calendar-international-fixed_1.0.16_amd64.deb",
+          "size": 274888
         }
       ],
       "draft": false,
       "prerelease": false,
-      "tag_name": "v1.0.15",
-      "target_commitish": "c97663ba652cb894054599d7bdc53dc2202cb57f"
+      "tag_name": "v1.0.16",
+      "target_commitish": "6707969495e3151dd48b89b3b0d2db32afc55e41"
     },
     "Calendar-Islamic": {
       "assets": [
@@ -478,22 +478,22 @@
     "Calendar-Islamic-Umalqura": {
       "assets": [
         {
-          "browser_download_url": "https://github.com/Infiltrator-Projects/Calendar-Islamic-Umalqura/releases/download/v1.0.21/calendar-islamic-umalqura-1.0.21-native-installer.run",
-          "digest": "sha256:2f73ca82ad24fc038271de3cdfb46089258280eeec544a9e19c945d4abc0d911",
-          "name": "calendar-islamic-umalqura-1.0.21-native-installer.run",
+          "browser_download_url": "https://github.com/Infiltrator-Projects/Calendar-Islamic-Umalqura/releases/download/v1.0.22/calendar-islamic-umalqura-1.0.22-native-installer.run",
+          "digest": "sha256:9aedbd5520e7224967fa19ac8fe0bc01c9338925fa1fcb9dd7ad45f7ff946831",
+          "name": "calendar-islamic-umalqura-1.0.22-native-installer.run",
           "size": 1914
         },
         {
-          "browser_download_url": "https://github.com/Infiltrator-Projects/Calendar-Islamic-Umalqura/releases/download/v1.0.21/infiltrator-calendar-islamic-umalqura_1.0.21_amd64.deb",
-          "digest": "sha256:39666c3a6f3a51d7dd62b4b459a45fbcd12778e9304e3d586d108594490a6004",
-          "name": "infiltrator-calendar-islamic-umalqura_1.0.21_amd64.deb",
-          "size": 188304
+          "browser_download_url": "https://github.com/Infiltrator-Projects/Calendar-Islamic-Umalqura/releases/download/v1.0.22/infiltrator-calendar-islamic-umalqura_1.0.22_amd64.deb",
+          "digest": "sha256:d08b71614dbb48943dcdd67449e208a33c7decedbf2928848c531ffd38ee64d7",
+          "name": "infiltrator-calendar-islamic-umalqura_1.0.22_amd64.deb",
+          "size": 217528
         }
       ],
       "draft": false,
       "prerelease": false,
-      "tag_name": "v1.0.21",
-      "target_commitish": "3acc724660342d06258500f7db519b5f1bf4239d"
+      "tag_name": "v1.0.22",
+      "target_commitish": "74c54073497a9a086fa71b616ba9eab9e98ff000"
     },
     "Calendar-Japanese": {
       "assets": [
@@ -638,22 +638,22 @@
     "Calendar-Roman": {
       "assets": [
         {
-          "browser_download_url": "https://github.com/Infiltrator-Projects/Calendar-Roman/releases/download/v1.0.18/calendar-roman-1.0.18-native-installer.run",
-          "digest": "sha256:0d0d1bc01d909afc523ae7c30fa84c0b946f5fb85a314a920e5fb2053d853ee3",
-          "name": "calendar-roman-1.0.18-native-installer.run",
+          "browser_download_url": "https://github.com/Infiltrator-Projects/Calendar-Roman/releases/download/v1.0.19/calendar-roman-1.0.19-native-installer.run",
+          "digest": "sha256:a0948f1ea294e30bdb537210f48dd0401258cec997055244cbe877031bfd6a19",
+          "name": "calendar-roman-1.0.19-native-installer.run",
           "size": 1903
         },
         {
-          "browser_download_url": "https://github.com/Infiltrator-Projects/Calendar-Roman/releases/download/v1.0.18/infiltrator-calendar-roman_1.0.18_amd64.deb",
-          "digest": "sha256:dc14cc9b3063728f8bd1bc4ea86c8ce93c8eef2e539e542d833722a84dcf97f7",
-          "name": "infiltrator-calendar-roman_1.0.18_amd64.deb",
-          "size": 225640
+          "browser_download_url": "https://github.com/Infiltrator-Projects/Calendar-Roman/releases/download/v1.0.19/infiltrator-calendar-roman_1.0.19_amd64.deb",
+          "digest": "sha256:fa90f8446557c6eae192edec5ad81fa9ec2158e598aad37e20de0a29d468a948",
+          "name": "infiltrator-calendar-roman_1.0.19_amd64.deb",
+          "size": 269968
         }
       ],
       "draft": false,
       "prerelease": false,
-      "tag_name": "v1.0.18",
-      "target_commitish": "4dc38e5464ceabea242caac0e5739c1a10278c73"
+      "tag_name": "v1.0.19",
+      "target_commitish": "d6b34770e14acba86ebffe0cc616333bd74d6732"
     },
     "Calendar-Swedish-Historical": {
       "assets": [
@@ -858,22 +858,22 @@
     "Clock-Indian-Ghati": {
       "assets": [
         {
-          "browser_download_url": "https://github.com/Infiltrator-Projects/Clock-Indian-Ghati/releases/download/v1.0.15/clock-indian-ghati-1.0.15-native-installer.run",
-          "digest": "sha256:63bc9900db9164e8f9e1857f95058d71a5de7ff9581c9820eda03408ca407bd4",
-          "name": "clock-indian-ghati-1.0.15-native-installer.run",
+          "browser_download_url": "https://github.com/Infiltrator-Projects/Clock-Indian-Ghati/releases/download/v1.0.16/clock-indian-ghati-1.0.16-native-installer.run",
+          "digest": "sha256:8ff91bde62608a6770baf7bfba7511b2e108c95d4cb48afe2e24b486d1d6c875",
+          "name": "clock-indian-ghati-1.0.16-native-installer.run",
           "size": 2800
         },
         {
-          "browser_download_url": "https://github.com/Infiltrator-Projects/Clock-Indian-Ghati/releases/download/v1.0.15/infiltrator-clock-indian-ghati_1.0.15_amd64.deb",
-          "digest": "sha256:3f6ba170d2ee20b1127f4224263289b3136f4616fd9d637ce60dd68f8c41df69",
-          "name": "infiltrator-clock-indian-ghati_1.0.15_amd64.deb",
-          "size": 176952
+          "browser_download_url": "https://github.com/Infiltrator-Projects/Clock-Indian-Ghati/releases/download/v1.0.16/infiltrator-clock-indian-ghati_1.0.16_amd64.deb",
+          "digest": "sha256:03a8eadd6063f4f1220fa8d09bd0552e791b7219b4e8bc420c4343bb62ab6fd3",
+          "name": "infiltrator-clock-indian-ghati_1.0.16_amd64.deb",
+          "size": 200648
         }
       ],
       "draft": false,
       "prerelease": false,
-      "tag_name": "v1.0.15",
-      "target_commitish": "2e043bdac57f164fe1f43ddde3c873ebde62f232"
+      "tag_name": "v1.0.16",
+      "target_commitish": "5807ba8727c25f9a15b24222845ed3d1b8e31bd0"
     },
     "Clock-Internet": {
       "assets": [
@@ -1368,22 +1368,22 @@
     "Filesystem-EFS": {
       "assets": [
         {
-          "browser_download_url": "https://github.com/Infiltrator-Projects/Filesystem-EFS/releases/download/v0.1.21/filesystem-efs-0.1.21-native-installer.run",
-          "digest": "sha256:39af47b679b6dda8f752b77c9e36119270fc17ef0d05ced3860541c38649ae5a",
-          "name": "filesystem-efs-0.1.21-native-installer.run",
+          "browser_download_url": "https://github.com/Infiltrator-Projects/Filesystem-EFS/releases/download/v0.1.22/filesystem-efs-0.1.22-native-installer.run",
+          "digest": "sha256:6cfd5a53beddbbc2333fe7d0a3330dd486c0813e5b1a249dc2fa89729461e130",
+          "name": "filesystem-efs-0.1.22-native-installer.run",
           "size": 1454
         },
         {
-          "browser_download_url": "https://github.com/Infiltrator-Projects/Filesystem-EFS/releases/download/v0.1.21/infiltrator-filesystem-efs_0.1.21_amd64.deb",
-          "digest": "sha256:463ab3729d52a06a319eb23a9c8954a3b22b737c60dc380104bee4f5012067a8",
-          "name": "infiltrator-filesystem-efs_0.1.21_amd64.deb",
-          "size": 44306
+          "browser_download_url": "https://github.com/Infiltrator-Projects/Filesystem-EFS/releases/download/v0.1.22/infiltrator-filesystem-efs_0.1.22_amd64.deb",
+          "digest": "sha256:e7ad6d1fb2a0c914419a457b776f890e49f0e4207797e31798f1424b496d39cf",
+          "name": "infiltrator-filesystem-efs_0.1.22_amd64.deb",
+          "size": 435412
         }
       ],
       "draft": false,
       "prerelease": false,
-      "tag_name": "v0.1.21",
-      "target_commitish": "c91e8a8907201fbafcde9e67b5c7263bc0cb4132"
+      "tag_name": "v0.1.22",
+      "target_commitish": "d12772c4179db45b07d2d5f8e9a28d035ff038e7"
     },
     "Filesystem-EXT": {
       "assets": [
@@ -1768,22 +1768,22 @@
     "Filesystem-NTFS": {
       "assets": [
         {
-          "browser_download_url": "https://github.com/Infiltrator-Projects/Filesystem-NTFS/releases/download/v1.0.102/filesystem-ntfs-1.0.102-native-installer.run",
-          "digest": "sha256:65a45afd3f01e4e4df6d128906781a9d5835fc15ebe57e9ed94af711be29e98d",
-          "name": "filesystem-ntfs-1.0.102-native-installer.run",
-          "size": 1232272
+          "browser_download_url": "https://github.com/Infiltrator-Projects/Filesystem-NTFS/releases/download/v1.0.104/filesystem-ntfs-1.0.104-native-installer.run",
+          "digest": "sha256:5243fb795d49f0635aa8b30d9eca17fb0b083cf26a8390995a90adff28da7ea6",
+          "name": "filesystem-ntfs-1.0.104-native-installer.run",
+          "size": 1246104
         },
         {
-          "browser_download_url": "https://github.com/Infiltrator-Projects/Filesystem-NTFS/releases/download/v1.0.102/infiltrator-filesystem-ntfs_1.0.102_amd64.deb",
-          "digest": "sha256:f51dfa145eaf44a4017e1d5bc8345d75298bccd044899cf3f02601c0cac13246",
-          "name": "infiltrator-filesystem-ntfs_1.0.102_amd64.deb",
-          "size": 257428
+          "browser_download_url": "https://github.com/Infiltrator-Projects/Filesystem-NTFS/releases/download/v1.0.104/infiltrator-filesystem-ntfs_1.0.104_amd64.deb",
+          "digest": "sha256:21c053d36b9d73b27329fd8c3b3cedf3baca9bb40fc51f2329b3f3fe71938c7f",
+          "name": "infiltrator-filesystem-ntfs_1.0.104_amd64.deb",
+          "size": 259780
         }
       ],
       "draft": false,
       "prerelease": false,
-      "tag_name": "v1.0.102",
-      "target_commitish": "9d29325a1046baf65dd37f408e28246fcebdb04c"
+      "tag_name": "v1.0.104",
+      "target_commitish": "c03b2ff303fcdce06f513ec806948896678fdb41"
     },
     "Filesystem-OCFS2": {
       "assets": [
@@ -1868,22 +1868,22 @@
     "Filesystem-QNX4": {
       "assets": [
         {
-          "browser_download_url": "https://github.com/Infiltrator-Projects/Filesystem-QNX4/releases/download/v0.1.17/filesystem-qnx4-0.1.17-native-installer.run",
-          "digest": "sha256:ea7115043b0a86a4741175c136dbfe218d7a2094375d410500fd6be2415d257a",
-          "name": "filesystem-qnx4-0.1.17-native-installer.run",
+          "browser_download_url": "https://github.com/Infiltrator-Projects/Filesystem-QNX4/releases/download/v0.1.18/filesystem-qnx4-0.1.18-native-installer.run",
+          "digest": "sha256:fb2c64f78ed29eb5504cd8978b1ea4076fe2e59fb5f6b08302d160f0388ae5e2",
+          "name": "filesystem-qnx4-0.1.18-native-installer.run",
           "size": 1709
         },
         {
-          "browser_download_url": "https://github.com/Infiltrator-Projects/Filesystem-QNX4/releases/download/v0.1.17/infiltrator-filesystem-qnx4_0.1.17_amd64.deb",
-          "digest": "sha256:bc27d695195e2fe0685a394f0787b91d93bf88f3e0f737d09520ac59f0df9653",
-          "name": "infiltrator-filesystem-qnx4_0.1.17_amd64.deb",
-          "size": 36672
+          "browser_download_url": "https://github.com/Infiltrator-Projects/Filesystem-QNX4/releases/download/v0.1.18/infiltrator-filesystem-qnx4_0.1.18_amd64.deb",
+          "digest": "sha256:153d04d0e8c074d2c0a6d2b4971d27a76d097e30f4d65ee66bf609bd8fda601b",
+          "name": "infiltrator-filesystem-qnx4_0.1.18_amd64.deb",
+          "size": 395424
         }
       ],
       "draft": false,
       "prerelease": false,
-      "tag_name": "v0.1.17",
-      "target_commitish": "b567b83e2da48fba06483e00bfae216834b9704e"
+      "tag_name": "v0.1.18",
+      "target_commitish": "c8bf59cc9304589e856726fed518d5c5726becda"
     },
     "Filesystem-QNX6": {
       "assets": [
@@ -2048,22 +2048,22 @@
     "Filesystem-UFS1": {
       "assets": [
         {
-          "browser_download_url": "https://github.com/Infiltrator-Projects/Filesystem-UFS1/releases/download/v1.0.101/filesystem-ufs1-1.0.101-native-installer.run",
-          "digest": "sha256:42b5e7d987504103e329a4cbf664c7bb702b371791a731816b27bd64e0a0c758",
-          "name": "filesystem-ufs1-1.0.101-native-installer.run",
+          "browser_download_url": "https://github.com/Infiltrator-Projects/Filesystem-UFS1/releases/download/v1.0.102/filesystem-ufs1-1.0.102-native-installer.run",
+          "digest": "sha256:e5c21eeb84c0da08da69fbbe2c4f22222bbd0ef75959a7b22d12b15264521222",
+          "name": "filesystem-ufs1-1.0.102-native-installer.run",
           "size": 761952
         },
         {
-          "browser_download_url": "https://github.com/Infiltrator-Projects/Filesystem-UFS1/releases/download/v1.0.101/infiltrator-filesystem-ufs1_1.0.101_amd64.deb",
-          "digest": "sha256:8297782a03021735ccc26f81d119e7fd758baa6666e51c941be91a0da320483c",
-          "name": "infiltrator-filesystem-ufs1_1.0.101_amd64.deb",
-          "size": 176404
+          "browser_download_url": "https://github.com/Infiltrator-Projects/Filesystem-UFS1/releases/download/v1.0.102/infiltrator-filesystem-ufs1_1.0.102_amd64.deb",
+          "digest": "sha256:8757419b92b161840263bb210ac8bc354b66df743f2c6034c2fcb276f6f263c2",
+          "name": "infiltrator-filesystem-ufs1_1.0.102_amd64.deb",
+          "size": 176588
         }
       ],
       "draft": false,
       "prerelease": false,
-      "tag_name": "v1.0.101",
-      "target_commitish": "de8e76bcf5f09bc56d6270a90cded83db3423bf7"
+      "tag_name": "v1.0.102",
+      "target_commitish": "f6314f87c594253102f687dd5776e4ef20a4c01b"
     },
     "Filesystem-UFS2": {
       "assets": [
