@@ -106,6 +106,9 @@ with tempfile.TemporaryDirectory(prefix='product-naming-') as temporary:
     fixtures = []
     for entry in entries:
         item = dict(entry)
+        # Handbooks contain only a PDF. Driver and application fixtures stay amd64.
+        architecture = 'all' if item['id'].startswith('infiltrator-manual-') else 'amd64'
+        assert item['expected_architecture'] == architecture, item
         item.pop('deb_regex', None)
         item['local_deb_glob'] = f"fixtures/{item['id']}/*.deb"
         fixture = root / 'fixtures' / item['id']
@@ -114,10 +117,10 @@ with tempfile.TemporaryDirectory(prefix='product-naming-') as temporary:
             stage = root / 'stage'
             (stage / 'DEBIAN').mkdir(parents=True, exist_ok=True)
             (stage / 'DEBIAN/control').write_text(
-                f"Package: {item['id']}\nVersion: {version}\nArchitecture: amd64\n"
+                f"Package: {item['id']}\nVersion: {version}\nArchitecture: {architecture}\n"
                 'Maintainer: Test <test@example.invalid>\nDescription: naming fixture\n')
             subprocess.run(['dpkg-deb', '--build', '--root-owner-group', str(stage),
-                            str(fixture / f"{item['id']}_{version}_amd64.deb")],
+                            str(fixture / f"{item['id']}_{version}_{architecture}.deb")],
                            check=True, stdout=subprocess.DEVNULL)
         fixtures.append(item)
     (root / 'catalogue/apps-source.json').write_text(json.dumps(fixtures))
@@ -154,7 +157,10 @@ with tempfile.TemporaryDirectory(prefix='product-naming-') as temporary:
         app = next(app for app in apps if app['id'] == entry['id'])
         assert app['package'] == entry['id'] and app['version'] == '9.0.1', app
         assert all(item['package'] == entry['id'] for item in app['history'])
-    assert all(subprocess.check_output(['dpkg-deb', '-f', str(deb), 'Architecture'],
-                                      text=True).strip() == 'amd64' for deb in pool)
+    for deb, name in zip(pool, package_names):
+        expected = 'all' if name.startswith('infiltrator-manual-') else 'amd64'
+        actual = subprocess.check_output(['dpkg-deb', '-f', str(deb), 'Architecture'],
+                                         text=True).strip()
+        assert actual == expected, (deb, name, actual, expected)
 
 print('Canonical product names and direct package publication passed.')
