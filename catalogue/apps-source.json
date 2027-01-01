@@ -1504,24 +1504,24 @@
     "name": "FileRequester",
     "repo": "FileRequester",
     "category": "System",
-    "description": "Shared graphical Open, Save As and Select Folder windows for InfiltratorOS, with file navigation, thumbnails and previews inside FileRequester.so.",
+    "description": "Open, Save As and Select Folder windows with file navigation, thumbnails and previews. Installs FileRequester.so, gadtools.so and intuition.so.",
     "deb_regex": "^infiltrator\\-file\\-requester_[^_]+_amd64\\.deb$",
     "icon": "filesystem",
     "expected_package_regex": "^infiltrator\\-file\\-requester$",
     "expected_architecture": "amd64",
-    "minimum_version": "0.1.4"
+    "minimum_version": "0.1.5"
   },
   {
     "id": "image-viewer",
     "name": "Image Viewer",
     "repo": "Image-Viewer",
     "category": "Images",
-    "description": "Choose File → Open or drop pictures and folders on the viewer. Browse, edit, save and print. FileRequester 0.1.4 supplies the chooser. Install image providers separately.",
+    "description": "Open pictures with File → Open, Ctrl+O or drag and drop. Browse, edit, save and print. Uses GadTools, Intuition and the shared chooser in FileRequester 0.1.5.",
     "deb_regex": "^image\\-viewer_[^_]+_amd64\\.deb$",
     "icon": "monitor",
     "expected_package_regex": "^image\\-viewer$",
     "expected_architecture": "amd64",
-    "minimum_version": "0.2.6"
+    "minimum_version": "0.2.7"
   },
   {
     "id": "infiltrator-image-jpeg",
