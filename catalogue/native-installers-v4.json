@@ -1,7 +1,5 @@
 {
-  "pending": {
-    "Filesystem-NTFS": "Filesystem-NTFS: 1.0.115 is below the catalogue minimum 1.0.117"
-  },
+  "pending": {},
   "releases": {
     "Boot": {
       "assets": [
@@ -1766,6 +1764,26 @@
       "prerelease": false,
       "tag_name": "v0.3.5",
       "target_commitish": "3472264811bfd1cb731b5842a51017a659c78e6d"
+    },
+    "Filesystem-NTFS": {
+      "assets": [
+        {
+          "browser_download_url": "https://github.com/Infiltrator-Projects/Filesystem-NTFS/releases/download/v1.0.117/filesystem-ntfs-1.0.117-native-installer.run",
+          "digest": "sha256:876f44aebb691ffc0c057934ac1ace3ff8a90fc58bb72139806bd14122de4398",
+          "name": "filesystem-ntfs-1.0.117-native-installer.run",
+          "size": 1329102
+        },
+        {
+          "browser_download_url": "https://github.com/Infiltrator-Projects/Filesystem-NTFS/releases/download/v1.0.117/filesystem-ntfs_1.0.117_amd64.deb",
+          "digest": "sha256:4d6da70b2cf55b3df38d2db33ce38c4014cf20edca05c48e59f485bc6ddc25ad",
+          "name": "filesystem-ntfs_1.0.117_amd64.deb",
+          "size": 279508
+        }
+      ],
+      "draft": false,
+      "prerelease": false,
+      "tag_name": "v1.0.117",
+      "target_commitish": "db2b8b644d5555bd3733aa8aa0d14cf7886fbacc"
     },
     "Filesystem-OCFS2": {
       "assets": [
