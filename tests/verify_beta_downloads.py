@@ -83,7 +83,7 @@ def verify_dependencies(deb, app, directory=None, label='Beta'):
             if dynamic.count('(NEEDED)') != len(needed):
                 raise ValueError(f"Unreadable dependencies in {app['package']}")
             if directory and directory.startswith('System/Resources/DataTypes/'):
-                expected = 'sample-' + app['package'].removeprefix('infiltrator-') + '.so'
+                expected = app['package'].removeprefix('infiltrator-') + '.so'
                 if path.name != expected or needed:
                     raise ValueError(f"Unexpected module or library dependency in {app['package']}")
             if temporal and (any(name.startswith('libicu') for name in needed)

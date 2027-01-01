@@ -57,7 +57,7 @@
     "icon": "settings",
     "expected_package_regex": "^infiltratoros$",
     "expected_architecture": "amd64",
-    "minimum_version": "1.0.187"
+    "minimum_version": "1.0.189"
   },
   {
     "id": "infiltrator-boot",
@@ -1569,7 +1569,7 @@
     "icon": "software",
     "expected_package_regex": "^infiltrator\\-image\\-jpeg$",
     "expected_architecture": "amd64",
-    "minimum_version": "0.2.0"
+    "minimum_version": "0.2.1"
   },
   {
     "id": "infiltrator-image-png",
@@ -1581,7 +1581,7 @@
     "icon": "software",
     "expected_package_regex": "^infiltrator\\-image\\-png$",
     "expected_architecture": "amd64",
-    "minimum_version": "0.2.0"
+    "minimum_version": "0.2.1"
   },
   {
     "id": "infiltrator-image-svg",
@@ -1593,7 +1593,7 @@
     "icon": "software",
     "expected_package_regex": "^infiltrator\\-image\\-svg$",
     "expected_architecture": "amd64",
-    "minimum_version": "0.2.0"
+    "minimum_version": "0.2.1"
   },
   {
     "id": "infiltrator-image-bmp",
@@ -1605,7 +1605,7 @@
     "icon": "software",
     "expected_package_regex": "^infiltrator\\-image\\-bmp$",
     "expected_architecture": "amd64",
-    "minimum_version": "0.2.0"
+    "minimum_version": "0.2.1"
   },
   {
     "id": "infiltrator-image-avif",
@@ -1617,7 +1617,7 @@
     "icon": "software",
     "expected_package_regex": "^infiltrator\\-image\\-avif$",
     "expected_architecture": "amd64",
-    "minimum_version": "0.2.0"
+    "minimum_version": "0.2.1"
   },
   {
     "id": "infiltrator-image-gif",
@@ -1629,7 +1629,7 @@
     "icon": "software",
     "expected_package_regex": "^infiltrator\\-image\\-gif$",
     "expected_architecture": "amd64",
-    "minimum_version": "0.2.0"
+    "minimum_version": "0.2.1"
   },
   {
     "id": "infiltrator-image-tiff",
@@ -1641,223 +1641,223 @@
     "icon": "software",
     "expected_package_regex": "^infiltrator\\-image\\-tiff$",
     "expected_architecture": "amd64",
-    "minimum_version": "0.2.0"
+    "minimum_version": "0.2.1"
   },
   {
     "id": "infiltrator-video-mpeg",
-    "name": "MPEG sample provider",
+    "name": "MPEG provider",
     "repo": "Video-MPEG",
     "category": "Video",
-    "description": "Test the Video v1 interface with synthetic MPEG records. Real MPEG files are not yet supported.",
+    "description": "Accepts only MPEG test records through the Video v1 interface. Real MPEG files are not yet supported.",
     "deb_regex": "^infiltrator\\-video\\-mpeg_[^_]+_amd64\\.deb$",
     "icon": "software",
     "expected_package_regex": "^infiltrator\\-video\\-mpeg$",
     "expected_architecture": "amd64",
-    "minimum_version": "0.0.2"
+    "minimum_version": "0.0.3"
   },
   {
     "id": "infiltrator-video-h264",
-    "name": "H.264 sample provider",
+    "name": "H.264 provider",
     "repo": "Video-H264",
     "category": "Video",
-    "description": "Test the Video v1 interface with synthetic H.264 records. Real H.264 files are not yet supported.",
+    "description": "Accepts only H.264 test records through the Video v1 interface. Real H.264 files are not yet supported.",
     "deb_regex": "^infiltrator\\-video\\-h264_[^_]+_amd64\\.deb$",
     "icon": "software",
     "expected_package_regex": "^infiltrator\\-video\\-h264$",
     "expected_architecture": "amd64",
-    "minimum_version": "0.0.2"
+    "minimum_version": "0.0.3"
   },
   {
     "id": "infiltrator-video-h265",
-    "name": "H.265 sample provider",
+    "name": "H.265 provider",
     "repo": "Video-H265",
     "category": "Video",
-    "description": "Test the Video v1 interface with synthetic H.265 records. Real H.265 files are not yet supported.",
+    "description": "Accepts only H.265 test records through the Video v1 interface. Real H.265 files are not yet supported.",
     "deb_regex": "^infiltrator\\-video\\-h265_[^_]+_amd64\\.deb$",
     "icon": "software",
     "expected_package_regex": "^infiltrator\\-video\\-h265$",
     "expected_architecture": "amd64",
-    "minimum_version": "0.0.2"
+    "minimum_version": "0.0.3"
   },
   {
     "id": "infiltrator-video-av1",
-    "name": "AV1 sample provider",
+    "name": "AV1 provider",
     "repo": "Video-AV1",
     "category": "Video",
-    "description": "Test the Video v1 interface with synthetic AV1 records. Real AV1 files are not yet supported.",
+    "description": "Accepts only AV1 test records through the Video v1 interface. Real AV1 files are not yet supported.",
     "deb_regex": "^infiltrator\\-video\\-av1_[^_]+_amd64\\.deb$",
     "icon": "software",
     "expected_package_regex": "^infiltrator\\-video\\-av1$",
     "expected_architecture": "amd64",
-    "minimum_version": "0.0.2"
+    "minimum_version": "0.0.3"
   },
   {
     "id": "infiltrator-audio-mp3",
-    "name": "MP3 sample provider",
+    "name": "MP3 provider",
     "repo": "Audio-MP3",
     "category": "Audio",
-    "description": "Test the Audio v1 interface with synthetic MP3 records. Real MP3 files are not yet supported.",
+    "description": "Accepts only MP3 test records through the Audio v1 interface. Real MP3 files are not yet supported.",
     "deb_regex": "^infiltrator\\-audio\\-mp3_[^_]+_amd64\\.deb$",
     "icon": "software",
     "expected_package_regex": "^infiltrator\\-audio\\-mp3$",
     "expected_architecture": "amd64",
-    "minimum_version": "0.0.2"
+    "minimum_version": "0.0.3"
   },
   {
     "id": "infiltrator-audio-flac",
-    "name": "FLAC sample provider",
+    "name": "FLAC provider",
     "repo": "Audio-FLAC",
     "category": "Audio",
-    "description": "Test the Audio v1 interface with synthetic FLAC records. Real FLAC files are not yet supported.",
+    "description": "Accepts only FLAC test records through the Audio v1 interface. Real FLAC files are not yet supported.",
     "deb_regex": "^infiltrator\\-audio\\-flac_[^_]+_amd64\\.deb$",
     "icon": "software",
     "expected_package_regex": "^infiltrator\\-audio\\-flac$",
     "expected_architecture": "amd64",
-    "minimum_version": "0.0.2"
+    "minimum_version": "0.0.3"
   },
   {
     "id": "infiltrator-audio-aac",
-    "name": "AAC sample provider",
+    "name": "AAC provider",
     "repo": "Audio-AAC",
     "category": "Audio",
-    "description": "Test the Audio v1 interface with synthetic AAC records. Real AAC files are not yet supported.",
+    "description": "Accepts only AAC test records through the Audio v1 interface. Real AAC files are not yet supported.",
     "deb_regex": "^infiltrator\\-audio\\-aac_[^_]+_amd64\\.deb$",
     "icon": "software",
     "expected_package_regex": "^infiltrator\\-audio\\-aac$",
     "expected_architecture": "amd64",
-    "minimum_version": "0.0.2"
+    "minimum_version": "0.0.3"
   },
   {
     "id": "infiltrator-archive-zip",
-    "name": "ZIP sample provider",
+    "name": "ZIP provider",
     "repo": "Archive-ZIP",
     "category": "Archives",
-    "description": "Test the Archive v1 interface with synthetic ZIP records. Real ZIP files are not yet supported.",
+    "description": "Accepts only ZIP test records through the Archive v1 interface. Real ZIP files are not yet supported.",
     "deb_regex": "^infiltrator\\-archive\\-zip_[^_]+_amd64\\.deb$",
     "icon": "software",
     "expected_package_regex": "^infiltrator\\-archive\\-zip$",
     "expected_architecture": "amd64",
-    "minimum_version": "0.0.2"
+    "minimum_version": "0.0.3"
   },
   {
     "id": "infiltrator-archive-tar",
-    "name": "TAR sample provider",
+    "name": "TAR provider",
     "repo": "Archive-TAR",
     "category": "Archives",
-    "description": "Test the Archive v1 interface with synthetic TAR records. Real TAR files are not yet supported.",
+    "description": "Accepts only TAR test records through the Archive v1 interface. Real TAR files are not yet supported.",
     "deb_regex": "^infiltrator\\-archive\\-tar_[^_]+_amd64\\.deb$",
     "icon": "software",
     "expected_package_regex": "^infiltrator\\-archive\\-tar$",
     "expected_architecture": "amd64",
-    "minimum_version": "0.0.2"
+    "minimum_version": "0.0.3"
   },
   {
     "id": "infiltrator-archive-7z",
-    "name": "7Z sample provider",
+    "name": "7Z provider",
     "repo": "Archive-7Z",
     "category": "Archives",
-    "description": "Test the Archive v1 interface with synthetic 7Z records. Real 7Z files are not yet supported.",
+    "description": "Accepts only 7Z test records through the Archive v1 interface. Real 7Z files are not yet supported.",
     "deb_regex": "^infiltrator\\-archive\\-7z_[^_]+_amd64\\.deb$",
     "icon": "software",
     "expected_package_regex": "^infiltrator\\-archive\\-7z$",
     "expected_architecture": "amd64",
-    "minimum_version": "0.0.2"
+    "minimum_version": "0.0.3"
   },
   {
     "id": "infiltrator-archive-gzip",
-    "name": "GZIP sample provider",
+    "name": "GZIP provider",
     "repo": "Archive-GZIP",
     "category": "Archives",
-    "description": "Test the Archive v1 interface with synthetic GZIP records. Real GZIP files are not yet supported.",
+    "description": "Accepts only GZIP test records through the Archive v1 interface. Real GZIP files are not yet supported.",
     "deb_regex": "^infiltrator\\-archive\\-gzip_[^_]+_amd64\\.deb$",
     "icon": "software",
     "expected_package_regex": "^infiltrator\\-archive\\-gzip$",
     "expected_architecture": "amd64",
-    "minimum_version": "0.0.2"
+    "minimum_version": "0.0.3"
   },
   {
     "id": "infiltrator-archive-lzma",
-    "name": "LZMA sample provider",
+    "name": "LZMA provider",
     "repo": "Archive-LZMA",
     "category": "Archives",
-    "description": "Test the Archive v1 interface with synthetic LZMA records. Real LZMA files are not yet supported.",
+    "description": "Accepts only LZMA test records through the Archive v1 interface. Real LZMA files are not yet supported.",
     "deb_regex": "^infiltrator\\-archive\\-lzma_[^_]+_amd64\\.deb$",
     "icon": "software",
     "expected_package_regex": "^infiltrator\\-archive\\-lzma$",
     "expected_architecture": "amd64",
-    "minimum_version": "0.0.2"
+    "minimum_version": "0.0.3"
   },
   {
     "id": "infiltrator-archive-zstd",
-    "name": "ZSTD sample provider",
+    "name": "ZSTD provider",
     "repo": "Archive-ZSTD",
     "category": "Archives",
-    "description": "Test the Archive v1 interface with synthetic ZSTD records. Real ZSTD files are not yet supported.",
+    "description": "Accepts only ZSTD test records through the Archive v1 interface. Real ZSTD files are not yet supported.",
     "deb_regex": "^infiltrator\\-archive\\-zstd_[^_]+_amd64\\.deb$",
     "icon": "software",
     "expected_package_regex": "^infiltrator\\-archive\\-zstd$",
     "expected_architecture": "amd64",
-    "minimum_version": "0.0.2"
+    "minimum_version": "0.0.3"
   },
   {
     "id": "infiltrator-archive-mp4",
-    "name": "MP4 sample provider",
+    "name": "MP4 provider",
     "repo": "Archive-MP4",
     "category": "Archives",
-    "description": "Test the Archive v1 interface with synthetic MP4 records. Real MP4 files are not yet supported.",
+    "description": "Accepts only MP4 test records through the Archive v1 interface. Real MP4 files are not yet supported.",
     "deb_regex": "^infiltrator\\-archive\\-mp4_[^_]+_amd64\\.deb$",
     "icon": "software",
     "expected_package_regex": "^infiltrator\\-archive\\-mp4$",
     "expected_architecture": "amd64",
-    "minimum_version": "0.0.2"
+    "minimum_version": "0.0.3"
   },
   {
     "id": "infiltrator-archive-mkv",
-    "name": "MKV sample provider",
+    "name": "MKV provider",
     "repo": "Archive-MKV",
     "category": "Archives",
-    "description": "Test the Archive v1 interface with synthetic MKV records. Real MKV files are not yet supported.",
+    "description": "Accepts only MKV test records through the Archive v1 interface. Real MKV files are not yet supported.",
     "deb_regex": "^infiltrator\\-archive\\-mkv_[^_]+_amd64\\.deb$",
     "icon": "software",
     "expected_package_regex": "^infiltrator\\-archive\\-mkv$",
     "expected_architecture": "amd64",
-    "minimum_version": "0.0.2"
+    "minimum_version": "0.0.3"
   },
   {
     "id": "infiltrator-archive-avi",
-    "name": "AVI sample provider",
+    "name": "AVI provider",
     "repo": "Archive-AVI",
     "category": "Archives",
-    "description": "Test the Archive v1 interface with synthetic AVI records. Real AVI files are not yet supported.",
+    "description": "Accepts only AVI test records through the Archive v1 interface. Real AVI files are not yet supported.",
     "deb_regex": "^infiltrator\\-archive\\-avi_[^_]+_amd64\\.deb$",
     "icon": "software",
     "expected_package_regex": "^infiltrator\\-archive\\-avi$",
     "expected_architecture": "amd64",
-    "minimum_version": "0.0.2"
+    "minimum_version": "0.0.3"
   },
   {
     "id": "infiltrator-document-pdf",
-    "name": "PDF sample provider",
+    "name": "PDF provider",
     "repo": "Document-PDF",
     "category": "Documents",
-    "description": "Test the Document v1 interface with synthetic PDF records. Real PDF files are not yet supported.",
+    "description": "Accepts only PDF test records through the Document v1 interface. Real PDF files are not yet supported.",
     "deb_regex": "^infiltrator\\-document\\-pdf_[^_]+_amd64\\.deb$",
     "icon": "software",
     "expected_package_regex": "^infiltrator\\-document\\-pdf$",
     "expected_architecture": "amd64",
-    "minimum_version": "0.0.2"
+    "minimum_version": "0.0.3"
   },
   {
     "id": "infiltrator-document-odf",
-    "name": "ODF sample provider",
+    "name": "ODF provider",
     "repo": "Document-ODF",
     "category": "Documents",
-    "description": "Test the Document v1 interface with synthetic ODF records. Real ODF files are not yet supported.",
+    "description": "Accepts only ODF test records through the Document v1 interface. Real ODF files are not yet supported.",
     "deb_regex": "^infiltrator\\-document\\-odf_[^_]+_amd64\\.deb$",
     "icon": "software",
     "expected_package_regex": "^infiltrator\\-document\\-odf$",
     "expected_architecture": "amd64",
-    "minimum_version": "0.0.2"
+    "minimum_version": "0.0.3"
   },
   {
     "id": "infiltrator-manual-sysv-r2",
