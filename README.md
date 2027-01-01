@@ -46,7 +46,7 @@ The 31 `Calendar-*` and 23 `Clock-*` repositories each own their copied implemen
 
 InfiltratorOS 1.0.186 builds Graphics, Intuition, GadTools, ASL, Image Viewer and all 25 file providers from their own native installers by default. The seven image providers are JPEG, PNG, SVG, BMP, AVIF, GIF and TIFF. Each offers thumbnails, reading and writing. Standalone installers install only the selected package. Image formats are a separate choice.
 
-Image Viewer 0.2.10 uses Graphics for lines, ellipses and fills, Intuition for windows, text and input, GadTools for menus and controls, and ASL for the graphical file chooser. Graphics 0.1.0, Intuition 0.4.1, GadTools 0.4.1 and ASL 0.4.0 each install their own file in `/System/Libraries`. Choose File → Open, press Ctrl+O or drop pictures or folders onto the viewer.
+Image Viewer 0.2.11 uses GadTools for shared menu labels, keyboard shortcuts and controls. Intuition manages windows and input and uses Graphics to fill menu backgrounds and draw lines and ellipses. ASL supplies the graphical file chooser. Graphics 0.1.0, Intuition 0.4.2, GadTools 0.4.2 and ASL 0.4.0 each install their own file in `/System/Libraries`. Choose File → Open, press Ctrl+O or drop pictures or folders onto the viewer.
 
 JPEG, PNG and BMP 0.2.0 support reading and writing. SVG and AVIF 0.1.0 support reading. Use **Save As** with a writable format to save a rotated or flipped copy. Re-encoding omits metadata. The other 18 file providers currently accept sample records.
 

@@ -1522,7 +1522,7 @@
     "icon": "filesystem",
     "expected_package_regex": "^intuition$",
     "expected_architecture": "amd64",
-    "minimum_version": "0.4.1"
+    "minimum_version": "0.4.2"
   },
   {
     "id": "gadtools",
@@ -1534,7 +1534,7 @@
     "icon": "filesystem",
     "expected_package_regex": "^gadtools$",
     "expected_architecture": "amd64",
-    "minimum_version": "0.4.1"
+    "minimum_version": "0.4.2"
   },
   {
     "id": "asl",
@@ -1558,7 +1558,7 @@
     "icon": "monitor",
     "expected_package_regex": "^image\\-viewer$",
     "expected_architecture": "amd64",
-    "minimum_version": "0.2.10"
+    "minimum_version": "0.2.11"
   },
   {
     "id": "infiltrator-image-jpeg",
