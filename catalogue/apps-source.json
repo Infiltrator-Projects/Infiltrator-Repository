@@ -52,12 +52,12 @@
     "name": "InfiltratorOS",
     "repo": "InfiltratorOS",
     "category": "System",
-    "description": "Install the desktop and build FileRequester, Image Viewer, calendars, clocks, filesystems and file providers from their own native installers.",
+    "description": "Install the desktop and build Intuition, GadTools, ASL, Image Viewer, calendars, clocks, filesystems and file providers from their own native installers.",
     "deb_regex": "^infiltratoros_.*_amd64\\.deb$",
     "icon": "settings",
     "expected_package_regex": "^infiltratoros$",
     "expected_architecture": "amd64",
-    "minimum_version": "1.0.183"
+    "minimum_version": "1.0.185"
   },
   {
     "id": "infiltrator-boot",
@@ -1500,28 +1500,52 @@
     "minimum_version": "0.1.0"
   },
   {
-    "id": "infiltrator-file-requester",
-    "name": "FileRequester",
-    "repo": "FileRequester",
+    "id": "intuition",
+    "name": "Intuition",
+    "repo": "Intuition",
     "category": "System",
-    "description": "Open, Save As and Select Folder windows with file navigation, thumbnails and previews. Installs FileRequester.so, gadtools.so and intuition.so.",
-    "deb_regex": "^infiltrator\\-file\\-requester_[^_]+_amd64\\.deb$",
+    "description": "Windows, drawing, menus and input handling in /System/Libraries/intuition.so.",
+    "deb_regex": "^intuition_[^_]+_amd64\\.deb$",
     "icon": "filesystem",
-    "expected_package_regex": "^infiltrator\\-file\\-requester$",
+    "expected_package_regex": "^intuition$",
     "expected_architecture": "amd64",
-    "minimum_version": "0.1.5"
+    "minimum_version": "0.3.0"
+  },
+  {
+    "id": "gadtools",
+    "name": "GadTools",
+    "repo": "GadTools",
+    "category": "System",
+    "description": "Shared menus, gadgets, toolbars and dialogs in /System/Libraries/gadtools.so.",
+    "deb_regex": "^gadtools_[^_]+_amd64\\.deb$",
+    "icon": "filesystem",
+    "expected_package_regex": "^gadtools$",
+    "expected_architecture": "amd64",
+    "minimum_version": "0.3.0"
+  },
+  {
+    "id": "asl",
+    "name": "ASL",
+    "repo": "ASL",
+    "category": "System",
+    "description": "Open, Save As and Select Folder windows with navigation, thumbnails and previews in /System/Libraries/asl.so.",
+    "deb_regex": "^asl_[^_]+_amd64\\.deb$",
+    "icon": "filesystem",
+    "expected_package_regex": "^asl$",
+    "expected_architecture": "amd64",
+    "minimum_version": "0.3.1"
   },
   {
     "id": "image-viewer",
     "name": "Image Viewer",
     "repo": "Image-Viewer",
     "category": "Images",
-    "description": "Open pictures with File → Open, Ctrl+O or drag and drop. Browse, edit, save and print. Uses GadTools, Intuition and the shared chooser in FileRequester 0.1.5.",
+    "description": "Browse, edit, save and print pictures. Choose File → Open, press Ctrl+O or drop pictures or folders onto the window. Uses Intuition, GadTools and the ASL file chooser.",
     "deb_regex": "^image\\-viewer_[^_]+_amd64\\.deb$",
     "icon": "monitor",
     "expected_package_regex": "^image\\-viewer$",
     "expected_architecture": "amd64",
-    "minimum_version": "0.2.7"
+    "minimum_version": "0.2.9"
   },
   {
     "id": "infiltrator-image-jpeg",

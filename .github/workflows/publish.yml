@@ -46,7 +46,7 @@ jobs:
 
       - name: Locate the current repository for a viewer release
         id: snapshot
-        if: github.event_name == 'push' && (contains(github.event.head_commit.message, 'Image Viewer') || contains(github.event.head_commit.message, 'FileRequester'))
+        if: github.event_name == 'push' && (contains(github.event.head_commit.message, 'Image Viewer') || contains(github.event.head_commit.message, 'ASL') || contains(github.event.head_commit.message, 'GadTools') || contains(github.event.head_commit.message, 'Intuition'))
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
@@ -212,6 +212,9 @@ jobs:
           python3 -m json.tool public/catalogue/native-installers-v3.json >/dev/null
           python3 tests/test_native_installers.py
 
+      - name: Check the staged standalone desktop packages
+        run: bash scripts/desktop-published.sh --staged
+
       - name: Check staged Calendar, clocks and native provider digests
         if: steps.snapshot.outputs.reuse != 'true'
         run: python3 tests/verify_beta_downloads.py --staged public
@@ -269,8 +272,7 @@ jobs:
           echo "GitHub Pages deployment failed on both the initial attempt and the artifact-visibility retry." >&2
           exit 1
 
-      - name: Confirm the deployed viewer and shared requester
-        if: steps.snapshot.outputs.reuse == 'true'
+      - name: Confirm the deployed viewer and three independent libraries
         run: bash scripts/desktop-published.sh
 
       - name: Verify published beta installer and package index
