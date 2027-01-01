@@ -1560,6 +1560,30 @@
     "minimum_version": "0.1.0"
   },
   {
+    "id": "infiltrator-image-bmp",
+    "name": "BMP decoder",
+    "repo": "Image-BMP",
+    "category": "Images",
+    "description": "Decode BMP images with palettes, colour masks and run-length compression.",
+    "deb_regex": "^infiltrator\\-image\\-bmp_[^_]+_amd64\\.deb$",
+    "icon": "software",
+    "expected_package_regex": "^infiltrator\\-image\\-bmp$",
+    "expected_architecture": "amd64",
+    "minimum_version": "0.1.0"
+  },
+  {
+    "id": "infiltrator-image-avif",
+    "name": "AVIF decoder",
+    "repo": "Image-AVIF",
+    "category": "Images",
+    "description": "Decode AVIF still pictures and thumbnails with the standalone AV1 decoder.",
+    "deb_regex": "^infiltrator\\-image\\-avif_[^_]+_amd64\\.deb$",
+    "icon": "software",
+    "expected_package_regex": "^infiltrator\\-image\\-avif$",
+    "expected_architecture": "amd64",
+    "minimum_version": "0.1.0"
+  },
+  {
     "id": "infiltrator-video-mpeg",
     "name": "MPEG sample provider",
     "repo": "Video-MPEG",
