@@ -57,7 +57,7 @@
     "icon": "settings",
     "expected_package_regex": "^infiltratoros$",
     "expected_architecture": "amd64",
-    "minimum_version": "1.0.182"
+    "minimum_version": "1.0.183"
   },
   {
     "id": "infiltrator-boot",
@@ -1521,7 +1521,7 @@
     "icon": "monitor",
     "expected_package_regex": "^image\\-viewer$",
     "expected_architecture": "amd64",
-    "minimum_version": "0.2.0"
+    "minimum_version": "0.2.1"
   },
   {
     "id": "infiltrator-image-jpeg",
@@ -1549,15 +1549,15 @@
   },
   {
     "id": "infiltrator-image-svg",
-    "name": "SVG decoder",
+    "name": "SVG image provider",
     "repo": "Image-SVG",
     "category": "Images",
-    "description": "Render supported static SVG images with the standalone Image v1 provider.",
+    "description": "Render supported static SVG files. Save pixels as a self-contained SVG with an embedded lossless PNG.",
     "deb_regex": "^infiltrator\\-image\\-svg_[^_]+_amd64\\.deb$",
     "icon": "software",
     "expected_package_regex": "^infiltrator\\-image\\-svg$",
     "expected_architecture": "amd64",
-    "minimum_version": "0.1.0"
+    "minimum_version": "0.2.0"
   },
   {
     "id": "infiltrator-image-bmp",
@@ -1573,15 +1573,39 @@
   },
   {
     "id": "infiltrator-image-avif",
-    "name": "AVIF decoder",
+    "name": "AVIF image provider",
     "repo": "Image-AVIF",
     "category": "Images",
-    "description": "Decode AVIF still pictures and thumbnails with the standalone AV1 decoder.",
+    "description": "Open AVIF still pictures and save lossless 8-bit AVIF with transparency.",
     "deb_regex": "^infiltrator\\-image\\-avif_[^_]+_amd64\\.deb$",
     "icon": "software",
     "expected_package_regex": "^infiltrator\\-image\\-avif$",
     "expected_architecture": "amd64",
-    "minimum_version": "0.1.0"
+    "minimum_version": "0.2.0"
+  },
+  {
+    "id": "infiltrator-image-gif",
+    "name": "GIF image provider",
+    "repo": "Image-GIF",
+    "category": "Images",
+    "description": "Open GIF images and animations, display thumbnails and save GIF pictures with up to 256 colours.",
+    "deb_regex": "^infiltrator\\-image\\-gif_[^_]+_amd64\\.deb$",
+    "icon": "software",
+    "expected_package_regex": "^infiltrator\\-image\\-gif$",
+    "expected_architecture": "amd64",
+    "minimum_version": "0.2.0"
+  },
+  {
+    "id": "infiltrator-image-tiff",
+    "name": "TIFF image provider",
+    "repo": "Image-TIFF",
+    "category": "Images",
+    "description": "Open classic TIFF images and multi-page documents. Save uncompressed TIFF with transparency.",
+    "deb_regex": "^infiltrator\\-image\\-tiff_[^_]+_amd64\\.deb$",
+    "icon": "software",
+    "expected_package_regex": "^infiltrator\\-image\\-tiff$",
+    "expected_architecture": "amd64",
+    "minimum_version": "0.2.0"
   },
   {
     "id": "infiltrator-video-mpeg",

@@ -173,7 +173,7 @@ def check_staged(root):
     releases = json.loads((root / 'catalogue/native-installers-v3.json').read_text())['releases']
     calendar, calendars, clocks, viewer, requester, files, repositories = provider_apps(apps)
     installer, = [app for app in apps if app['package'] == 'infiltratoros']
-    subprocess.run(['dpkg', '--compare-versions', installer['version'], 'ge', '1.0.182'], check=True)
+    subprocess.run(['dpkg', '--compare-versions', installer['version'], 'ge', '1.0.183'], check=True)
     for directory, packages in ((None, [calendar, installer, viewer]),
                                 ('System/Libraries', [requester]),
                                 ('System/Resources/Calendars', calendars),
