@@ -1,17 +1,317 @@
 {
-  "reason": "Publish EXT 1.0.2 and EXT2 1.0.36 with their illustrated manuals and the EXT2 FAT32 reformat fix to beta APT. Refresh the native installer catalogue and verify both beta candidates against the GitHub releases.",
+  "reason": "Publish 52 offline filesystem handbooks in beta. The 45 driver packages keep their native installers. Seven historical profiles install a PDF only.",
   "releases": [
     {
-      "repository": "Infiltrator-Projects/Filesystem-EXT",
-      "version": "1.0.2",
-      "release_sha": "20ed5fc661cdaeb73e9ff57db560b1767e142efd",
-      "release_published_at": "2026-12-30T20:22:02Z"
+      "repository": "Infiltrator-Projects/Filesystem-FAT12",
+      "version": "1.0.10",
+      "release_sha": "0a53eaf2bf668e33cf83a6f98ae3e0f928190d99",
+      "release_published_at": "2027-01-01T02:40:35Z"
     },
     {
-      "repository": "Infiltrator-Projects/Filesystem-EXT2",
-      "version": "1.0.36",
-      "release_sha": "a65b4e9e94b6ce26b28156442c3bf3d13610f78f",
-      "release_published_at": "2026-12-30T20:22:46Z"
+      "repository": "Infiltrator-Projects/Filesystem-FAT16",
+      "version": "1.0.8",
+      "release_sha": "cb69f31af26a525d8eae08d49d41e0dd081b4eab",
+      "release_published_at": "2027-01-01T02:38:15Z"
+    },
+    {
+      "repository": "Infiltrator-Projects/Filesystem-FAT32",
+      "version": "0.1.34",
+      "release_sha": "64577ad95cabf7331a3a332328ec6ee223d130b2",
+      "release_published_at": "2027-01-01T02:38:37Z"
+    },
+    {
+      "repository": "Infiltrator-Projects/Filesystem-OFS",
+      "version": "0.1.36",
+      "release_sha": "f04ea5e5508dc5dbcfe512196212da8f1957387f",
+      "release_published_at": "2027-01-01T02:38:19Z"
+    },
+    {
+      "repository": "Infiltrator-Projects/Filesystem-FFS",
+      "version": "1.0.44",
+      "release_sha": "5519855cd3a7492d4057a2c5e8e6f65ae136f1e0",
+      "release_published_at": "2027-01-01T02:37:29Z"
+    },
+    {
+      "repository": "Infiltrator-Projects/Filesystem-exFAT",
+      "version": "0.1.44",
+      "release_sha": "dce6f3e8a30cf5cb8e3787c6341e5265629e6caf",
+      "release_published_at": "2027-01-01T02:39:03Z"
+    },
+    {
+      "repository": "Infiltrator-Projects/Filesystem-EXT3",
+      "version": "1.0.32",
+      "release_sha": "df3bf344a267155e52de0a49f9cbb6e3dbaddcb6",
+      "release_published_at": "2027-01-01T02:38:05Z"
+    },
+    {
+      "repository": "Infiltrator-Projects/Filesystem-EXT4",
+      "version": "1.0.39",
+      "release_sha": "6ff2a62c84492f444ddf606f1101686a48caf7d6",
+      "release_published_at": "2027-01-01T02:40:04Z"
+    },
+    {
+      "repository": "Infiltrator-Projects/Filesystem-XFS5",
+      "version": "1.1.6",
+      "release_sha": "7161ec086397dba2ce9522e88f0871a9dd08a407",
+      "release_published_at": "2027-01-01T02:42:54Z"
+    },
+    {
+      "repository": "Infiltrator-Projects/Filesystem-Btrfs",
+      "version": "1.0.27",
+      "release_sha": "1de771da00e5d99343cf7fd9492ad5bb2ee61922",
+      "release_published_at": "2027-01-01T02:38:31Z"
+    },
+    {
+      "repository": "Infiltrator-Projects/Filesystem-APFS",
+      "version": "1.3.3",
+      "release_sha": "e8da7519b8ed563a404a8ebbaa6c81cba0fa61eb",
+      "release_published_at": "2027-01-01T02:41:19Z"
+    },
+    {
+      "repository": "Infiltrator-Projects/Filesystem-HFS",
+      "version": "1.0.34",
+      "release_sha": "9ead2c020e305d55d43c5db4a9d4c31a979092e5",
+      "release_published_at": "2027-01-01T02:37:58Z"
+    },
+    {
+      "repository": "Infiltrator-Projects/Filesystem-HFSPlus",
+      "version": "1.0.69",
+      "release_sha": "fec6d1c9c09b32958559f774dbb241f1ec3f33d6",
+      "release_published_at": "2027-01-01T02:40:58Z"
+    },
+    {
+      "repository": "Infiltrator-Projects/Filesystem-SFS",
+      "version": "1.1.9",
+      "release_sha": "37d860c4fd3cb15d535c22a6bb59c4a0ecf24309",
+      "release_published_at": "2027-01-01T02:41:06Z"
+    },
+    {
+      "repository": "Infiltrator-Projects/Filesystem-SFS2",
+      "version": "0.2.9",
+      "release_sha": "01201e7b3a2584d2e32971ba167f26e39ab2c964",
+      "release_published_at": "2027-01-01T02:40:19Z"
+    },
+    {
+      "repository": "Infiltrator-Projects/Filesystem-PFS3",
+      "version": "1.1.9",
+      "release_sha": "c9ee17ba7cf6e6d38b0da7a802dec781f645cf5d",
+      "release_published_at": "2027-01-01T02:39:55Z"
+    },
+    {
+      "repository": "Infiltrator-Projects/Filesystem-Minix3",
+      "version": "1.0.32",
+      "release_sha": "ae0394790b872fb21c32416d80c47839308ab201",
+      "release_published_at": "2027-01-01T02:39:13Z"
+    },
+    {
+      "repository": "Infiltrator-Projects/Filesystem-UFS2",
+      "version": "1.0.45",
+      "release_sha": "4cb040ae16bc72c77a21b68f63edb0687cf9d8e1",
+      "release_published_at": "2027-01-01T02:42:39Z"
+    },
+    {
+      "repository": "Infiltrator-Projects/Filesystem-ZFS",
+      "version": "1.3.3",
+      "release_sha": "752657713070429d35b0e532b618edac8f0e2596",
+      "release_published_at": "2027-01-01T02:43:52Z"
+    },
+    {
+      "repository": "Infiltrator-Projects/Filesystem-Swap1",
+      "version": "1.1.3",
+      "release_sha": "6ddd7c9e71cff3e5b2e81acec00beacd69ca229e",
+      "release_published_at": "2027-01-01T02:40:46Z"
+    },
+    {
+      "repository": "Infiltrator-Projects/Filesystem-ADFS",
+      "version": "0.2.3",
+      "release_sha": "47fe5dfbd58748abfa748bfe7ca0538205f401e9",
+      "release_published_at": "2027-01-01T02:35:52Z"
+    },
+    {
+      "repository": "Infiltrator-Projects/Filesystem-Bcachefs",
+      "version": "0.3.4",
+      "release_sha": "d5336d0edeca0fa617c7c9bef2df52987f951ea9",
+      "release_published_at": "2027-01-01T02:36:34Z"
+    },
+    {
+      "repository": "Infiltrator-Projects/Filesystem-BeFS",
+      "version": "0.2.4",
+      "release_sha": "fbd8003401257c342ecae4954b22e4bacd0b8d71",
+      "release_published_at": "2027-01-01T02:34:16Z"
+    },
+    {
+      "repository": "Infiltrator-Projects/Filesystem-BFS",
+      "version": "1.1.6",
+      "release_sha": "0fa584b526d4d661e854dd7033a9c38e954f78fa",
+      "release_published_at": "2027-01-01T02:35:27Z"
+    },
+    {
+      "repository": "Infiltrator-Projects/Filesystem-CPM",
+      "version": "1.0.8",
+      "release_sha": "b4b5d6698c56235f1bd0a4f46f61fad3003c1826",
+      "release_published_at": "2027-01-01T02:35:55Z"
+    },
+    {
+      "repository": "Infiltrator-Projects/Filesystem-EFS",
+      "version": "0.1.22",
+      "release_sha": "d12772c4179db45b07d2d5f8e9a28d035ff038e7",
+      "release_published_at": "2027-01-01T03:56:24Z"
+    },
+    {
+      "repository": "Infiltrator-Projects/Filesystem-F2FS",
+      "version": "0.3.5",
+      "release_sha": "6a962cc7bb266d8846f17bb4fca6d9b577e19dc5",
+      "release_published_at": "2027-01-01T02:37:11Z"
+    },
+    {
+      "repository": "Infiltrator-Projects/Filesystem-FOS",
+      "version": "0.3.3",
+      "release_sha": "da820d32a93793b69b228b7d57d5335f6ebf8bc8",
+      "release_published_at": "2027-01-01T02:37:57Z"
+    },
+    {
+      "repository": "Infiltrator-Projects/Filesystem-GFS2",
+      "version": "0.3.5",
+      "release_sha": "fad059acd2ff837c53524165591192a5b341b051",
+      "release_published_at": "2027-01-01T02:38:00Z"
+    },
+    {
+      "repository": "Infiltrator-Projects/Filesystem-HPFS",
+      "version": "0.2.3",
+      "release_sha": "f5debe0a850cd00c81f2b2ea7e90937ebd513e67",
+      "release_published_at": "2027-01-01T02:37:18Z"
+    },
+    {
+      "repository": "Infiltrator-Projects/Filesystem-JFS",
+      "version": "0.4.3",
+      "release_sha": "77434a4ad595cfb9b0112d4b848f010c1fa44fb7",
+      "release_published_at": "2027-01-01T02:40:02Z"
+    },
+    {
+      "repository": "Infiltrator-Projects/Filesystem-NILFS2",
+      "version": "0.3.4",
+      "release_sha": "9e605a2a228e2dd321693cd6f9f2963b6a295891",
+      "release_published_at": "2027-01-01T02:39:42Z"
+    },
+    {
+      "repository": "Infiltrator-Projects/Filesystem-OCFS2",
+      "version": "0.3.4",
+      "release_sha": "936374b11e65bebdde6461f94e09b18192d36498",
+      "release_published_at": "2027-01-01T02:39:17Z"
+    },
+    {
+      "repository": "Infiltrator-Projects/Filesystem-OMFS",
+      "version": "0.2.5",
+      "release_sha": "d89b8486087c2c1bf6774d839fe1407467ea1af5",
+      "release_published_at": "2027-01-01T02:35:23Z"
+    },
+    {
+      "repository": "Infiltrator-Projects/Filesystem-QNX4",
+      "version": "0.1.18",
+      "release_sha": "c8bf59cc9304589e856726fed518d5c5726becda",
+      "release_published_at": "2027-01-01T03:37:21Z"
+    },
+    {
+      "repository": "Infiltrator-Projects/Filesystem-QNX6",
+      "version": "0.5.4",
+      "release_sha": "585844f91405596f24c4b36a1bc9cbc74207e157",
+      "release_published_at": "2027-01-01T02:43:17Z"
+    },
+    {
+      "repository": "Infiltrator-Projects/Filesystem-ReiserFS",
+      "version": "0.2.4",
+      "release_sha": "ba1aa70c67199385361d99f35a526e49bcee16ce",
+      "release_published_at": "2027-01-01T02:36:24Z"
+    },
+    {
+      "repository": "Infiltrator-Projects/Filesystem-SysV-R4",
+      "version": "1.0.7",
+      "release_sha": "58139197a26b9074fcfd9bac3b48248d6c4ce91e",
+      "release_published_at": "2027-01-01T02:40:57Z"
+    },
+    {
+      "repository": "Infiltrator-Projects/Filesystem-UDF",
+      "version": "0.2.5",
+      "release_sha": "a43d056b75ea0fec101d4e972afe0c523fd095a3",
+      "release_published_at": "2027-01-01T02:41:50Z"
+    },
+    {
+      "repository": "Infiltrator-Projects/Filesystem-VMFS",
+      "version": "0.4.3",
+      "release_sha": "a1e974c3f9ea1b0157d5167cc1a77b9d58994a99",
+      "release_published_at": "2027-01-01T02:41:38Z"
+    },
+    {
+      "repository": "Infiltrator-Projects/Filesystem-VMFS6",
+      "version": "0.3.3",
+      "release_sha": "6cf5ed5a9c76bc170d51dc1a0284810d106991d5",
+      "release_published_at": "2027-01-01T02:40:24Z"
+    },
+    {
+      "repository": "Infiltrator-Projects/Filesystem-SysV-R2",
+      "version": "0.1.0",
+      "release_sha": "012c1feea1708cc8d825e3a9bf39dd82056644ef",
+      "release_published_at": "2027-01-01T02:40:26Z"
+    },
+    {
+      "repository": "Infiltrator-Projects/Filesystem-Unix-V7",
+      "version": "0.1.0",
+      "release_sha": "7723b35719819db29dd7a9777dc15cec7a26b5db",
+      "release_published_at": "2027-01-01T02:40:40Z"
+    },
+    {
+      "repository": "Infiltrator-Projects/Filesystem-Coherent",
+      "version": "0.1.0",
+      "release_sha": "464180d73f1a3943d7f644c9a36afd927df88701",
+      "release_published_at": "2027-01-01T02:40:54Z"
+    },
+    {
+      "repository": "Infiltrator-Projects/Filesystem-Xenix-SystemV",
+      "version": "0.1.0",
+      "release_sha": "24263dea943a04b9ae10ce287e14e0b033eeba26",
+      "release_published_at": "2027-01-01T02:40:37Z"
+    },
+    {
+      "repository": "Infiltrator-Projects/Filesystem-SysV-PDP11",
+      "version": "0.1.0",
+      "release_sha": "e2ea4de5e6c526bc55dae239623ec1a504d3f062",
+      "release_published_at": "2027-01-01T02:40:26Z"
+    },
+    {
+      "repository": "Infiltrator-Projects/Filesystem-Tandy-68000-Xenix",
+      "version": "0.1.0",
+      "release_sha": "30a94dc7791892d3a687b7c3c68760e69c8868ff",
+      "release_published_at": "2027-01-01T02:40:47Z"
+    },
+    {
+      "repository": "Infiltrator-Projects/Filesystem-Xenix-V7",
+      "version": "0.1.0",
+      "release_sha": "904b03a4b4acadca0e64a44c9376d2e46ac3c1b4",
+      "release_published_at": "2027-01-01T02:41:24Z"
+    },
+    {
+      "repository": "Infiltrator-Projects/Filesystem-Minix1",
+      "version": "1.0.8",
+      "release_sha": "dfbe85110b42028f8e8d8c80b275e840c3195367",
+      "release_published_at": "2027-01-01T02:39:46Z"
+    },
+    {
+      "repository": "Infiltrator-Projects/Filesystem-Minix2",
+      "version": "1.0.8",
+      "release_sha": "50c7e87b565ad120710b2ce16315a1bbcaa66fe1",
+      "release_published_at": "2027-01-01T02:39:56Z"
+    },
+    {
+      "repository": "Infiltrator-Projects/Filesystem-Swap0",
+      "version": "0.1.4",
+      "release_sha": "98065e5ec9a7216ab4f506fedb5547ee8401de15",
+      "release_published_at": "2027-01-01T02:41:03Z"
+    },
+    {
+      "repository": "Infiltrator-Projects/Filesystem-XFS4",
+      "version": "0.1.6",
+      "release_sha": "1cbc9315a84e7e47c6e2c0d141ec24facad54e74",
+      "release_published_at": "2027-01-01T02:39:38Z"
     }
   ]
 }
