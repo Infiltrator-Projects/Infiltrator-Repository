@@ -150,7 +150,8 @@ def provider_apps(apps):
     files = [('System/Resources/DataTypes/' + folder, providers(prefix))
              for prefix, folder in (('Image-', 'Images'), ('Video-', 'Video'), ('Audio-', 'Audio'),
                                     ('Archive-', 'Archives'), ('Document-', 'Documents'))]
-    return calendar, calendars, clocks, viewer, files, {entry['id']: entry['repo'] for entry in source}
+    repositories = {entry['id']: entry['repo'] for entry in source if not entry.get('documentation_only')}
+    return calendar, calendars, clocks, viewer, files, repositories
 
 
 def check_staged(root):
@@ -159,7 +160,7 @@ def check_staged(root):
     releases = json.loads((root / 'catalogue/native-installers-v3.json').read_text())['releases']
     calendar, calendars, clocks, viewer, files, repositories = provider_apps(apps)
     installer, = [app for app in apps if app['package'] == 'infiltratoros']
-    subprocess.run(['dpkg', '--compare-versions', installer['version'], 'ge', '1.0.186'], check=True)
+    subprocess.run(['dpkg', '--compare-versions', installer['version'], 'ge', '1.0.187'], check=True)
     for directory, packages in ((None, [calendar, installer, viewer]),
                                 ('System/Resources/Calendars', calendars),
                                 ('System/Resources/Clocks', clocks), *files):
@@ -189,8 +190,8 @@ def check_staged(root):
 
 def main(catalogue, aptroot, base, installer_path):
     apps = json.loads(Path(catalogue).read_text())
-    drivers = [app for app in apps if app['package'].startswith('infiltrator-filesystem-')]
-    calendar, calendars, clocks, viewer, files, _ = provider_apps(apps)
+    calendar, calendars, clocks, viewer, files, repositories = provider_apps(apps)
+    drivers = [app for app in apps if repositories.get(app['package'], '').startswith('Filesystem-')]
     defragmenter, = [app for app in apps if app['package'] == 'defragmenter']
     installer, = [app for app in apps if app['package'] == 'infiltratoros']
     if not drivers or len({app['package'] for app in drivers}) != len(drivers):

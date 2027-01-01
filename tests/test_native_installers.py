@@ -17,11 +17,12 @@ spec.loader.exec_module(publisher)
 class NativeInstallers(unittest.TestCase):
     """Qualify the real published artifact contract without weakening integrity."""
 
-    def release(self, repository="Filesystem-OFS", version="0.1.18", extras=(), *, stem=None):
+    def release(self, repository="Filesystem-OFS", version="0.1.18", extras=(), *, stem=None, package=None):
         name = stem or repository.lower()
+        package = package or "infiltrator-" + name
         names = [
             f"{name}-{version}-native-installer.run",
-            f"infiltrator-{name}_{version}_amd64.deb",
+            f"{package}_{version}_amd64.deb",
             *extras,
         ]
         prefix = f"https://github.com/Infiltrator-Projects/{repository}/releases/download/v{version}/"
@@ -36,6 +37,24 @@ class NativeInstallers(unittest.TestCase):
                 for asset in names
             ],
         }
+
+    def test_ntfs_and_ufs1_use_the_unprefixed_name_throughout(self):
+        entries = json.loads((ROOT / "catalogue/apps-source.json").read_text())
+        for repository in ("Filesystem-NTFS", "Filesystem-UFS1"):
+            item, = [e for e in entries if e["repo"] == repository]
+            package = repository.lower()
+            self.assertEqual(item["id"], package)
+            release = self.release(repository, item["minimum_version"], package=package)
+            filename = release["assets"][1]["name"]
+            self.assertRegex(filename, item["deb_regex"])
+            self.assertNotRegex("infiltrator-" + filename, item["deb_regex"])
+            self.assertRegex(package, item["expected_package_regex"])
+            self.assertNotRegex("infiltrator-" + package, item["expected_package_regex"])
+            self.assertEqual(publisher.verify(repository, item, release)["assets"], release["assets"])
+            with self.assertRaises(ValueError):
+                publisher.verify(repository, dict(item, id="infiltrator-" + package), release)
+            with self.assertRaises(ValueError):
+                publisher.verify(repository, item, self.release(repository, item["minimum_version"]))
 
     def test_filesystem_pair_uses_package_id_but_keeps_the_repository_origin(self):
         catalogue = json.loads((ROOT / "catalogue/apps-source.json").read_text())

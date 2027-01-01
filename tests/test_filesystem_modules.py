@@ -115,10 +115,11 @@ def check_handbooks(public, apps, definitions, index):
 def check_public(public):
     # History is retained for rollback. Audit only the selected releases.
     apps = json.loads((public / 'catalogue/apps.json').read_text())
-    selected = {a['package']: a for a in apps
-                if a.get('package', '').startswith('infiltrator-filesystem-')}
     source = Path(__file__).resolve().parents[1] / 'catalogue/apps-source.json'
     definitions = json.loads(source.read_text())
+    drivers = {e['id'] for e in definitions if e['repo'].startswith('Filesystem-')
+               and not e.get('documentation_only')}
+    selected = {a['package']: a for a in apps if a['package'] in drivers}
     required = {entry['id'] for entry in definitions
                 if entry['repo'].startswith('Filesystem-') and not entry.get('documentation_only')
                 and not entry.get('optional_until_release')}

@@ -97,7 +97,7 @@ def verify(repository: str, item: dict, raw: dict) -> dict:
     stem = repository.lower()
     if repository.startswith("Filesystem-"):
         package = item.get("id", "infiltrator-" + stem)
-        if not isinstance(package, str) or not re.fullmatch(r"infiltrator-filesystem-[a-z0-9-]+", package):
+        if not isinstance(package, str) or not re.fullmatch(r"(?:infiltrator-)?filesystem-[a-z0-9-]+", package):
             raise ValueError(repository + ": invalid filesystem package id")
         if "expected_package_regex" in item and not re.fullmatch(item["expected_package_regex"], package):
             raise ValueError(repository + ": filesystem package id disagrees with catalogue")

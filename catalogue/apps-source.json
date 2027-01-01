@@ -57,7 +57,7 @@
     "icon": "settings",
     "expected_package_regex": "^infiltratoros$",
     "expected_architecture": "amd64",
-    "minimum_version": "1.0.186"
+    "minimum_version": "1.0.187"
   },
   {
     "id": "infiltrator-boot",
@@ -169,16 +169,16 @@
     "minimum_version": "0.1.0"
   },
   {
-    "id": "infiltrator-filesystem-ntfs",
+    "id": "filesystem-ntfs",
     "name": "NTFS",
     "repo": "Filesystem-NTFS",
     "category": "Filesystems",
     "description": "Independent NTFS native filesystem shared library and illustrated PDF. The source RUN builds a CPU-native module; InfiltratorOS separately qualifies installation.",
-    "deb_regex": "^infiltrator\\-filesystem\\-ntfs_[^_]+_amd64\\.deb$",
+    "deb_regex": "^filesystem\\-ntfs_[^_]+_amd64\\.deb$",
     "icon": "filesystem",
-    "expected_package_regex": "^infiltrator\\-filesystem\\-ntfs$",
+    "expected_package_regex": "^filesystem\\-ntfs$",
     "expected_architecture": "amd64",
-    "minimum_version": "1.0.1"
+    "minimum_version": "1.0.117"
   },
   {
     "id": "infiltrator-filesystem-ext",
@@ -385,16 +385,16 @@
     "minimum_version": "1.0.1"
   },
   {
-    "id": "infiltrator-filesystem-ufs1",
+    "id": "filesystem-ufs1",
     "name": "UFS1",
     "repo": "Filesystem-UFS1",
     "category": "Filesystems",
     "description": "Independent UFS1 native shared library and illustrated PDF. Experimental implementation; real-media mutation and recovery are not qualified.",
-    "deb_regex": "^infiltrator\\-filesystem\\-ufs1_[^_]+_amd64\\.deb$",
+    "deb_regex": "^filesystem\\-ufs1_[^_]+_amd64\\.deb$",
     "icon": "filesystem",
-    "expected_package_regex": "^infiltrator\\-filesystem\\-ufs1$",
+    "expected_package_regex": "^filesystem\\-ufs1$",
     "expected_architecture": "amd64",
-    "minimum_version": "1.0.0"
+    "minimum_version": "1.0.114"
   },
   {
     "id": "infiltrator-filesystem-zfs",
