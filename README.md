@@ -43,7 +43,7 @@ The 31 `Calendar-*` and 23 `Clock-*` repositories each own their copied implemen
 
 InfiltratorOS 1.0.183 builds FileRequester, Image Viewer and all 25 file providers from their own native installers by default. The seven image providers are JPEG, PNG, SVG, BMP, AVIF, GIF and TIFF. Each offers thumbnails, reading and writing. A custom selection of Image Viewer also selects FileRequester. Image formats are a separate choice. Choosing a decoder alone installs neither the viewer nor FileRequester.
 
-Image Viewer 0.2.1 opens local pictures and folders using independently installed image providers. Use **Ctrl+Page Up** and **Ctrl+Page Down** for untimed pages, **Ctrl+Space** for frame playback, **F9** for the gallery, **F5** for a slideshow and **Edit → Preferences → Choose default image formats** to choose the formats to open with the viewer. The shared FileRequester shows thumbnails only for recognised files. The standalone viewer installer runs FileRequester’s verified native installer if the library is missing. The Software Centre requests both packages in one APT command. For downloaded Debian packages, install both if FileRequester is absent.
+Image Viewer 0.2.3 is a command-line release. Upgrading removes the graphical window and desktop launcher. Run `/Programs/image-viewer FILE ...` to decode local files with the independently installed image providers and show format, dimensions and frame count.
 
 JPEG, PNG and BMP 0.2.0 support reading and writing. SVG and AVIF 0.1.0 support reading. Use **Save As** with a writable format to save a rotated or flipped copy. Re-encoding omits metadata. The other 18 file providers currently accept sample records.
 
