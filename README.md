@@ -43,7 +43,7 @@ The 31 `Calendar-*` and 23 `Clock-*` repositories each own their copied implemen
 
 InfiltratorOS 1.0.183 builds FileRequester, Image Viewer and all 25 file providers from their own native installers by default. The seven image providers are JPEG, PNG, SVG, BMP, AVIF, GIF and TIFF. Each offers thumbnails, reading and writing. A custom selection of Image Viewer also selects FileRequester. Image formats are a separate choice. Choosing a decoder alone installs neither the viewer nor FileRequester.
 
-Image Viewer 0.2.5 restores File, Edit, View, Go, Help, right-click actions, Save As and Print. FileRequester 0.1.4 supplies the shared chooser through FileRequester.so. Install both updates to use the shared windows. The image providers remain a separate choice.
+Image Viewer 0.2.6 keeps File → Open and Ctrl+O and removes the duplicate toolbar and centre buttons. Drop pictures or folders directly on the viewer. It displays the selected image while discovering neighbouring pictures in the background. FileRequester 0.1.4 supplies the shared chooser.
 
 JPEG, PNG and BMP 0.2.0 support reading and writing. SVG and AVIF 0.1.0 support reading. Use **Save As** with a writable format to save a rotated or flipped copy. Re-encoding omits metadata. The other 18 file providers currently accept sample records.
 

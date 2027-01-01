@@ -1516,12 +1516,12 @@
     "name": "Image Viewer",
     "repo": "Image-Viewer",
     "category": "Images",
-    "description": "View and edit pictures using the Graphics launcher, menus, gallery, Save As and Print. FileRequester 0.1.4 supplies the shared chooser. Install image providers separately.",
+    "description": "Choose File → Open or drop pictures and folders on the viewer. Browse, edit, save and print. FileRequester 0.1.4 supplies the chooser. Install image providers separately.",
     "deb_regex": "^image\\-viewer_[^_]+_amd64\\.deb$",
     "icon": "monitor",
     "expected_package_regex": "^image\\-viewer$",
     "expected_architecture": "amd64",
-    "minimum_version": "0.2.5"
+    "minimum_version": "0.2.6"
   },
   {
     "id": "infiltrator-image-jpeg",
