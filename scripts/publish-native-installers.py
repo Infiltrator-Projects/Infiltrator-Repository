@@ -96,7 +96,7 @@ def verify(repository: str, item: dict, raw: dict) -> dict:
     # XFS5, Swap1, FOS and SysV-R4 each publish under a different stem.
     stem = repository.lower()
     if repository.startswith("Filesystem-"):
-        package = item.get("id", "infiltrator-" + stem)
+        package = item.get("id", stem)
         if not isinstance(package, str) or not re.fullmatch(r"(?:infiltrator-)?filesystem-[a-z0-9-]+", package):
             raise ValueError(repository + ": invalid filesystem package id")
         if "expected_package_regex" in item and not re.fullmatch(item["expected_package_regex"], package):
@@ -110,7 +110,9 @@ def verify(repository: str, item: dict, raw: dict) -> dict:
     if repository.startswith(("Calendar-", "Clock-")):
         # The native RUN already carries the exact source and pinned Common.
         # GitHub generates the tag source archive; it is not an uploaded asset.
-        required = {run, "infiltrator-" + repository.lower() + "_" + version + "_amd64.deb"}
+        if item.get("id", stem) != stem:
+            raise ValueError(repository + ": temporal package id disagrees with repository")
+        required = {run, stem + "_" + version + "_amd64.deb"}
         legacy_zip = repository.lower() + "-" + version + "-source.zip"
         # Keep immutable, previously published three-asset releases usable
         # during migration. Reject all other extras and validate every digest.

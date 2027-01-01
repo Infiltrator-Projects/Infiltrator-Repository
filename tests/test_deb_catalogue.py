@@ -26,13 +26,32 @@ def entry(number):
 
 
 class CatalogueCoverage(unittest.TestCase):
+    def test_provider_package_and_filename_match_their_repository(self):
+        aliases = {"Filesystem-Swap1": "filesystem-swap", "Filesystem-XFS5": "filesystem-xfs",
+                   "Filesystem-FOS": "filesystem-fosfat", "Filesystem-SysV-R4": "filesystem-sysv"}
+        entries = json.loads((ROOT / "catalogue/apps-source.json").read_text())
+        selected = [e for e in entries if e["repo"].startswith(
+            ("Calendar-", "Clock-", "Filesystem-", "Image-", "Audio-", "Video-", "Archive-", "Document-"))
+            and e["repo"] not in {"Image-Viewer", "Filesystem-EXT"} and not e["id"].startswith("infiltrator-manual-")]
+        self.assertEqual(len(selected), 127)
+        for item in selected:
+            repo = item["repo"]
+            with self.subTest(repository=repo):
+                name = aliases.get(repo, repo.lower())
+                self.assertEqual(item["id"], name)
+                filename = name + "_1.0.0_amd64.deb"
+                for key, value in (("deb_regex", filename), ("expected_package_regex", name)):
+                    self.assertRegex(value, item[key])
+                    self.assertNotRegex("infiltrator-" + value, item[key])
+                    self.assertNotRegex("sample-" + value, item[key])
+
     def test_xfs_and_swap_variants_have_distinct_required_packages(self):
         entries = json.loads((ROOT / "catalogue/apps-source.json").read_text())
         for variant, stem in (("XFS4", "xfs4"), ("XFS5", "xfs"),
                               ("Swap0", "swap0"), ("Swap1", "swap")):
             with self.subTest(variant=variant):
                 repo = "Filesystem-" + variant
-                package = "infiltrator-filesystem-" + stem
+                package = "filesystem-" + stem
                 item, = [e for e in entries if e["repo"] == repo]
                 self.assertEqual(item["id"], package)
                 self.assertEqual(item["name"], variant)
@@ -49,13 +68,13 @@ class CatalogueCoverage(unittest.TestCase):
     def test_vmfs6_runtime_required_in_apt_and_full_catalogue(self):
         catalogue = ROOT / "catalogue/apps-source.json"
         item, = [x for x in json.loads(catalogue.read_text()) if x["repo"] == "Filesystem-VMFS6"]
-        self.assertEqual(item["id"], "infiltrator-filesystem-vmfs6")
+        self.assertEqual(item["id"], "filesystem-vmfs6")
         self.assertEqual(item["minimum_version"], "0.1.0")
         self.assertGreaterEqual(tuple(map(int, item["minimum_version"].split("."))), (0, 1, 0))
         self.assertFalse(item.get("optional_until_release"))
         self.assertEqual(item["name"], "VMFS6")
         self.assertIn("offline", item["description"].lower())
-        self.assertRegex("infiltrator-filesystem-vmfs6_0.1.0_amd64.deb", item["deb_regex"])
+        self.assertRegex("filesystem-vmfs6_0.1.0_amd64.deb", item["deb_regex"])
         self.assertNotIn(item["repo"], publisher.discover(catalogue))
 
     def test_inventory_fetches_next_page_when_first_is_full(self):
@@ -85,13 +104,13 @@ class CatalogueCoverage(unittest.TestCase):
         exfat = [x for x in entries if x["repo"] == "Filesystem-exFAT"]
         self.assertEqual(len(exfat), 1)
         item = exfat[0]
-        self.assertEqual(item["id"], "infiltrator-filesystem-exfat")
+        self.assertEqual(item["id"], "filesystem-exfat")
         self.assertEqual(item["minimum_version"], "0.1.0")
         self.assertGreaterEqual(tuple(map(int, item["minimum_version"].split("."))), (0, 1, 0))
         errors = []
         regex = coverage.compile_regex(item["deb_regex"], "exFAT", errors)
         coverage.validate_assets(coverage.ORG, item["repo"],
-            ["infiltrator-filesystem-exfat_0.1.0_amd64.deb"], [(item["id"], regex)], errors)
+            ["filesystem-exfat_0.1.0_amd64.deb"], [(item["id"], regex)], errors)
         self.assertEqual(errors, [])
         os_entries = publisher.discover(ROOT / "catalogue/apps-source.json")
         self.assertEqual(len(os_entries), 63)

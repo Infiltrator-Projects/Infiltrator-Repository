@@ -56,7 +56,7 @@ def validate_published(public):
                 value = subprocess.check_output(['dpkg-deb', '-f', str(deb), field], text=True).strip()
                 if name == "calendar" and field in ("Breaks", "Replaces"):
                     assert check_calendar_relationships(field, version, value), (deb, field, value)
-                elif name.startswith(("infiltrator-calendar-", "infiltrator-clock-")) and name != "infiltrator-calendar-resources" and field == "Replaces":
+                elif name.startswith(("calendar-", "clock-")) and field == "Replaces":
                     assert value == "infiltrator-calendar-resources", (deb, field, value)
                 else:
                     assert not value, (deb, field, value)
@@ -81,7 +81,7 @@ assert sum(a["repo"].startswith("Clock-") for a in entries) == 23
 # Each independent FAT driver has one canonical package mapping.
 # Minimum versions are the first qualified SO/EFI/KO release milestones.
 for fat, minimum in (("12", "0.1.3"), ("16", "0.1.3"), ("32", "0.1.2")):
-    identifier = f"infiltrator-filesystem-fat{fat}"
+    identifier = f"filesystem-fat{fat}"
     matched = [item for item in all_entries if item["id"] == identifier]
     assert len(matched) == 1, (identifier, len(matched))
     item = matched[0]

@@ -32,10 +32,12 @@ def verify_dependencies(deb, app, directory=None, label='Beta'):
         if re.search(r'(?:^|[\s,|])(?:util-linux|fdisk)(?:[\s,|:]|$)', required):
             raise ValueError(f"Unexpected partition utility prerequisite in {app['package']}")
     name = app['package']
-    if name in ('image-viewer', 'infiltratoros') or name.startswith('infiltrator-image-'):
+    if directory and (report['depends'] or report['pre_depends']):
+        raise ValueError(f'Unexpected provider dependency in {name}')
+    if name in ('image-viewer', 'infiltratoros') or name.startswith('image-'):
         choices = ', '.join([report['depends'], report['pre_depends'], field('Recommends'),
                              field('Suggests'), field('Enhances')])
-        references = set(re.findall(r'(?<![\w.+-])(?:image-viewer|asl|gadtools|intuition|graphics|infiltrator-image-[\w.+-]+)(?![\w.+-])', choices))
+        references = set(re.findall(r'(?<![\w.+-])(?:image-viewer|asl|gadtools|intuition|graphics|(?:infiltrator-)?image-[\w.+-]+)(?![\w.+-])', choices))
         if references:
             raise ValueError(f'Unexpected install relationship for {name}: {sorted(references)}')
     desktop = app['package'] in ('calendar', 'image-viewer')
@@ -83,7 +85,7 @@ def verify_dependencies(deb, app, directory=None, label='Beta'):
             if dynamic.count('(NEEDED)') != len(needed):
                 raise ValueError(f"Unreadable dependencies in {app['package']}")
             if directory and directory.startswith('System/Resources/DataTypes/'):
-                expected = app['package'].removeprefix('infiltrator-') + '.so'
+                expected = app['package'] + '.so'
                 if path.name != expected or needed:
                     raise ValueError(f"Unexpected module or library dependency in {app['package']}")
             if temporal and (any(name.startswith('libicu') for name in needed)

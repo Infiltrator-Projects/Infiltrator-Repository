@@ -19,7 +19,7 @@ class NativeInstallers(unittest.TestCase):
 
     def release(self, repository="Filesystem-OFS", version="0.1.18", extras=(), *, stem=None, package=None):
         name = stem or repository.lower()
-        package = package or "infiltrator-" + name
+        package = package or name
         names = [
             f"{name}-{version}-native-installer.run",
             f"{package}_{version}_amd64.deb",
@@ -38,6 +38,18 @@ class NativeInstallers(unittest.TestCase):
             ],
         }
 
+    def test_all_temporal_providers_use_their_standalone_names(self):
+        entries = json.loads((ROOT / "catalogue/apps-source.json").read_text())
+        providers = [e for e in entries if e["repo"].startswith(("Calendar-", "Clock-"))]
+        self.assertEqual(len(providers), 54)
+        for item in providers:
+            repo, version = item["repo"], item["minimum_version"]
+            with self.subTest(repository=repo):
+                self.assertEqual(item["id"], repo.lower())
+                publisher.verify(repo, item, self.release(repo, version))
+                with self.assertRaises(ValueError):
+                    publisher.verify(repo, item, self.release(repo, version, package="infiltrator-" + item["id"]))
+
     def test_ntfs_and_ufs1_use_the_unprefixed_name_throughout(self):
         entries = json.loads((ROOT / "catalogue/apps-source.json").read_text())
         for repository in ("Filesystem-NTFS", "Filesystem-UFS1"):
@@ -54,7 +66,7 @@ class NativeInstallers(unittest.TestCase):
             with self.assertRaises(ValueError):
                 publisher.verify(repository, dict(item, id="infiltrator-" + package), release)
             with self.assertRaises(ValueError):
-                publisher.verify(repository, item, self.release(repository, item["minimum_version"]))
+                publisher.verify(repository, item, self.release(repository, item["minimum_version"], package="infiltrator-" + package))
 
     def test_filesystem_pair_uses_package_id_but_keeps_the_repository_origin(self):
         catalogue = json.loads((ROOT / "catalogue/apps-source.json").read_text())

@@ -149,7 +149,7 @@ jobs:
           test -s public/catalogue/apps.json
           test -s public/catalogue/repository.json
           # VMFS6 releases before 0.1.0 provide just the reference manual.
-          for deb in public/pool/main/infiltrator-filesystem-vmfs6_*_amd64.deb; do
+          for deb in public/pool/main/filesystem-vmfs6_*_amd64.deb; do
             version=$(dpkg-deb -f "$deb" Version)
             if dpkg --compare-versions "$version" lt 0.1.0; then
               test "$(dpkg-deb -f "$deb" Section)" = doc
@@ -157,7 +157,7 @@ jobs:
               test "$(dpkg-deb --ctrl-tarfile "$deb" | tar -tf - | grep -v '/$')" = ./control
             fi
           done
-          grep -Fxq 'Package: infiltrator-filesystem-vmfs6' public/dists/beta/main/binary-amd64/Packages
+          grep -Fxq 'Package: filesystem-vmfs6' public/dists/beta/main/binary-amd64/Packages
           cmp site/infiltrator-calendar.pref public/infiltrator-calendar.pref
           python3 tests/test_slicer_publication.py --published public
 
@@ -516,7 +516,7 @@ jobs:
           provider_specs=$(python3 - <<'PROVIDER_SPECS'
           import json
           entries=json.load(open('/tmp/infiltrator-published-apps.json'))
-          providers=[x for x in entries if x['package'].startswith(('infiltrator-calendar-', 'infiltrator-clock-')) and x['package'] != 'infiltrator-calendar-resources']
+          providers=[x for x in entries if x['package'].startswith(('calendar-', 'clock-'))]
           assert len(providers) == 54
           print(' '.join(x['package'] + '=' + x['version'] for x in providers))
           PROVIDER_SPECS
@@ -531,7 +531,7 @@ jobs:
           test "$(find /System/Resources/Clocks -maxdepth 1 -name '*.so' | wc -l)" -eq 23
           for kind in Calendars Clocks; do
             while IFS= read -r module; do
-              dpkg-query -S "$module" | grep -Eq '^infiltrator-(calendar|clock)-[^:]+:'
+              dpkg-query -S "$module" | grep -Eq '^(calendar|clock)-[^:]+:'
             done < <(find "/System/Resources/$kind" -maxdepth 1 -type f -name '*.so')
           done
 
