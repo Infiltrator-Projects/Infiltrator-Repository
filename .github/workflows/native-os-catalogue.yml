@@ -41,7 +41,8 @@ jobs:
           data = json.loads(Path("catalogue/native-installers-v4.json").read_text())
           source = json.loads(Path("catalogue/apps-source.json").read_text())
           expected = sorted(item["repo"] for item in source
-                            if item["repo"].startswith(("Filesystem-", "Calendar-", "Clock-"))
+                            if item["repo"].startswith(("Calendar-", "Clock-"))
+                            or (item["repo"].startswith("Filesystem-") and not item.get("documentation_only"))
                             or item["repo"] in {"Boot", "Calendar", "System-Monitor", "Calculator", "Files", "Defragmenter"})
           releases, pending = data["releases"], data["pending"]
           if not isinstance(releases, dict) or not isinstance(pending, dict) or len(releases) < 65:

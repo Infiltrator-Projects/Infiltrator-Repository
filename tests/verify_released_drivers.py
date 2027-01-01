@@ -11,7 +11,7 @@ from test_filesystem_modules import check_deb
 
 releases = json.loads(Path('catalogue/native-installers-v4.json').read_text())['releases']
 expected = {e['repo'] for e in json.loads(Path('catalogue/apps-source.json').read_text())
-            if e['repo'].startswith('Filesystem-')}
+            if e['repo'].startswith('Filesystem-') and not e.get('documentation_only')}
 if not expected or expected != {k for k in releases if k.startswith('Filesystem-')}:
     raise ValueError('Incomplete provider catalogue')
 modules = Path('modules')

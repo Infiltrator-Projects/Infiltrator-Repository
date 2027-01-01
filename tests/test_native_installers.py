@@ -167,6 +167,9 @@ class NativeInstallers(unittest.TestCase):
             self.assertIn("Filesystem-BFS", result["releases"])
             self.assertIn("Filesystem-Additional", result["pending"])
             self.assertTrue(required <= result["releases"].keys())
+            manuals = {item["repo"] for item in items if item.get("documentation_only")}
+            self.assertTrue(manuals)
+            self.assertFalse(manuals & (result["releases"].keys() | result["pending"].keys()))
             self.assertFalse(result["releases"].keys() & result["pending"].keys())
             catalogue.write_text(json.dumps(items + [additional, additional]))
             with self.assertRaisesRegex(ValueError, "duplicate"):

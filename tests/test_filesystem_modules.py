@@ -63,17 +63,69 @@ def check_deb(package, deb, digest):
         return hashlib.sha256(module.read_bytes()).hexdigest()
 
 
+def check_handbooks(public, apps, definitions, index):
+    """A handbook has one PDF. It cannot replace a driver or add an ELF file."""
+    required = {a['id']: a for a in definitions if a.get('documentation_only')}
+    selected = [a for a in apps if a['package'].startswith('infiltrator-manual-')]
+    if len(selected) != len(required) or {a['package'] for a in selected} != required.keys():
+        raise ValueError('The documentation catalogue and required manuals differ')
+    for app in selected:
+        package = app['package']
+        record = required[package]
+        repo = record['repo']
+        asset = app['asset']
+        version = app['version']
+        if (not re.fullmatch(r'Filesystem-[A-Za-z0-9-]+', repo)
+                or package != 'infiltrator-manual-' + repo[11:].lower()
+                or app['repo'] != repo or app['architecture'] != 'all'
+                or not re.fullmatch(r'[0-9]+\.[0-9]+\.[0-9]+', version)
+                or asset != f'{package}_{version}_all.deb'):
+            raise ValueError(f'Incorrect handbook identity for {package}')
+        matches = []
+        for stanza in index.split('\n\n'):
+            fields = dict(s.split(': ', 1) for s in stanza.splitlines()
+                          if ': ' in s and not s.startswith((' ', '\t')))
+            if fields.get('Package') == package and fields.get('Version') == version:
+                matches.append(fields)
+        fields, = matches
+        path = public / 'pool/main' / asset
+        if (fields['Architecture'] != 'all'
+                or fields['Filename'].removeprefix('./') != f'pool/main/{asset}'
+                or fields['SHA256'] != app['sha256']
+                or hashlib.sha256(path.read_bytes()).hexdigest() != fields['SHA256']
+                or command('dpkg-deb', '-f', path, 'Section').strip() != 'doc'):
+            raise ValueError(f'Handbook index disagrees with the package for {package}')
+        with subprocess.Popen(['dpkg-deb', '--fsys-tarfile', path], stdout=subprocess.PIPE) as proc:
+            found = 0
+            with tarfile.open(fileobj=proc.stdout, mode='r|') as contents:
+                for item in contents:
+                    if item.isdir():
+                        continue
+                    if (not item.isfile() or item.mode & 0o111
+                            or item.name.removeprefix('./') != f'System/Resources/Documentation/{repo}.pdf'
+                            or contents.extractfile(item).read(5) != b'%PDF-'):
+                        raise ValueError(f'Unexpected content in {package}')
+                    found += 1
+            proc.stdout.read()
+            if proc.wait() or found != 1:
+                raise ValueError(f'Expected exactly one PDF in {package}')
+    print(f'Verified {len(required)} offline filesystem handbooks in beta')
+
+
 def check_public(public):
     # History is retained for rollback. Audit only the selected releases.
     apps = json.loads((public / 'catalogue/apps.json').read_text())
     selected = {a['package']: a for a in apps
                 if a.get('package', '').startswith('infiltrator-filesystem-')}
     source = Path(__file__).resolve().parents[1] / 'catalogue/apps-source.json'
-    required = {entry['id'] for entry in json.loads(source.read_text())
-                if entry['repo'].startswith('Filesystem-') and not entry.get('optional_until_release')}
+    definitions = json.loads(source.read_text())
+    required = {entry['id'] for entry in definitions
+                if entry['repo'].startswith('Filesystem-') and not entry.get('documentation_only')
+                and not entry.get('optional_until_release')}
     if not required or not required.issubset(selected):
         raise ValueError(f'Incomplete Software Centre driver inventory, missing {sorted(required - selected.keys())}')
     index = (public / 'dists/beta/main/binary-amd64/Packages').read_text()
+    check_handbooks(public, apps, definitions, index)
     verified = set()
     for stanza in index.split('\n\n'):
         fields = dict(s.split(': ', 1) for s in stanza.splitlines()

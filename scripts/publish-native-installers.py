@@ -175,7 +175,8 @@ def build_full(source: Path) -> dict:
     # independently published provider must not require changing a compiled
     # consumer or a hard-coded total. Keep the legacy required baseline strict.
     selected = [item for item in json.loads(source.read_text(encoding="utf-8"))
-                if item["repo"] in required or item["repo"].startswith("Filesystem-")]
+                if item["repo"] in required or
+                (item["repo"].startswith("Filesystem-") and not item.get("documentation_only"))]
     entries = {item["repo"]: item for item in selected}
     if len(required) != 65 or len(entries) != len(selected) or not required <= entries.keys():
         raise ValueError("Missing mandatory OS component or duplicate catalogue repository")
