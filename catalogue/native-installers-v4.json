@@ -1203,27 +1203,27 @@
     "Files": {
       "assets": [
         {
-          "browser_download_url": "https://github.com/Infiltrator-Projects/Files/releases/download/v0.1.85/files-0.1.85-native-installer.run",
-          "digest": "sha256:397eb4e9ad468f3a57f90cd8176623a5d61191d56649a95355180d11820e9208",
-          "name": "files-0.1.85-native-installer.run",
-          "size": 717044
+          "browser_download_url": "https://github.com/Infiltrator-Projects/Files/releases/download/v0.1.86/files-0.1.86-native-installer.run",
+          "digest": "sha256:79645541b7465656123fbbbbc048d56d0573057259c28291219728840d999367",
+          "name": "files-0.1.86-native-installer.run",
+          "size": 732778
         },
         {
-          "browser_download_url": "https://github.com/Infiltrator-Projects/Files/releases/download/v0.1.85/files_0.1.85_amd64.deb",
-          "digest": "sha256:3642bababc0262dddaf46013519ea7c24f4f1732b093809412f4faf0e833a0cd",
-          "name": "files_0.1.85_amd64.deb",
-          "size": 853498
+          "browser_download_url": "https://github.com/Infiltrator-Projects/Files/releases/download/v0.1.86/files_0.1.86_amd64.deb",
+          "digest": "sha256:0c6e846ef444455ec6f126af9f46687c2b7b85fb85da2b71a5713725612066a2",
+          "name": "files_0.1.86_amd64.deb",
+          "size": 867702
         },
         {
-          "browser_download_url": "https://github.com/Infiltrator-Projects/Files/releases/download/v0.1.85/SHA256SUMS",
-          "digest": "sha256:01192fec3af4fbbb5fed8c5fd13dad595c93342ed69af85c5a9f027a1e548094",
+          "browser_download_url": "https://github.com/Infiltrator-Projects/Files/releases/download/v0.1.86/SHA256SUMS",
+          "digest": "sha256:3bdea7f67ae9f72bf5a48d8aed52e4db2a95320e7a4c9fb6fe51f7f7ea9fe98a",
           "name": "SHA256SUMS",
           "size": 189
         }
       ],
       "draft": false,
       "prerelease": false,
-      "tag_name": "v0.1.85"
+      "tag_name": "v0.1.86"
     },
     "Filesystem-ADFS": {
       "assets": [
