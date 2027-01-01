@@ -178,8 +178,7 @@
     "icon": "filesystem",
     "expected_package_regex": "^filesystem\\-ntfs$",
     "expected_architecture": "amd64",
-    "minimum_version": "1.0.117",
-    "optional_until_release": true
+    "minimum_version": "1.0.117"
   },
   {
     "id": "infiltrator-filesystem-ext",
