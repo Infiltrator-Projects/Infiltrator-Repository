@@ -43,7 +43,7 @@ The 31 `Calendar-*` and 23 `Clock-*` repositories each own their copied implemen
 
 InfiltratorOS 1.0.183 builds FileRequester, Image Viewer and all 25 file providers from their own native installers by default. The seven image providers are JPEG, PNG, SVG, BMP, AVIF, GIF and TIFF. Each offers thumbnails, reading and writing. A custom selection of Image Viewer also selects FileRequester. Image formats are a separate choice. Choosing a decoder alone installs neither the viewer nor FileRequester.
 
-Image Viewer 0.2.4 restores the original desktop launcher and graphical window. Launch it from Graphics or the file manager. The shared FileRequester supplies folder navigation and image providers supply the supported formats.
+Image Viewer 0.2.5 restores File, Edit, View, Go, Help, right-click actions, Save As and Print. FileRequester 0.1.4 supplies the shared chooser through FileRequester.so. Install both updates to use the shared windows. The image providers remain a separate choice.
 
 JPEG, PNG and BMP 0.2.0 support reading and writing. SVG and AVIF 0.1.0 support reading. Use **Save As** with a writable format to save a rotated or flipped copy. Re-encoding omits metadata. The other 18 file providers currently accept sample records.
 
@@ -233,3 +233,9 @@ The native snapshot at `catalogue/native-installers-v2.json` adds OFS to the
 62-component set. The original `native-installers.json` retains its exact
 61-component set for existing OS releases. Both are generated in one pass
 from the same catalogue and verified immutable assets.
+
+### Publishing Image Viewer and FileRequester
+
+A main-branch catalogue version update with Image Viewer or FileRequester in its commit message can reuse the last successful deployment. The publisher compares the source revisions and app records and requires a matching live repository, catalogue and compressed package index. It accepts only changes to these two descriptions and version floors, the README and the independently maintained native installer catalogue.
+
+When the previous snapshot is current, the publisher downloads its verified Pages archive once and replaces just the two desktop package families. It retains the other package files and index records, signs both suites and preserves clients' older by-hash indexes. Missing, expired or mismatched archives use the full build. Scheduled and manual rebuilds still discover all releases.

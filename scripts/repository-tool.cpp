@@ -7,6 +7,7 @@
 #include "apt-index-history.hpp"
 #include "record.hpp"
 #include <ctime>
+#include <map>
 #include <algorithm>
 #include <cstdlib>
 #include <cstring>
@@ -853,14 +854,20 @@ static std::string index_digest(const std::string& algorithm, const fs::path& fi
   return result;
 }
 
-static void retain_index_history(const fs::path& current, std::string previous_base) {
+static void retain_index_history(const fs::path& current, std::string previous_base, const fs::path& snapshot = {}) {
   const auto now = static_cast<std::int64_t>(std::time(nullptr));
   PrivateDirectory transfers("repository-index-history");
   repository_indexes::Loader load = [](const std::string&) -> std::optional<fs::path> {
     return std::nullopt;
   };
   std::size_t response = 0;
-  if (!previous_base.empty()) {
+  if (!snapshot.empty()) {
+    load = [&](const std::string& relative) -> std::optional<fs::path> {
+      const auto file = snapshot / relative;
+      if (!fs::is_regular_file(file)) return std::nullopt;
+      return file;
+    };
+  } else if (!previous_base.empty()) {
     if (previous_base.rfind("https://", 0) != 0 ||
         previous_base.find_first_of("?#\r\n") != std::string::npos)
       throw std::runtime_error("previous repository must be an HTTPS base URL");
@@ -882,7 +889,52 @@ static void retain_index_history(const fs::path& current, std::string previous_b
         repository_indexes::retain(current, load, index_digest, now));
 }
 
-  static int publish(const fs::path& root, const std::string& previous_repository = {}) {
+// A single desktop release changes two package families at most. Use the last
+// successful, digest-checked Pages artifact only when it is still the live site.
+// The workflow also checks the source diff before selecting this mode.
+static bool desktop_package(const std::string& name) {
+  return name == "image-viewer" || name == "infiltrator-file-requester";
+}
+
+static std::string reuse_unchanged_pool(const fs::path& previous, const fs::path& current,
+                                        size_t& package_count) {
+  const auto index = fs::path("main/binary-amd64/Packages");
+  const auto old = read(previous / "dists/beta" / index);
+  if (old.empty() || old != read(previous / "dists/alpha" / index))
+    throw std::runtime_error("previous package indexes do not agree");
+  std::string kept;
+  size_t pos = 0;
+  while (pos < old.size()) {
+    const auto stop = old.find("\n\n", pos);
+    const auto block = old.substr(pos, stop == std::string::npos ? stop : stop - pos);
+    pos = stop == std::string::npos ? old.size() : stop + 2;
+    if (block.empty() || block == "\n") continue;
+    auto field = [&](const std::string& key) {
+      const auto record = "\n" + block + "\n";
+      const auto search = "\n" + key + ": ";
+      auto off = record.find(search);
+      if (off == std::string::npos || record.find(search, off + 1) != std::string::npos)
+        throw std::runtime_error("invalid " + key + " field in the deployed index");
+      off += search.size();
+      return record.substr(off, record.find('\n', off) - off);
+    };
+    if (desktop_package(field("Package"))) continue;
+    const fs::path file(field("Filename"));
+    if (file.parent_path() != "pool/main" || file.extension() != ".deb" ||
+        !fs::is_regular_file(fs::symlink_status(previous / file)) ||
+        std::to_string(fs::file_size(previous / file)) != field("Size"))
+      throw std::runtime_error("snapshot and package index are inconsistent");
+    fs::create_hard_link(previous / file, current / file);
+    kept += block;
+    if (kept.back() != '\n') kept += '\n';
+    kept += '\n';
+    ++package_count;
+  }
+  if (kept.empty()) throw std::runtime_error("previous package index has no other applications");
+  return kept;
+}
+
+  static int publish(const fs::path& root, const std::string& previous_repository = {}, bool update = false) {
     const fs::path public_dir = root / "public";
     fs::remove_all(public_dir);
     fs::create_directories(public_dir / "pool" / "main");
@@ -894,10 +946,35 @@ static void retain_index_history(const fs::path& current, std::string previous_b
     write(public_dir / ".nojekyll", "");
 
     const auto source = records::load((root / "catalogue/apps-source.json").string());
+    const auto snapshot = root / "build/previous";
+    std::map<std::string, std::string> unchanged;
+    if (update) {
+      const auto prior = records::load((snapshot / "catalogue/apps.json").string());
+      for (const auto& item : prior.array()) {
+        const auto& key = item.at("id").line();
+        if (!desktop_package(key) && !unchanged.emplace(key, records::encode(item)).second)
+          throw std::runtime_error("duplicate application in the deployed catalogue");
+      }
+      for (const auto& dir : {"assets", "catalogue/icons"})
+        if (fs::is_directory(snapshot / dir))
+          fs::copy(snapshot / dir, public_dir / dir, fs::copy_options::recursive);
+      for (const auto& file : {"native-installers.json", "native-installers-v2.json", "native-installers-v3.json"})
+        fs::copy_file(snapshot / "catalogue" / file, public_dir / "catalogue" / file);
+    }
     std::vector<std::string> catalogue_items;
     size_t package_version_count = 0;
     for (const auto& app : source.array()) {
       const auto& id = app.at("id").line();
+      if (update && !desktop_package(id)) {
+        const auto row = unchanged.find(id);
+        if (row != unchanged.end()) {
+          catalogue_items.push_back(std::move(row->second));
+          unchanged.erase(row);
+        } else if (!flag_set(app, "optional_until_release")) {
+          throw std::runtime_error("missing application in the deployed snapshot: " + id);
+        }
+        continue;
+      }
       const auto& name = app.at("name").line();
       const auto& repo = app.at("repo").line();
       const auto& category = app.at("category").line();
@@ -956,7 +1033,8 @@ static void retain_index_history(const fs::path& current, std::string previous_b
     // should not appear as duplicate Software Centre application cards.  Each
     // supplemental package is independently release-discovered, digest-verified
     // and Debian-metadata-verified, then copied into the same multiversion pool.
-    for (const auto& app : source.array()) {
+    if (!unchanged.empty()) throw std::runtime_error("source and deployed catalogue entries differ");
+    if (!update) for (const auto& app : source.array()) {
       auto extra = app.fields.find("supplemental_packages");
       if (extra == app.fields.end() || extra->second.type == Record::Null) continue;
       const auto& repo_name = app.at("repo").line();
@@ -989,11 +1067,16 @@ static void retain_index_history(const fs::path& current, std::string previous_b
     apps << "\n]\n";
     write(public_dir / "catalogue" / "apps.json", apps.str());
 
+    // The staged pool contains only fresh packages until the previous index is merged.
+    auto packages_text = command_output("cd " + quote(public_dir.string()) + " && dpkg-scanpackages --multiversion pool/main /dev/null");
+    if (update) {
+      packages_text = reuse_unchanged_pool(snapshot, public_dir, package_version_count) + packages_text;
+      std::cout << "Reused unchanged package records from the last published repository\n";
+    }
     for (const std::string suite : {"alpha", "beta"}) {
       const std::string suite_label = suite == "alpha" ? "Alpha" : "Beta";
       const auto binary = public_dir / "dists" / suite / "main" / "binary-amd64";
       fs::create_directories(binary);
-      const auto packages_text = command_output("cd " + quote(public_dir.string()) + " && dpkg-scanpackages --multiversion pool/main /dev/null");
       write(binary / "Packages", packages_text);
       if (run("gzip -9 -n -c " + quote((binary / "Packages").string()) + " > " + quote((binary / "Packages.gz").string())))
         throw std::runtime_error("gzip failed");
@@ -1046,7 +1129,7 @@ static void retain_index_history(const fs::path& current, std::string previous_b
           std::to_string(catalogue_items.size()) +
           ",\"package_version_count\":" + std::to_string(package_version_count) +
           ",\"generated_at\":\"" + json_escape(generated_at) + "\"}\n");
-    retain_index_history(public_dir, previous_repository);
+    retain_index_history(public_dir, previous_repository, update ? snapshot : fs::path{});
     std::cout << "Built " << catalogue_items.size() << " applications in " << public_dir << '\n';
     return 0;
   }
@@ -1091,7 +1174,7 @@ int main(int argc, char** argv) {
     std::string previous_repository;
     if (argc == 4 && std::string(argv[1]) == "publish" && std::string(argv[2]) == "--previous-url")
       previous_repository = argv[3];
-    else if (argc != 2) { std::cerr << "usage: repository-tool <materialize|sync-intune|publish [--previous-url HTTPS_URL]|validate-deb|app-field FILE ID FIELD|package-names FILE|release-count FILE>\n"; return 2; }
+    else if (argc != 2) { std::cerr << "usage: repository-tool <materialize|sync-intune|publish [--previous-url HTTPS_URL]|publish-desktop|validate-deb|app-field FILE ID FIELD|package-names FILE|release-count FILE>\n"; return 2; }
     fs::path root;
     if (const char* configured = std::getenv("REPOSITORY_ROOT"); configured && *configured) {
       root = fs::absolute(configured);
@@ -1103,6 +1186,7 @@ int main(int argc, char** argv) {
     const std::string command = argv[1];
     if (command == "materialize") return materialize(root);
     if (command == "sync-intune") return sync_intune(root);
+    if (command == "publish-desktop") return publish(root, {}, true);
     if (command == "publish") return publish(root, previous_repository);
     throw std::runtime_error("unknown command: " + command);
   } catch (const std::exception& error) {

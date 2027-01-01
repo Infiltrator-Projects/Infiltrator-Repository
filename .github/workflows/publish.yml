@@ -19,6 +19,11 @@ permissions:
 
 jobs:
   build-and-deploy:
+    permissions:
+      actions: read
+      contents: read
+      pages: write
+      id-token: write
     runs-on: ubuntu-latest
     timeout-minutes: 30
     # Repository-wide retrieval, signing and verification is deliberately
@@ -39,6 +44,18 @@ jobs:
       - name: Check out repository
         uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
 
+      - name: Locate the current repository for a viewer release
+        id: snapshot
+        if: github.event_name == 'push' && (contains(github.event.head_commit.message, 'Image Viewer') || contains(github.event.head_commit.message, 'FileRequester'))
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if bash scripts/desktop-snapshot.sh; then
+            echo "reuse=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "No matching snapshot. Building the full repository."
+          fi
+
       - name: Check out pinned Libraries 1.19.67
         uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
         with:
@@ -47,6 +64,7 @@ jobs:
           path: _common
 
       - name: Check out pinned ssmithnet.net website family
+        if: steps.snapshot.outputs.reuse != 'true'
         uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
         with:
           repository: Infiltrator-Projects/ssmithnet.net
@@ -54,6 +72,7 @@ jobs:
           path: _family
 
       - name: Verify website family pin
+        if: steps.snapshot.outputs.reuse != 'true'
         run: test "$(git -C _family rev-parse HEAD)" = "7c456e74c6d4c52a43c3808c94d3d0175ebfeb20"
 
       - name: Install repository tools
@@ -68,9 +87,11 @@ jobs:
           g++ -std=c++17 -O2 -Wall -Wextra -pedantic -I"$GITHUB_WORKSPACE/_common/include" scripts/repository-tool.cpp "$GITHUB_WORKSPACE/build/common/libinfiltratr-common.a" -lm -ldl -o build/repository-tool
 
       - name: Materialise verified private package mirrors
+        if: steps.snapshot.outputs.reuse != 'true'
         run: build/repository-tool materialize
 
       - name: Verify repository source contracts
+        if: steps.snapshot.outputs.reuse != 'true'
         env:
           GITHUB_TOKEN: ${{ github.token }}
         run: |
@@ -97,6 +118,7 @@ jobs:
           python3 tests/test_latest_release_deb_coverage.py
 
       - name: Read currently published Calendar version
+        if: steps.snapshot.outputs.reuse != 'true'
         id: previous-calendar
         shell: bash
         run: |
@@ -109,11 +131,16 @@ jobs:
 
       - name: Build and verify repository
         env:
+          REUSE_DESKTOP_SNAPSHOT: ${{ steps.snapshot.outputs.reuse }}
           GITHUB_TOKEN: ${{ github.token }}
           APT_SIGNING_KEY_B64: ${{ secrets.APT_SIGNING_KEY_B64 }}
           APT_SIGNING_KEY_FINGERPRINT: ${{ secrets.APT_SIGNING_KEY_FINGERPRINT }}
           APT_SIGNING_PASSPHRASE: ${{ secrets.APT_SIGNING_PASSPHRASE }}
         run: |
+          if [[ "$REUSE_DESKTOP_SNAPSHOT" == true ]]; then
+            build/repository-tool publish-desktop
+            exit 0
+          fi
           build/repository-tool publish --previous-url https://infiltrator-projects.github.io/Infiltrator-Repository
           test -s public/dists/alpha/Release
           test -s public/dists/alpha/main/binary-amd64/Packages.gz
@@ -172,6 +199,7 @@ jobs:
           fi
 
       - name: Publish verified native installer native installer snapshot
+        if: steps.snapshot.outputs.reuse != 'true'
         env:
           GITHUB_TOKEN: ${{ github.token }}
         shell: bash
@@ -185,9 +213,11 @@ jobs:
           python3 tests/test_native_installers.py
 
       - name: Check staged Calendar, clocks and native provider digests
+        if: steps.snapshot.outputs.reuse != 'true'
         run: python3 tests/verify_beta_downloads.py --staged public
 
       - name: Detect Calendar publication change
+        if: steps.snapshot.outputs.reuse != 'true'
         id: release-delta
         env:
           PREVIOUS_VERSION: ${{ steps.previous-calendar.outputs.version }}
@@ -239,7 +269,12 @@ jobs:
           echo "GitHub Pages deployment failed on both the initial attempt and the artifact-visibility retry." >&2
           exit 1
 
+      - name: Confirm the deployed viewer and shared requester
+        if: steps.snapshot.outputs.reuse == 'true'
+        run: bash scripts/desktop-published.sh
+
       - name: Verify published beta installer and package index
+        if: steps.snapshot.outputs.reuse != 'true'
         shell: bash
         run: |
           set -euo pipefail
@@ -289,6 +324,7 @@ jobs:
           exit 1
 
       - name: Verify published Software Centre typography
+        if: steps.snapshot.outputs.reuse != 'true'
         run: |
           set -euo pipefail
           BASE="https://infiltrator-projects.github.io/Infiltrator-Repository"
