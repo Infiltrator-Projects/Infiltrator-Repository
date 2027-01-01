@@ -1516,36 +1516,36 @@
     "name": "Image Viewer",
     "repo": "Image-Viewer",
     "category": "Images",
-    "description": "Browse thumbnails and open pictures recognised by the image providers you choose. This install command includes FileRequester. Image formats are installed separately.",
+    "description": "Browse folders and thumbnails, view pictures at full size, rotate, flip, save, print and run slideshows. This install command includes FileRequester. Choose image providers separately.",
     "deb_regex": "^image\\-viewer_[^_]+_amd64\\.deb$",
     "icon": "monitor",
     "expected_package_regex": "^image\\-viewer$",
     "expected_architecture": "amd64",
-    "minimum_version": "0.1.5"
+    "minimum_version": "0.2.0"
   },
   {
     "id": "infiltrator-image-jpeg",
-    "name": "JPEG decoder",
+    "name": "JPEG image provider",
     "repo": "Image-JPEG",
     "category": "Images",
-    "description": "Decode 8-bit sequential and progressive JPEG images with EXIF orientation.",
+    "description": "Read sequential and progressive 8-bit JPEG images, show camera details and save baseline JPEG pictures.",
     "deb_regex": "^infiltrator\\-image\\-jpeg_[^_]+_amd64\\.deb$",
     "icon": "software",
     "expected_package_regex": "^infiltrator\\-image\\-jpeg$",
     "expected_architecture": "amd64",
-    "minimum_version": "0.1.0"
+    "minimum_version": "0.2.0"
   },
   {
     "id": "infiltrator-image-png",
-    "name": "PNG decoder",
+    "name": "PNG image provider",
     "repo": "Image-PNG",
     "category": "Images",
-    "description": "Decode PNG images with transparency, palette colours and Adam7 interlacing.",
+    "description": "Read PNG images with palettes, transparency and Adam7 interlacing. Save lossless RGBA pictures.",
     "deb_regex": "^infiltrator\\-image\\-png_[^_]+_amd64\\.deb$",
     "icon": "software",
     "expected_package_regex": "^infiltrator\\-image\\-png$",
     "expected_architecture": "amd64",
-    "minimum_version": "0.1.0"
+    "minimum_version": "0.2.0"
   },
   {
     "id": "infiltrator-image-svg",
@@ -1561,15 +1561,15 @@
   },
   {
     "id": "infiltrator-image-bmp",
-    "name": "BMP decoder",
+    "name": "BMP image provider",
     "repo": "Image-BMP",
     "category": "Images",
-    "description": "Decode BMP images with palettes, colour masks and run-length compression.",
+    "description": "Read BMP images with palettes, colour masks and run-length compression. Save 32-bit bitmap pictures.",
     "deb_regex": "^infiltrator\\-image\\-bmp_[^_]+_amd64\\.deb$",
     "icon": "software",
     "expected_package_regex": "^infiltrator\\-image\\-bmp$",
     "expected_architecture": "amd64",
-    "minimum_version": "0.1.0"
+    "minimum_version": "0.2.0"
   },
   {
     "id": "infiltrator-image-avif",
