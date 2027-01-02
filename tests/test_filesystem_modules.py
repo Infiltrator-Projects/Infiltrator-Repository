@@ -36,7 +36,10 @@ def check_module(package, module):
             raise ValueError(f'{package} has unsupported relocation {kind}')
 
 
-def check_deb(package, deb, digest):
+def check_deb(package, deb, digest, installed_path):
+    expected = PurePosixPath(installed_path).relative_to('/')
+    if expected.parent != PurePosixPath('System/Libraries/Filesystems') or expected.suffix != '.so':
+        raise ValueError(f'Invalid filesystem catalogue path for {package}')
     if hashlib.sha256(deb.read_bytes()).hexdigest() != digest:
         raise ValueError(f'{package} package hash differs from the beta index')
     with tempfile.TemporaryDirectory() as work:
@@ -51,7 +54,7 @@ def check_deb(package, deb, digest):
                     if path.suffix != '.so':
                         continue
                     if (module.exists() or not entry.isfile()
-                            or path.parent != PurePosixPath('System/Filesystems')
+                            or path != expected
                             or not 0 < entry.size <= 64 * 1024 * 1024):
                         raise ValueError(f'{package} invalid module {entry.name}')
                     module.write_bytes(archive.extractfile(entry).read())
@@ -81,6 +84,9 @@ def check_handbooks(public, apps, definitions, index):
                 or not re.fullmatch(r'[0-9]+\.[0-9]+\.[0-9]+', version)
                 or asset != f'{package}_{version}_all.deb'):
             raise ValueError(f'Incorrect handbook identity for {package}')
+        expected = 'System/Resources/Manuals/Filesystems/' + repo[11:].replace('-', ' ') + '.pdf'
+        if record['installed_path'] != '/' + expected:
+            raise ValueError(f'Unexpected handbook location for {repo}')
         matches = []
         for stanza in index.split('\n\n'):
             fields = dict(s.split(': ', 1) for s in stanza.splitlines()
@@ -102,7 +108,7 @@ def check_handbooks(public, apps, definitions, index):
                     if item.isdir():
                         continue
                     if (not item.isfile() or item.mode & 0o111
-                            or item.name.removeprefix('./') != f'System/Resources/Documentation/{repo}.pdf'
+                            or item.name.removeprefix('./') != expected
                             or contents.extractfile(item).read(5) != b'%PDF-'):
                         raise ValueError(f'Unexpected content in {package}')
                     found += 1
@@ -117,7 +123,7 @@ def check_public(public):
     apps = json.loads((public / 'catalogue/apps.json').read_text())
     source = Path(__file__).resolve().parents[1] / 'catalogue/apps-source.json'
     definitions = json.loads(source.read_text())
-    drivers = {e['id'] for e in definitions if e['repo'].startswith('Filesystem-')
+    drivers = {e['id']: e['installed_path'] for e in definitions if e['repo'].startswith('Filesystem-')
                and not e.get('documentation_only')}
     selected = {a['package']: a for a in apps if a['package'] in drivers}
     required = {entry['id'] for entry in definitions
@@ -146,7 +152,7 @@ def check_public(public):
                 or fields['Filename'].removeprefix('./') != f'pool/main/{asset}'
                 or fields['SHA256'] != app['sha256']):
             raise ValueError(f'Index and catalogue disagree for {name} {version}')
-        digest = check_deb(name, public / 'pool/main' / asset, fields['SHA256'])
+        digest = check_deb(name, public / 'pool/main' / asset, fields['SHA256'], drivers[name])
         verified.add(name)
         print(f'Standalone driver {name} {version} SHA256 {digest}', flush=True)
     if verified != selected.keys():

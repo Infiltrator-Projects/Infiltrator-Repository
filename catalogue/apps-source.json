@@ -9,7 +9,8 @@
     "icon": "monitor",
     "expected_package_regex": "^system\\-monitor$",
     "expected_architecture": "amd64",
-    "minimum_version": "1.0.207"
+    "minimum_version": "1.0.207",
+    "installed_path": "/Programs/System Monitor"
   },
   {
     "id": "software",
@@ -33,7 +34,8 @@
     "icon": "filesystem",
     "expected_package_regex": "^files$",
     "expected_architecture": "amd64",
-    "minimum_version": "0.1.53"
+    "minimum_version": "0.1.53",
+    "installed_path": "/Programs/Files"
   },
   {
     "id": "system-settings",
@@ -45,7 +47,8 @@
     "icon": "settings",
     "expected_package_regex": "^system\\-settings$",
     "expected_architecture": "amd64",
-    "minimum_version": "0.4.119"
+    "minimum_version": "0.4.119",
+    "installed_path": "/Programs/System Settings"
   },
   {
     "id": "infiltratoros",
@@ -81,7 +84,8 @@
     "icon": "calendar",
     "expected_package_regex": "^calendar$",
     "expected_architecture": "amd64",
-    "minimum_version": "1.0.117"
+    "minimum_version": "1.0.117",
+    "installed_path": "/Programs/Calendar"
   },
   {
     "id": "slicer",
@@ -106,7 +110,8 @@
     "icon": "disk",
     "expected_package_regex": "^defragmenter$",
     "expected_architecture": "amd64",
-    "minimum_version": "1.8.0-269"
+    "minimum_version": "1.8.0-269",
+    "installed_path": "/Programs/Defragmenter"
   },
   {
     "id": "filesystem-fat12",
@@ -118,7 +123,9 @@
     "icon": "filesystem",
     "expected_package_regex": "^filesystem\\-fat12$",
     "expected_architecture": "amd64",
-    "minimum_version": "0.1.3"
+    "minimum_version": "0.1.3",
+    "installed_path": "/System/Libraries/Filesystems/FAT12.so",
+    "format_id": "fat12"
   },
   {
     "id": "filesystem-fat16",
@@ -130,7 +137,9 @@
     "icon": "filesystem",
     "expected_package_regex": "^filesystem\\-fat16$",
     "expected_architecture": "amd64",
-    "minimum_version": "0.1.3"
+    "minimum_version": "0.1.3",
+    "installed_path": "/System/Libraries/Filesystems/FAT16.so",
+    "format_id": "fat16"
   },
   {
     "id": "filesystem-fat32",
@@ -142,7 +151,9 @@
     "icon": "filesystem",
     "expected_package_regex": "^filesystem\\-fat32$",
     "expected_architecture": "amd64",
-    "minimum_version": "0.1.2"
+    "minimum_version": "0.1.2",
+    "installed_path": "/System/Libraries/Filesystems/FAT32.so",
+    "format_id": "fat32"
   },
   {
     "id": "filesystem-ofs",
@@ -154,7 +165,9 @@
     "icon": "filesystem",
     "expected_package_regex": "^filesystem\\-ofs$",
     "expected_architecture": "amd64",
-    "minimum_version": "0.1.0"
+    "minimum_version": "0.1.0",
+    "installed_path": "/System/Libraries/Filesystems/OFS.so",
+    "format_id": "ofs"
   },
   {
     "id": "filesystem-exfat",
@@ -166,7 +179,9 @@
     "icon": "filesystem",
     "expected_package_regex": "^filesystem\\-exfat$",
     "expected_architecture": "amd64",
-    "minimum_version": "0.1.0"
+    "minimum_version": "0.1.0",
+    "installed_path": "/System/Libraries/Filesystems/exFAT.so",
+    "format_id": "exfat"
   },
   {
     "id": "filesystem-ntfs",
@@ -178,7 +193,9 @@
     "icon": "filesystem",
     "expected_package_regex": "^filesystem\\-ntfs$",
     "expected_architecture": "amd64",
-    "minimum_version": "1.0.117"
+    "minimum_version": "1.0.117",
+    "installed_path": "/System/Libraries/Filesystems/NTFS.so",
+    "format_id": "ntfs"
   },
   {
     "id": "infiltrator-filesystem-ext",
@@ -190,7 +207,9 @@
     "icon": "filesystem",
     "expected_package_regex": "^infiltrator\\-filesystem\\-ext$",
     "expected_architecture": "amd64",
-    "minimum_version": "1.0.1"
+    "minimum_version": "1.0.1",
+    "installed_path": "/System/Libraries/Filesystems/EXT.so",
+    "format_id": "ext"
   },
   {
     "id": "filesystem-ext2",
@@ -202,7 +221,9 @@
     "icon": "filesystem",
     "expected_package_regex": "^filesystem\\-ext2$",
     "expected_architecture": "amd64",
-    "minimum_version": "1.0.1"
+    "minimum_version": "1.0.1",
+    "installed_path": "/System/Libraries/Filesystems/ext2.so",
+    "format_id": "ext2"
   },
   {
     "id": "filesystem-ext3",
@@ -214,7 +235,9 @@
     "icon": "filesystem",
     "expected_package_regex": "^filesystem\\-ext3$",
     "expected_architecture": "amd64",
-    "minimum_version": "1.0.1"
+    "minimum_version": "1.0.1",
+    "installed_path": "/System/Libraries/Filesystems/ext3.so",
+    "format_id": "ext3"
   },
   {
     "id": "filesystem-ext4",
@@ -226,7 +249,9 @@
     "icon": "filesystem",
     "expected_package_regex": "^filesystem\\-ext4$",
     "expected_architecture": "amd64",
-    "minimum_version": "1.0.1"
+    "minimum_version": "1.0.1",
+    "installed_path": "/System/Libraries/Filesystems/ext4.so",
+    "format_id": "ext4"
   },
   {
     "id": "filesystem-xfs4",
@@ -238,7 +263,9 @@
     "icon": "filesystem",
     "expected_package_regex": "^filesystem\\-xfs4$",
     "expected_architecture": "amd64",
-    "minimum_version": "0.1.0"
+    "minimum_version": "0.1.0",
+    "installed_path": "/System/Libraries/Filesystems/XFS 4.so",
+    "format_id": "xfs4"
   },
   {
     "id": "filesystem-xfs",
@@ -250,7 +277,9 @@
     "icon": "filesystem",
     "expected_package_regex": "^filesystem\\-xfs$",
     "expected_architecture": "amd64",
-    "minimum_version": "1.0.1"
+    "minimum_version": "1.0.1",
+    "installed_path": "/System/Libraries/Filesystems/XFS 5.so",
+    "format_id": "xfs"
   },
   {
     "id": "filesystem-btrfs",
@@ -262,7 +291,9 @@
     "icon": "filesystem",
     "expected_package_regex": "^filesystem\\-btrfs$",
     "expected_architecture": "amd64",
-    "minimum_version": "1.0.1"
+    "minimum_version": "1.0.1",
+    "installed_path": "/System/Libraries/Filesystems/Btrfs.so",
+    "format_id": "btrfs"
   },
   {
     "id": "filesystem-ffs",
@@ -274,7 +305,9 @@
     "icon": "filesystem",
     "expected_package_regex": "^filesystem\\-ffs$",
     "expected_architecture": "amd64",
-    "minimum_version": "1.0.1"
+    "minimum_version": "1.0.1",
+    "installed_path": "/System/Libraries/Filesystems/FFS.so",
+    "format_id": "ffs"
   },
   {
     "id": "filesystem-sfs",
@@ -286,7 +319,9 @@
     "icon": "filesystem",
     "expected_package_regex": "^filesystem\\-sfs$",
     "expected_architecture": "amd64",
-    "minimum_version": "1.0.1"
+    "minimum_version": "1.0.1",
+    "installed_path": "/System/Libraries/Filesystems/SFS.so",
+    "format_id": "sfs"
   },
   {
     "id": "filesystem-sfs2",
@@ -298,7 +333,9 @@
     "icon": "filesystem",
     "expected_package_regex": "^filesystem\\-sfs2$",
     "expected_architecture": "amd64",
-    "minimum_version": "0.1.0"
+    "minimum_version": "0.1.0",
+    "installed_path": "/System/Libraries/Filesystems/SFS2.so",
+    "format_id": "sfs2"
   },
   {
     "id": "filesystem-pfs3",
@@ -310,7 +347,9 @@
     "icon": "filesystem",
     "expected_package_regex": "^filesystem\\-pfs3$",
     "expected_architecture": "amd64",
-    "minimum_version": "1.0.1"
+    "minimum_version": "1.0.1",
+    "installed_path": "/System/Libraries/Filesystems/PFS3.so",
+    "format_id": "pfs3"
   },
   {
     "id": "filesystem-hfs",
@@ -322,7 +361,9 @@
     "icon": "filesystem",
     "expected_package_regex": "^filesystem\\-hfs$",
     "expected_architecture": "amd64",
-    "minimum_version": "1.0.1"
+    "minimum_version": "1.0.1",
+    "installed_path": "/System/Libraries/Filesystems/HFS.so",
+    "format_id": "hfs"
   },
   {
     "id": "filesystem-hfsplus",
@@ -334,7 +375,9 @@
     "icon": "filesystem",
     "expected_package_regex": "^filesystem\\-hfsplus$",
     "expected_architecture": "amd64",
-    "minimum_version": "1.0.1"
+    "minimum_version": "1.0.1",
+    "installed_path": "/System/Libraries/Filesystems/HFS+.so",
+    "format_id": "hfsplus"
   },
   {
     "id": "filesystem-minix1",
@@ -346,7 +389,9 @@
     "icon": "filesystem",
     "expected_package_regex": "^filesystem\\-minix1$",
     "expected_architecture": "amd64",
-    "minimum_version": "1.0.0"
+    "minimum_version": "1.0.0",
+    "installed_path": "/System/Libraries/Filesystems/Minix 1.so",
+    "format_id": "minix1"
   },
   {
     "id": "filesystem-minix2",
@@ -358,7 +403,9 @@
     "icon": "filesystem",
     "expected_package_regex": "^filesystem\\-minix2$",
     "expected_architecture": "amd64",
-    "minimum_version": "1.0.0"
+    "minimum_version": "1.0.0",
+    "installed_path": "/System/Libraries/Filesystems/Minix 2.so",
+    "format_id": "minix2"
   },
   {
     "id": "filesystem-minix3",
@@ -370,7 +417,9 @@
     "icon": "filesystem",
     "expected_package_regex": "^filesystem\\-minix3$",
     "expected_architecture": "amd64",
-    "minimum_version": "1.0.0"
+    "minimum_version": "1.0.0",
+    "installed_path": "/System/Libraries/Filesystems/Minix 3.so",
+    "format_id": "minix3"
   },
   {
     "id": "filesystem-ufs2",
@@ -382,7 +431,9 @@
     "icon": "filesystem",
     "expected_package_regex": "^filesystem\\-ufs2$",
     "expected_architecture": "amd64",
-    "minimum_version": "1.0.1"
+    "minimum_version": "1.0.1",
+    "installed_path": "/System/Libraries/Filesystems/UFS2.so",
+    "format_id": "ufs2"
   },
   {
     "id": "filesystem-ufs1",
@@ -394,7 +445,9 @@
     "icon": "filesystem",
     "expected_package_regex": "^filesystem\\-ufs1$",
     "expected_architecture": "amd64",
-    "minimum_version": "1.0.114"
+    "minimum_version": "1.0.114",
+    "installed_path": "/System/Libraries/Filesystems/UFS1.so",
+    "format_id": "ufs1"
   },
   {
     "id": "filesystem-zfs",
@@ -406,7 +459,9 @@
     "icon": "filesystem",
     "expected_package_regex": "^filesystem\\-zfs$",
     "expected_architecture": "amd64",
-    "minimum_version": "1.0.1"
+    "minimum_version": "1.0.1",
+    "installed_path": "/System/Libraries/Filesystems/ZFS.so",
+    "format_id": "zfs"
   },
   {
     "id": "filesystem-apfs",
@@ -418,7 +473,9 @@
     "icon": "filesystem",
     "expected_package_regex": "^filesystem\\-apfs$",
     "expected_architecture": "amd64",
-    "minimum_version": "1.0.1"
+    "minimum_version": "1.0.1",
+    "installed_path": "/System/Libraries/Filesystems/APFS.so",
+    "format_id": "apfs"
   },
   {
     "id": "filesystem-bfs",
@@ -430,7 +487,9 @@
     "icon": "filesystem",
     "expected_package_regex": "^filesystem\\-bfs$",
     "expected_architecture": "amd64",
-    "minimum_version": "0.1.2"
+    "minimum_version": "0.1.2",
+    "installed_path": "/System/Libraries/Filesystems/BFS.so",
+    "format_id": "bfs"
   },
   {
     "id": "filesystem-efs",
@@ -442,7 +501,9 @@
     "icon": "filesystem",
     "expected_package_regex": "^filesystem\\-efs$",
     "expected_architecture": "amd64",
-    "minimum_version": "0.1.18"
+    "minimum_version": "0.1.18",
+    "installed_path": "/System/Libraries/Filesystems/EFS.so",
+    "format_id": "efs"
   },
   {
     "id": "filesystem-swap0",
@@ -454,7 +515,9 @@
     "icon": "filesystem",
     "expected_package_regex": "^filesystem\\-swap0$",
     "expected_architecture": "amd64",
-    "minimum_version": "0.1.0"
+    "minimum_version": "0.1.0",
+    "installed_path": "/System/Libraries/Filesystems/Swap 0.so",
+    "format_id": "swap0"
   },
   {
     "id": "filesystem-swap",
@@ -466,7 +529,9 @@
     "icon": "filesystem",
     "expected_package_regex": "^filesystem\\-swap$",
     "expected_architecture": "amd64",
-    "minimum_version": "1.0.1"
+    "minimum_version": "1.0.1",
+    "installed_path": "/System/Libraries/Filesystems/Swap 1.so",
+    "format_id": "swap"
   },
   {
     "id": "filesystems",
@@ -502,7 +567,8 @@
     "icon": "calculator",
     "expected_package_regex": "^calculator$",
     "expected_architecture": "amd64",
-    "minimum_version": "0.2.49"
+    "minimum_version": "0.2.49",
+    "installed_path": "/Programs/Calculator"
   },
   {
     "id": "mblink",
@@ -633,7 +699,8 @@
     "expected_package_regex": "^calendar\\-armenian\\-traditional$",
     "expected_architecture": "amd64",
     "minimum_version": "1.0.1",
-    "icon": "calendar"
+    "icon": "calendar",
+    "installed_path": "/System/Libraries/Calendars/Traditional Armenian.so"
   },
   {
     "id": "calendar-bahai",
@@ -645,7 +712,8 @@
     "expected_package_regex": "^calendar\\-bahai$",
     "expected_architecture": "amd64",
     "minimum_version": "1.0.1",
-    "icon": "calendar"
+    "icon": "calendar",
+    "installed_path": "/System/Libraries/Calendars/Bahai Badi.so"
   },
   {
     "id": "calendar-buddhist",
@@ -657,7 +725,8 @@
     "expected_package_regex": "^calendar\\-buddhist$",
     "expected_architecture": "amd64",
     "minimum_version": "1.0.0",
-    "icon": "calendar"
+    "icon": "calendar",
+    "installed_path": "/System/Libraries/Calendars/Buddhist Era.so"
   },
   {
     "id": "calendar-byzantine",
@@ -669,7 +738,8 @@
     "expected_package_regex": "^calendar\\-byzantine$",
     "expected_architecture": "amd64",
     "minimum_version": "1.0.1",
-    "icon": "calendar"
+    "icon": "calendar",
+    "installed_path": "/System/Libraries/Calendars/Byzantine Anno Mundi.so"
   },
   {
     "id": "calendar-chinese",
@@ -681,7 +751,8 @@
     "expected_package_regex": "^calendar\\-chinese$",
     "expected_architecture": "amd64",
     "minimum_version": "1.0.0",
-    "icon": "calendar"
+    "icon": "calendar",
+    "installed_path": "/System/Libraries/Calendars/Traditional Chinese Lunisolar.so"
   },
   {
     "id": "calendar-coptic",
@@ -693,7 +764,8 @@
     "expected_package_regex": "^calendar\\-coptic$",
     "expected_architecture": "amd64",
     "minimum_version": "1.0.0",
-    "icon": "calendar"
+    "icon": "calendar",
+    "installed_path": "/System/Libraries/Calendars/Coptic.so"
   },
   {
     "id": "calendar-dangi",
@@ -705,7 +777,8 @@
     "expected_package_regex": "^calendar\\-dangi$",
     "expected_architecture": "amd64",
     "minimum_version": "1.0.0",
-    "icon": "calendar"
+    "icon": "calendar",
+    "installed_path": "/System/Libraries/Calendars/Korean Dangi.so"
   },
   {
     "id": "calendar-egyptian-nabonassar",
@@ -717,7 +790,8 @@
     "expected_package_regex": "^calendar\\-egyptian\\-nabonassar$",
     "expected_architecture": "amd64",
     "minimum_version": "1.0.1",
-    "icon": "calendar"
+    "icon": "calendar",
+    "installed_path": "/System/Libraries/Calendars/Egyptian Nabonassar Era.so"
   },
   {
     "id": "calendar-ethiopian",
@@ -729,7 +803,8 @@
     "expected_package_regex": "^calendar\\-ethiopian$",
     "expected_architecture": "amd64",
     "minimum_version": "1.0.0",
-    "icon": "calendar"
+    "icon": "calendar",
+    "installed_path": "/System/Libraries/Calendars/Ethiopian Amete Mihret.so"
   },
   {
     "id": "calendar-ethiopic-amete-alem",
@@ -741,7 +816,8 @@
     "expected_package_regex": "^calendar\\-ethiopic\\-amete\\-alem$",
     "expected_architecture": "amd64",
     "minimum_version": "1.0.0",
-    "icon": "calendar"
+    "icon": "calendar",
+    "installed_path": "/System/Libraries/Calendars/Ethiopian Amete Alem.so"
   },
   {
     "id": "calendar-french-republican",
@@ -753,7 +829,8 @@
     "expected_package_regex": "^calendar\\-french\\-republican$",
     "expected_architecture": "amd64",
     "minimum_version": "1.0.1",
-    "icon": "calendar"
+    "icon": "calendar",
+    "installed_path": "/System/Libraries/Calendars/French Republican.so"
   },
   {
     "id": "calendar-gregorian",
@@ -765,7 +842,8 @@
     "expected_package_regex": "^calendar\\-gregorian$",
     "expected_architecture": "amd64",
     "minimum_version": "1.0.0",
-    "icon": "calendar"
+    "icon": "calendar",
+    "installed_path": "/System/Libraries/Calendars/Gregorian.so"
   },
   {
     "id": "calendar-hebrew",
@@ -777,7 +855,8 @@
     "expected_package_regex": "^calendar\\-hebrew$",
     "expected_architecture": "amd64",
     "minimum_version": "1.0.0",
-    "icon": "calendar"
+    "icon": "calendar",
+    "installed_path": "/System/Libraries/Calendars/Hebrew.so"
   },
   {
     "id": "calendar-iso-week",
@@ -789,7 +868,8 @@
     "expected_package_regex": "^calendar\\-iso\\-week$",
     "expected_architecture": "amd64",
     "minimum_version": "1.0.1",
-    "icon": "calendar"
+    "icon": "calendar",
+    "installed_path": "/System/Libraries/Calendars/ISO 8601 Week.so"
   },
   {
     "id": "calendar-indian",
@@ -801,7 +881,8 @@
     "expected_package_regex": "^calendar\\-indian$",
     "expected_architecture": "amd64",
     "minimum_version": "1.0.0",
-    "icon": "calendar"
+    "icon": "calendar",
+    "installed_path": "/System/Libraries/Calendars/Indian National Saka.so"
   },
   {
     "id": "calendar-international-fixed",
@@ -813,7 +894,8 @@
     "expected_package_regex": "^calendar\\-international\\-fixed$",
     "expected_architecture": "amd64",
     "minimum_version": "1.0.1",
-    "icon": "calendar"
+    "icon": "calendar",
+    "installed_path": "/System/Libraries/Calendars/International Fixed.so"
   },
   {
     "id": "calendar-islamic",
@@ -825,7 +907,8 @@
     "expected_package_regex": "^calendar\\-islamic$",
     "expected_architecture": "amd64",
     "minimum_version": "1.0.0",
-    "icon": "calendar"
+    "icon": "calendar",
+    "installed_path": "/System/Libraries/Calendars/Islamic Computational.so"
   },
   {
     "id": "calendar-islamic-civil",
@@ -837,7 +920,8 @@
     "expected_package_regex": "^calendar\\-islamic\\-civil$",
     "expected_architecture": "amd64",
     "minimum_version": "1.0.0",
-    "icon": "calendar"
+    "icon": "calendar",
+    "installed_path": "/System/Libraries/Calendars/Islamic Civil.so"
   },
   {
     "id": "calendar-islamic-tbla",
@@ -849,7 +933,8 @@
     "expected_package_regex": "^calendar\\-islamic\\-tbla$",
     "expected_architecture": "amd64",
     "minimum_version": "1.0.0",
-    "icon": "calendar"
+    "icon": "calendar",
+    "installed_path": "/System/Libraries/Calendars/Islamic Tabular Calendar Astronomical Epoch.so"
   },
   {
     "id": "calendar-islamic-umalqura",
@@ -861,7 +946,8 @@
     "expected_package_regex": "^calendar\\-islamic\\-umalqura$",
     "expected_architecture": "amd64",
     "minimum_version": "1.0.14",
-    "icon": "calendar"
+    "icon": "calendar",
+    "installed_path": "/System/Libraries/Calendars/Islamic Umm al-Qura.so"
   },
   {
     "id": "calendar-japanese",
@@ -873,7 +959,8 @@
     "expected_package_regex": "^calendar\\-japanese$",
     "expected_architecture": "amd64",
     "minimum_version": "1.0.0",
-    "icon": "calendar"
+    "icon": "calendar",
+    "installed_path": "/System/Libraries/Calendars/Japanese Imperial Era.so"
   },
   {
     "id": "calendar-julian",
@@ -885,7 +972,8 @@
     "expected_package_regex": "^calendar\\-julian$",
     "expected_architecture": "amd64",
     "minimum_version": "1.0.1",
-    "icon": "calendar"
+    "icon": "calendar",
+    "installed_path": "/System/Libraries/Calendars/Julian.so"
   },
   {
     "id": "calendar-mayan",
@@ -897,7 +985,8 @@
     "expected_package_regex": "^calendar\\-mayan$",
     "expected_architecture": "amd64",
     "minimum_version": "1.0.1",
-    "icon": "calendar"
+    "icon": "calendar",
+    "installed_path": "/System/Libraries/Calendars/Maya Long Count.so"
   },
   {
     "id": "calendar-minguo",
@@ -909,7 +998,8 @@
     "expected_package_regex": "^calendar\\-minguo$",
     "expected_architecture": "amd64",
     "minimum_version": "1.0.0",
-    "icon": "calendar"
+    "icon": "calendar",
+    "installed_path": "/System/Libraries/Calendars/Republic of China Minguo.so"
   },
   {
     "id": "calendar-persian",
@@ -921,7 +1011,8 @@
     "expected_package_regex": "^calendar\\-persian$",
     "expected_architecture": "amd64",
     "minimum_version": "1.0.0",
-    "icon": "calendar"
+    "icon": "calendar",
+    "installed_path": "/System/Libraries/Calendars/Persian Solar Hijri.so"
   },
   {
     "id": "calendar-positivist",
@@ -933,7 +1024,8 @@
     "expected_package_regex": "^calendar\\-positivist$",
     "expected_architecture": "amd64",
     "minimum_version": "1.0.1",
-    "icon": "calendar"
+    "icon": "calendar",
+    "installed_path": "/System/Libraries/Calendars/Positivist.so"
   },
   {
     "id": "calendar-revised-julian",
@@ -945,7 +1037,8 @@
     "expected_package_regex": "^calendar\\-revised\\-julian$",
     "expected_architecture": "amd64",
     "minimum_version": "1.0.1",
-    "icon": "calendar"
+    "icon": "calendar",
+    "installed_path": "/System/Libraries/Calendars/Revised Julian.so"
   },
   {
     "id": "calendar-roman",
@@ -957,7 +1050,8 @@
     "expected_package_regex": "^calendar\\-roman$",
     "expected_architecture": "amd64",
     "minimum_version": "1.0.1",
-    "icon": "calendar"
+    "icon": "calendar",
+    "installed_path": "/System/Libraries/Calendars/Ancient Roman Notation.so"
   },
   {
     "id": "calendar-swedish-historical",
@@ -969,7 +1063,8 @@
     "expected_package_regex": "^calendar\\-swedish\\-historical$",
     "expected_architecture": "amd64",
     "minimum_version": "1.0.1",
-    "icon": "calendar"
+    "icon": "calendar",
+    "installed_path": "/System/Libraries/Calendars/Swedish Historical.so"
   },
   {
     "id": "calendar-thai-buddhist-solar",
@@ -981,7 +1076,8 @@
     "expected_package_regex": "^calendar\\-thai\\-buddhist\\-solar$",
     "expected_architecture": "amd64",
     "minimum_version": "1.0.0",
-    "icon": "calendar"
+    "icon": "calendar",
+    "installed_path": "/System/Libraries/Calendars/Historical Thai Buddhist Solar.so"
   },
   {
     "id": "calendar-world",
@@ -993,7 +1089,8 @@
     "expected_package_regex": "^calendar\\-world$",
     "expected_architecture": "amd64",
     "minimum_version": "1.0.1",
-    "icon": "calendar"
+    "icon": "calendar",
+    "installed_path": "/System/Libraries/Calendars/World.so"
   },
   {
     "id": "clock-babylonian-ancient",
@@ -1005,7 +1102,8 @@
     "expected_package_regex": "^clock\\-babylonian\\-ancient$",
     "expected_architecture": "amd64",
     "minimum_version": "1.0.0",
-    "icon": "clock"
+    "icon": "clock",
+    "installed_path": "/System/Libraries/Clocks/Ancient Babylonian Beru US.so"
   },
   {
     "id": "clock-babylonian-hours",
@@ -1017,7 +1115,8 @@
     "expected_package_regex": "^clock\\-babylonian\\-hours$",
     "expected_architecture": "amd64",
     "minimum_version": "1.0.0",
-    "icon": "clock"
+    "icon": "clock",
+    "installed_path": "/System/Libraries/Clocks/Renaissance Babylonian Hours.so"
   },
   {
     "id": "clock-binary",
@@ -1029,7 +1128,8 @@
     "expected_package_regex": "^clock\\-binary$",
     "expected_architecture": "amd64",
     "minimum_version": "1.0.0",
-    "icon": "clock"
+    "icon": "clock",
+    "installed_path": "/System/Libraries/Clocks/Binary Digital.so"
   },
   {
     "id": "clock-chinese-ke",
@@ -1041,7 +1141,8 @@
     "expected_package_regex": "^clock\\-chinese\\-ke$",
     "expected_architecture": "amd64",
     "minimum_version": "1.0.0",
-    "icon": "clock"
+    "icon": "clock",
+    "installed_path": "/System/Libraries/Clocks/Traditional Chinese Hundred-Ke.so"
   },
   {
     "id": "clock-chinese-time",
@@ -1053,7 +1154,8 @@
     "expected_package_regex": "^clock\\-chinese\\-time$",
     "expected_architecture": "amd64",
     "minimum_version": "1.0.0",
-    "icon": "clock"
+    "icon": "clock",
+    "installed_path": "/System/Libraries/Clocks/Traditional Chinese Double-Hour.so"
   },
   {
     "id": "clock-decimal",
@@ -1065,7 +1167,8 @@
     "expected_package_regex": "^clock\\-decimal$",
     "expected_architecture": "amd64",
     "minimum_version": "1.0.0",
-    "icon": "clock"
+    "icon": "clock",
+    "installed_path": "/System/Libraries/Clocks/French Revolutionary Decimal.so"
   },
   {
     "id": "clock-hexadecimal",
@@ -1077,7 +1180,8 @@
     "expected_package_regex": "^clock\\-hexadecimal$",
     "expected_architecture": "amd64",
     "minimum_version": "1.0.0",
-    "icon": "clock"
+    "icon": "clock",
+    "installed_path": "/System/Libraries/Clocks/Hexadecimal Day.so"
   },
   {
     "id": "clock-indian-ghati",
@@ -1089,7 +1193,8 @@
     "expected_package_regex": "^clock\\-indian\\-ghati$",
     "expected_architecture": "amd64",
     "minimum_version": "1.0.0",
-    "icon": "clock"
+    "icon": "clock",
+    "installed_path": "/System/Libraries/Clocks/Traditional Indian Ghati.so"
   },
   {
     "id": "clock-internet",
@@ -1101,7 +1206,8 @@
     "expected_package_regex": "^clock\\-internet$",
     "expected_architecture": "amd64",
     "minimum_version": "1.0.0",
-    "icon": "clock"
+    "icon": "clock",
+    "installed_path": "/System/Libraries/Clocks/Swatch Internet Time.so"
   },
   {
     "id": "clock-italian-hours",
@@ -1113,7 +1219,8 @@
     "expected_package_regex": "^clock\\-italian\\-hours$",
     "expected_architecture": "amd64",
     "minimum_version": "1.0.0",
-    "icon": "clock"
+    "icon": "clock",
+    "installed_path": "/System/Libraries/Clocks/Historical Italian Hours.so"
   },
   {
     "id": "clock-japanese-temporal",
@@ -1125,7 +1232,8 @@
     "expected_package_regex": "^clock\\-japanese\\-temporal$",
     "expected_architecture": "amd64",
     "minimum_version": "1.0.0",
-    "icon": "clock"
+    "icon": "clock",
+    "installed_path": "/System/Libraries/Clocks/Late Edo Japanese Temporal.so"
   },
   {
     "id": "clock-japanese-temporal-early",
@@ -1137,7 +1245,8 @@
     "expected_package_regex": "^clock\\-japanese\\-temporal\\-early$",
     "expected_architecture": "amd64",
     "minimum_version": "1.0.0",
-    "icon": "clock"
+    "icon": "clock",
+    "installed_path": "/System/Libraries/Clocks/Early Edo Japanese Temporal.so"
   },
   {
     "id": "clock-julian",
@@ -1149,7 +1258,8 @@
     "expected_package_regex": "^clock\\-julian$",
     "expected_architecture": "amd64",
     "minimum_version": "1.0.0",
-    "icon": "clock"
+    "icon": "clock",
+    "installed_path": "/System/Libraries/Clocks/Astronomical Julian Date.so"
   },
   {
     "id": "clock-mean-solar",
@@ -1161,7 +1271,8 @@
     "expected_package_regex": "^clock\\-mean\\-solar$",
     "expected_architecture": "amd64",
     "minimum_version": "1.0.0",
-    "icon": "clock"
+    "icon": "clock",
+    "installed_path": "/System/Libraries/Clocks/Local Mean Solar.so"
   },
   {
     "id": "clock-modified-julian",
@@ -1173,7 +1284,8 @@
     "expected_package_regex": "^clock\\-modified\\-julian$",
     "expected_architecture": "amd64",
     "minimum_version": "1.0.0",
-    "icon": "clock"
+    "icon": "clock",
+    "installed_path": "/System/Libraries/Clocks/Modified Julian Date.so"
   },
   {
     "id": "clock-nuremberg-hours",
@@ -1185,7 +1297,8 @@
     "expected_package_regex": "^clock\\-nuremberg\\-hours$",
     "expected_architecture": "amd64",
     "minimum_version": "1.0.0",
-    "icon": "clock"
+    "icon": "clock",
+    "installed_path": "/System/Libraries/Clocks/Historical Nuremberg Great.so"
   },
   {
     "id": "clock-nuremberg-solar",
@@ -1197,7 +1310,8 @@
     "expected_package_regex": "^clock\\-nuremberg\\-solar$",
     "expected_architecture": "amd64",
     "minimum_version": "1.0.0",
-    "icon": "clock"
+    "icon": "clock",
+    "installed_path": "/System/Libraries/Clocks/Nuremberg Style Solar.so"
   },
   {
     "id": "clock-roman-temporal",
@@ -1209,7 +1323,8 @@
     "expected_package_regex": "^clock\\-roman\\-temporal$",
     "expected_architecture": "amd64",
     "minimum_version": "1.0.0",
-    "icon": "clock"
+    "icon": "clock",
+    "installed_path": "/System/Libraries/Clocks/Ancient Roman Temporal.so"
   },
   {
     "id": "clock-sidereal",
@@ -1221,7 +1336,8 @@
     "expected_package_regex": "^clock\\-sidereal$",
     "expected_architecture": "amd64",
     "minimum_version": "1.0.0",
-    "icon": "clock"
+    "icon": "clock",
+    "installed_path": "/System/Libraries/Clocks/Local Sidereal.so"
   },
   {
     "id": "clock-solar",
@@ -1233,7 +1349,8 @@
     "expected_package_regex": "^clock\\-solar$",
     "expected_architecture": "amd64",
     "minimum_version": "1.0.0",
-    "icon": "clock"
+    "icon": "clock",
+    "installed_path": "/System/Libraries/Clocks/Apparent Solar.so"
   },
   {
     "id": "clock-standard-12",
@@ -1245,7 +1362,8 @@
     "expected_package_regex": "^clock\\-standard\\-12$",
     "expected_architecture": "amd64",
     "minimum_version": "1.0.0",
-    "icon": "clock"
+    "icon": "clock",
+    "installed_path": "/System/Libraries/Clocks/Standard 12-Hour.so"
   },
   {
     "id": "clock-standard-24",
@@ -1257,7 +1375,8 @@
     "expected_package_regex": "^clock\\-standard\\-24$",
     "expected_architecture": "amd64",
     "minimum_version": "1.0.0",
-    "icon": "clock"
+    "icon": "clock",
+    "installed_path": "/System/Libraries/Clocks/Standard 24-Hour.so"
   },
   {
     "id": "clock-unix",
@@ -1269,7 +1388,8 @@
     "expected_package_regex": "^clock\\-unix$",
     "expected_architecture": "amd64",
     "minimum_version": "1.0.0",
-    "icon": "clock"
+    "icon": "clock",
+    "installed_path": "/System/Libraries/Clocks/Unix Epoch.so"
   },
   {
     "id": "filesystem-adfs",
@@ -1281,7 +1401,9 @@
     "icon": "filesystem",
     "expected_package_regex": "^filesystem\\-adfs$",
     "expected_architecture": "amd64",
-    "minimum_version": "0.1.0"
+    "minimum_version": "0.1.0",
+    "installed_path": "/System/Libraries/Filesystems/ADFS.so",
+    "format_id": "adfs"
   },
   {
     "id": "filesystem-bcachefs",
@@ -1293,7 +1415,9 @@
     "icon": "filesystem",
     "expected_package_regex": "^filesystem\\-bcachefs$",
     "expected_architecture": "amd64",
-    "minimum_version": "0.1.0"
+    "minimum_version": "0.1.0",
+    "installed_path": "/System/Libraries/Filesystems/bcachefs.so",
+    "format_id": "bcachefs"
   },
   {
     "id": "filesystem-befs",
@@ -1305,7 +1429,9 @@
     "icon": "filesystem",
     "expected_package_regex": "^filesystem\\-befs$",
     "expected_architecture": "amd64",
-    "minimum_version": "0.1.0"
+    "minimum_version": "0.1.0",
+    "installed_path": "/System/Libraries/Filesystems/BeFS.so",
+    "format_id": "befs"
   },
   {
     "id": "filesystem-cpm",
@@ -1317,7 +1443,9 @@
     "icon": "filesystem",
     "expected_package_regex": "^filesystem\\-cpm$",
     "expected_architecture": "amd64",
-    "minimum_version": "0.1.0"
+    "minimum_version": "0.1.0",
+    "installed_path": "/System/Libraries/Filesystems/CPM.so",
+    "format_id": "cpm"
   },
   {
     "id": "filesystem-f2fs",
@@ -1329,7 +1457,9 @@
     "icon": "filesystem",
     "expected_package_regex": "^filesystem\\-f2fs$",
     "expected_architecture": "amd64",
-    "minimum_version": "0.1.0"
+    "minimum_version": "0.1.0",
+    "installed_path": "/System/Libraries/Filesystems/F2FS.so",
+    "format_id": "f2fs"
   },
   {
     "id": "filesystem-fosfat",
@@ -1341,7 +1471,9 @@
     "icon": "filesystem",
     "expected_package_regex": "^filesystem\\-fosfat$",
     "expected_architecture": "amd64",
-    "minimum_version": "0.1.0"
+    "minimum_version": "0.1.0",
+    "installed_path": "/System/Libraries/Filesystems/Fosfat.so",
+    "format_id": "fosfat"
   },
   {
     "id": "filesystem-gfs2",
@@ -1353,7 +1485,9 @@
     "icon": "filesystem",
     "expected_package_regex": "^filesystem\\-gfs2$",
     "expected_architecture": "amd64",
-    "minimum_version": "0.1.0"
+    "minimum_version": "0.1.0",
+    "installed_path": "/System/Libraries/Filesystems/GFS2.so",
+    "format_id": "gfs2"
   },
   {
     "id": "filesystem-hpfs",
@@ -1365,7 +1499,9 @@
     "icon": "filesystem",
     "expected_package_regex": "^filesystem\\-hpfs$",
     "expected_architecture": "amd64",
-    "minimum_version": "0.1.0"
+    "minimum_version": "0.1.0",
+    "installed_path": "/System/Libraries/Filesystems/HPFS.so",
+    "format_id": "hpfs"
   },
   {
     "id": "filesystem-jfs",
@@ -1377,7 +1513,9 @@
     "icon": "filesystem",
     "expected_package_regex": "^filesystem\\-jfs$",
     "expected_architecture": "amd64",
-    "minimum_version": "0.1.0"
+    "minimum_version": "0.1.0",
+    "installed_path": "/System/Libraries/Filesystems/JFS.so",
+    "format_id": "jfs"
   },
   {
     "id": "filesystem-nilfs2",
@@ -1389,7 +1527,9 @@
     "icon": "filesystem",
     "expected_package_regex": "^filesystem\\-nilfs2$",
     "expected_architecture": "amd64",
-    "minimum_version": "0.1.0"
+    "minimum_version": "0.1.0",
+    "installed_path": "/System/Libraries/Filesystems/NILFS2.so",
+    "format_id": "nilfs2"
   },
   {
     "id": "filesystem-ocfs2",
@@ -1401,7 +1541,9 @@
     "icon": "filesystem",
     "expected_package_regex": "^filesystem\\-ocfs2$",
     "expected_architecture": "amd64",
-    "minimum_version": "0.1.0"
+    "minimum_version": "0.1.0",
+    "installed_path": "/System/Libraries/Filesystems/OCFS2.so",
+    "format_id": "ocfs2"
   },
   {
     "id": "filesystem-omfs",
@@ -1413,7 +1555,9 @@
     "icon": "filesystem",
     "expected_package_regex": "^filesystem\\-omfs$",
     "expected_architecture": "amd64",
-    "minimum_version": "0.1.0"
+    "minimum_version": "0.1.0",
+    "installed_path": "/System/Libraries/Filesystems/OMFS.so",
+    "format_id": "omfs"
   },
   {
     "id": "filesystem-qnx4",
@@ -1425,7 +1569,9 @@
     "icon": "filesystem",
     "expected_package_regex": "^filesystem\\-qnx4$",
     "expected_architecture": "amd64",
-    "minimum_version": "0.1.0"
+    "minimum_version": "0.1.0",
+    "installed_path": "/System/Libraries/Filesystems/QNX4.so",
+    "format_id": "qnx4"
   },
   {
     "id": "filesystem-qnx6",
@@ -1437,7 +1583,9 @@
     "icon": "filesystem",
     "expected_package_regex": "^filesystem\\-qnx6$",
     "expected_architecture": "amd64",
-    "minimum_version": "0.1.0"
+    "minimum_version": "0.1.0",
+    "installed_path": "/System/Libraries/Filesystems/QNX6.so",
+    "format_id": "qnx6"
   },
   {
     "id": "filesystem-reiserfs",
@@ -1449,7 +1597,9 @@
     "icon": "filesystem",
     "expected_package_regex": "^filesystem\\-reiserfs$",
     "expected_architecture": "amd64",
-    "minimum_version": "0.1.0"
+    "minimum_version": "0.1.0",
+    "installed_path": "/System/Libraries/Filesystems/ReiserFS.so",
+    "format_id": "reiserfs"
   },
   {
     "id": "filesystem-sysv",
@@ -1461,7 +1611,9 @@
     "icon": "filesystem",
     "expected_package_regex": "^filesystem\\-sysv$",
     "expected_architecture": "amd64",
-    "minimum_version": "0.1.0"
+    "minimum_version": "0.1.0",
+    "installed_path": "/System/Libraries/Filesystems/SysV.so",
+    "format_id": "sysv"
   },
   {
     "id": "filesystem-udf",
@@ -1473,7 +1625,9 @@
     "icon": "filesystem",
     "expected_package_regex": "^filesystem\\-udf$",
     "expected_architecture": "amd64",
-    "minimum_version": "0.1.0"
+    "minimum_version": "0.1.0",
+    "installed_path": "/System/Libraries/Filesystems/UDF.so",
+    "format_id": "udf"
   },
   {
     "id": "filesystem-vmfs",
@@ -1485,7 +1639,9 @@
     "icon": "filesystem",
     "expected_package_regex": "^filesystem\\-vmfs$",
     "expected_architecture": "amd64",
-    "minimum_version": "0.1.0"
+    "minimum_version": "0.1.0",
+    "installed_path": "/System/Libraries/Filesystems/VMFS.so",
+    "format_id": "vmfs"
   },
   {
     "id": "filesystem-vmfs6",
@@ -1497,55 +1653,61 @@
     "icon": "filesystem",
     "expected_package_regex": "^filesystem\\-vmfs6$",
     "expected_architecture": "amd64",
-    "minimum_version": "0.1.0"
+    "minimum_version": "0.1.0",
+    "installed_path": "/System/Libraries/Filesystems/VMFS6.so",
+    "format_id": "vmfs6"
   },
   {
     "id": "graphics",
     "name": "Graphics",
     "repo": "Graphics",
     "category": "System",
-    "description": "Pixel fills, lines and ellipses in /System/Libraries/graphics.so.",
+    "description": "Pixel fills, lines and ellipses in /System/Libraries/Interface/Graphics.so.",
     "deb_regex": "^graphics_[^_]+_amd64\\.deb$",
     "icon": "filesystem",
     "expected_package_regex": "^graphics$",
     "expected_architecture": "amd64",
-    "minimum_version": "0.1.0"
+    "minimum_version": "0.1.0",
+    "installed_path": "/System/Libraries/Interface/Graphics.so"
   },
   {
     "id": "intuition",
     "name": "Intuition",
     "repo": "Intuition",
     "category": "System",
-    "description": "Windows, drawing, menus and input handling in /System/Libraries/intuition.so.",
+    "description": "Windows, drawing, menus and input handling in /System/Libraries/Interface/Intuition.so.",
     "deb_regex": "^intuition_[^_]+_amd64\\.deb$",
     "icon": "filesystem",
     "expected_package_regex": "^intuition$",
     "expected_architecture": "amd64",
-    "minimum_version": "0.4.2"
+    "minimum_version": "0.4.2",
+    "installed_path": "/System/Libraries/Interface/Intuition.so"
   },
   {
     "id": "gadtools",
     "name": "GadTools",
     "repo": "GadTools",
     "category": "System",
-    "description": "Shared menus, gadgets, toolbars and dialogs in /System/Libraries/gadtools.so.",
+    "description": "Shared menus, gadgets, toolbars and dialogs in /System/Libraries/Interface/GadTools.so.",
     "deb_regex": "^gadtools_[^_]+_amd64\\.deb$",
     "icon": "filesystem",
     "expected_package_regex": "^gadtools$",
     "expected_architecture": "amd64",
-    "minimum_version": "0.4.2"
+    "minimum_version": "0.4.2",
+    "installed_path": "/System/Libraries/Interface/GadTools.so"
   },
   {
     "id": "asl",
     "name": "ASL",
     "repo": "ASL",
     "category": "System",
-    "description": "Open, Save As and Select Folder windows with navigation, thumbnails and previews in /System/Libraries/asl.so.",
+    "description": "Open, Save As and Select Folder windows with navigation, thumbnails and previews in /System/Libraries/Interface/ASL.so.",
     "deb_regex": "^asl_[^_]+_amd64\\.deb$",
     "icon": "filesystem",
     "expected_package_regex": "^asl$",
     "expected_architecture": "amd64",
-    "minimum_version": "0.4.0"
+    "minimum_version": "0.4.0",
+    "installed_path": "/System/Libraries/Interface/ASL.so"
   },
   {
     "id": "image-viewer",
@@ -1557,7 +1719,8 @@
     "icon": "monitor",
     "expected_package_regex": "^image\\-viewer$",
     "expected_architecture": "amd64",
-    "minimum_version": "0.2.11"
+    "minimum_version": "0.2.11",
+    "installed_path": "/Programs/Image Viewer"
   },
   {
     "id": "image-jpeg",
@@ -1569,7 +1732,8 @@
     "icon": "software",
     "expected_package_regex": "^image\\-jpeg$",
     "expected_architecture": "amd64",
-    "minimum_version": "0.2.3"
+    "minimum_version": "0.2.3",
+    "installed_path": "/System/Libraries/Images/JPEG.so"
   },
   {
     "id": "image-png",
@@ -1581,7 +1745,8 @@
     "icon": "software",
     "expected_package_regex": "^image\\-png$",
     "expected_architecture": "amd64",
-    "minimum_version": "0.2.3"
+    "minimum_version": "0.2.3",
+    "installed_path": "/System/Libraries/Images/PNG.so"
   },
   {
     "id": "image-svg",
@@ -1593,7 +1758,8 @@
     "icon": "software",
     "expected_package_regex": "^image\\-svg$",
     "expected_architecture": "amd64",
-    "minimum_version": "0.2.3"
+    "minimum_version": "0.2.3",
+    "installed_path": "/System/Libraries/Images/SVG.so"
   },
   {
     "id": "image-bmp",
@@ -1605,7 +1771,8 @@
     "icon": "software",
     "expected_package_regex": "^image\\-bmp$",
     "expected_architecture": "amd64",
-    "minimum_version": "0.2.3"
+    "minimum_version": "0.2.3",
+    "installed_path": "/System/Libraries/Images/BMP.so"
   },
   {
     "id": "image-avif",
@@ -1617,7 +1784,8 @@
     "icon": "software",
     "expected_package_regex": "^image\\-avif$",
     "expected_architecture": "amd64",
-    "minimum_version": "0.2.3"
+    "minimum_version": "0.2.3",
+    "installed_path": "/System/Libraries/Images/AVIF.so"
   },
   {
     "id": "image-gif",
@@ -1629,7 +1797,8 @@
     "icon": "software",
     "expected_package_regex": "^image\\-gif$",
     "expected_architecture": "amd64",
-    "minimum_version": "0.2.3"
+    "minimum_version": "0.2.3",
+    "installed_path": "/System/Libraries/Images/GIF.so"
   },
   {
     "id": "image-tiff",
@@ -1641,7 +1810,8 @@
     "icon": "software",
     "expected_package_regex": "^image\\-tiff$",
     "expected_architecture": "amd64",
-    "minimum_version": "0.2.3"
+    "minimum_version": "0.2.3",
+    "installed_path": "/System/Libraries/Images/TIFF.so"
   },
   {
     "id": "video-mpeg",
@@ -1653,7 +1823,8 @@
     "icon": "software",
     "expected_package_regex": "^video\\-mpeg$",
     "expected_architecture": "amd64",
-    "minimum_version": "0.0.5"
+    "minimum_version": "0.0.5",
+    "installed_path": "/System/Libraries/Video/MPEG.so"
   },
   {
     "id": "video-h264",
@@ -1665,7 +1836,8 @@
     "icon": "software",
     "expected_package_regex": "^video\\-h264$",
     "expected_architecture": "amd64",
-    "minimum_version": "0.0.5"
+    "minimum_version": "0.0.5",
+    "installed_path": "/System/Libraries/Video/H.264.so"
   },
   {
     "id": "video-h265",
@@ -1677,7 +1849,8 @@
     "icon": "software",
     "expected_package_regex": "^video\\-h265$",
     "expected_architecture": "amd64",
-    "minimum_version": "0.0.5"
+    "minimum_version": "0.0.5",
+    "installed_path": "/System/Libraries/Video/H.265.so"
   },
   {
     "id": "video-av1",
@@ -1689,7 +1862,8 @@
     "icon": "software",
     "expected_package_regex": "^video\\-av1$",
     "expected_architecture": "amd64",
-    "minimum_version": "0.0.5"
+    "minimum_version": "0.0.5",
+    "installed_path": "/System/Libraries/Video/AV1.so"
   },
   {
     "id": "audio-mp3",
@@ -1701,7 +1875,8 @@
     "icon": "software",
     "expected_package_regex": "^audio\\-mp3$",
     "expected_architecture": "amd64",
-    "minimum_version": "0.0.5"
+    "minimum_version": "0.0.5",
+    "installed_path": "/System/Libraries/Audio/MP3.so"
   },
   {
     "id": "audio-flac",
@@ -1713,7 +1888,8 @@
     "icon": "software",
     "expected_package_regex": "^audio\\-flac$",
     "expected_architecture": "amd64",
-    "minimum_version": "0.0.5"
+    "minimum_version": "0.0.5",
+    "installed_path": "/System/Libraries/Audio/FLAC.so"
   },
   {
     "id": "audio-aac",
@@ -1725,7 +1901,8 @@
     "icon": "software",
     "expected_package_regex": "^audio\\-aac$",
     "expected_architecture": "amd64",
-    "minimum_version": "0.0.5"
+    "minimum_version": "0.0.5",
+    "installed_path": "/System/Libraries/Audio/AAC.so"
   },
   {
     "id": "archive-zip",
@@ -1737,7 +1914,8 @@
     "icon": "software",
     "expected_package_regex": "^archive\\-zip$",
     "expected_architecture": "amd64",
-    "minimum_version": "0.0.5"
+    "minimum_version": "0.0.5",
+    "installed_path": "/System/Libraries/Archives/ZIP.so"
   },
   {
     "id": "archive-tar",
@@ -1749,7 +1927,8 @@
     "icon": "software",
     "expected_package_regex": "^archive\\-tar$",
     "expected_architecture": "amd64",
-    "minimum_version": "0.0.5"
+    "minimum_version": "0.0.5",
+    "installed_path": "/System/Libraries/Archives/TAR.so"
   },
   {
     "id": "archive-7z",
@@ -1761,7 +1940,8 @@
     "icon": "software",
     "expected_package_regex": "^archive\\-7z$",
     "expected_architecture": "amd64",
-    "minimum_version": "0.0.5"
+    "minimum_version": "0.0.5",
+    "installed_path": "/System/Libraries/Archives/7z.so"
   },
   {
     "id": "archive-gzip",
@@ -1773,7 +1953,8 @@
     "icon": "software",
     "expected_package_regex": "^archive\\-gzip$",
     "expected_architecture": "amd64",
-    "minimum_version": "0.0.5"
+    "minimum_version": "0.0.5",
+    "installed_path": "/System/Libraries/Archives/GZIP.so"
   },
   {
     "id": "archive-lzma",
@@ -1785,7 +1966,8 @@
     "icon": "software",
     "expected_package_regex": "^archive\\-lzma$",
     "expected_architecture": "amd64",
-    "minimum_version": "0.0.5"
+    "minimum_version": "0.0.5",
+    "installed_path": "/System/Libraries/Archives/LZMA.so"
   },
   {
     "id": "archive-zstd",
@@ -1797,7 +1979,8 @@
     "icon": "software",
     "expected_package_regex": "^archive\\-zstd$",
     "expected_architecture": "amd64",
-    "minimum_version": "0.0.5"
+    "minimum_version": "0.0.5",
+    "installed_path": "/System/Libraries/Archives/Zstandard.so"
   },
   {
     "id": "archive-mp4",
@@ -1809,7 +1992,8 @@
     "icon": "software",
     "expected_package_regex": "^archive\\-mp4$",
     "expected_architecture": "amd64",
-    "minimum_version": "0.0.5"
+    "minimum_version": "0.0.5",
+    "installed_path": "/System/Libraries/Archives/MP4.so"
   },
   {
     "id": "archive-mkv",
@@ -1821,7 +2005,8 @@
     "icon": "software",
     "expected_package_regex": "^archive\\-mkv$",
     "expected_architecture": "amd64",
-    "minimum_version": "0.0.5"
+    "minimum_version": "0.0.5",
+    "installed_path": "/System/Libraries/Archives/MKV.so"
   },
   {
     "id": "archive-avi",
@@ -1833,7 +2018,8 @@
     "icon": "software",
     "expected_package_regex": "^archive\\-avi$",
     "expected_architecture": "amd64",
-    "minimum_version": "0.0.5"
+    "minimum_version": "0.0.5",
+    "installed_path": "/System/Libraries/Archives/AVI.so"
   },
   {
     "id": "document-pdf",
@@ -1845,7 +2031,8 @@
     "icon": "software",
     "expected_package_regex": "^document\\-pdf$",
     "expected_architecture": "amd64",
-    "minimum_version": "0.0.5"
+    "minimum_version": "0.0.5",
+    "installed_path": "/System/Libraries/Documents/PDF.so"
   },
   {
     "id": "document-odf",
@@ -1857,7 +2044,8 @@
     "icon": "software",
     "expected_package_regex": "^document\\-odf$",
     "expected_architecture": "amd64",
-    "minimum_version": "0.0.5"
+    "minimum_version": "0.0.5",
+    "installed_path": "/System/Libraries/Documents/ODF.so"
   },
   {
     "id": "infiltrator-manual-sysv-r2",
@@ -1870,7 +2058,8 @@
     "expected_package_regex": "^infiltrator\\-manual\\-sysv\\-r2$",
     "expected_architecture": "all",
     "minimum_version": "0.1.0",
-    "documentation_only": true
+    "documentation_only": true,
+    "installed_path": "/System/Resources/Manuals/Filesystems/SysV R2.pdf"
   },
   {
     "id": "infiltrator-manual-unix-v7",
@@ -1883,7 +2072,8 @@
     "expected_package_regex": "^infiltrator\\-manual\\-unix\\-v7$",
     "expected_architecture": "all",
     "minimum_version": "0.1.0",
-    "documentation_only": true
+    "documentation_only": true,
+    "installed_path": "/System/Resources/Manuals/Filesystems/Unix V7.pdf"
   },
   {
     "id": "infiltrator-manual-coherent",
@@ -1896,7 +2086,8 @@
     "expected_package_regex": "^infiltrator\\-manual\\-coherent$",
     "expected_architecture": "all",
     "minimum_version": "0.1.0",
-    "documentation_only": true
+    "documentation_only": true,
+    "installed_path": "/System/Resources/Manuals/Filesystems/Coherent.pdf"
   },
   {
     "id": "infiltrator-manual-xenix-systemv",
@@ -1909,7 +2100,8 @@
     "expected_package_regex": "^infiltrator\\-manual\\-xenix\\-systemv$",
     "expected_architecture": "all",
     "minimum_version": "0.1.0",
-    "documentation_only": true
+    "documentation_only": true,
+    "installed_path": "/System/Resources/Manuals/Filesystems/Xenix SystemV.pdf"
   },
   {
     "id": "infiltrator-manual-sysv-pdp11",
@@ -1922,7 +2114,8 @@
     "expected_package_regex": "^infiltrator\\-manual\\-sysv\\-pdp11$",
     "expected_architecture": "all",
     "minimum_version": "0.1.0",
-    "documentation_only": true
+    "documentation_only": true,
+    "installed_path": "/System/Resources/Manuals/Filesystems/SysV PDP11.pdf"
   },
   {
     "id": "infiltrator-manual-tandy-68000-xenix",
@@ -1935,7 +2128,8 @@
     "expected_package_regex": "^infiltrator\\-manual\\-tandy\\-68000\\-xenix$",
     "expected_architecture": "all",
     "minimum_version": "0.1.0",
-    "documentation_only": true
+    "documentation_only": true,
+    "installed_path": "/System/Resources/Manuals/Filesystems/Tandy 68000 Xenix.pdf"
   },
   {
     "id": "infiltrator-manual-xenix-v7",
@@ -1948,6 +2142,7 @@
     "expected_package_regex": "^infiltrator\\-manual\\-xenix\\-v7$",
     "expected_architecture": "all",
     "minimum_version": "0.1.0",
-    "documentation_only": true
+    "documentation_only": true,
+    "installed_path": "/System/Resources/Manuals/Filesystems/Xenix V7.pdf"
   }
 ]

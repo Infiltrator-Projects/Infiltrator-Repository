@@ -19,11 +19,11 @@ for package in image-viewer graphics intuition gadtools asl; do
     [[ $(dpkg-deb -f "$deb" Package) == "$package" && $(dpkg-deb -f "$deb" Version) == "$version" ]]
     [[ -z $(dpkg-deb -f "$deb" Depends Pre-Depends Recommends Suggests Enhances) ]]
     case "$package" in
-        image-viewer) target=./Programs/image-viewer; symbol="" ;;
-        graphics) target=./System/Libraries/graphics.so; symbol=RectFill ;;
-        intuition) target=./System/Libraries/intuition.so; symbol=OpenWindow ;;
-        gadtools) target=./System/Libraries/gadtools.so; symbol=CreateMenusA ;;
-        asl) target=./System/Libraries/asl.so; symbol=AslRequest ;;
+        image-viewer) target='./Programs/Image Viewer'; symbol="" ;;
+        graphics) target=./System/Libraries/Interface/Graphics.so; symbol=RectFill ;;
+        intuition) target=./System/Libraries/Interface/Intuition.so; symbol=OpenWindow ;;
+        gadtools) target=./System/Libraries/Interface/GadTools.so; symbol=CreateMenusA ;;
+        asl) target=./System/Libraries/Interface/ASL.so; symbol=AslRequest ;;
     esac
     modules=$(dpkg-deb --fsys-tarfile "$deb" | tar -tf - | awk '/\.so($|\.)/ { print }')
     if [[ -n "$symbol" ]]; then

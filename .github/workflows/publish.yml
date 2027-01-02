@@ -504,7 +504,7 @@ jobs:
             apt-get install -y --no-install-recommends "$pkg=$version"
             ! dpkg-query -W -f='${Status}' infiltrator-calendar-resources 2>/dev/null | grep -qx 'install ok installed'
             if [ "$pkg" = calendar ]; then
-              /usr/libexec/calendar-about --print-metadata | grep -qx "version=$version"
+              /Programs/Calendar --print-metadata | grep -qx "version=$version"
               cjs -c 'const C=imports.gi.Calendar; const d=C.CalendarSystem.new("gregorian"); if (!d || !d.format_date(2026,10,18,"short")) throw new Error("normal host calendar unavailable");'
             fi
             apt-get check
@@ -527,19 +527,19 @@ jobs:
           for provider_package in $provider_packages; do
             test "$(dpkg-query -W -f='${Status}' "$provider_package")" = 'install ok installed'
           done
-          test "$(find /System/Resources/Calendars -maxdepth 1 -name '*.so' | wc -l)" -eq 31
-          test "$(find /System/Resources/Clocks -maxdepth 1 -name '*.so' | wc -l)" -eq 23
+          test "$(find /System/Libraries/Calendars -maxdepth 1 -name '*.so' | wc -l)" -eq 31
+          test "$(find /System/Libraries/Clocks -maxdepth 1 -name '*.so' | wc -l)" -eq 23
           for kind in Calendars Clocks; do
             while IFS= read -r module; do
               dpkg-query -S "$module" | grep -Eq '^(calendar|clock)-[^:]+:'
-            done < <(find "/System/Resources/$kind" -maxdepth 1 -type f -name '*.so')
+            done < <(find "/System/Libraries/$kind" -maxdepth 1 -type f -name '*.so')
           done
 
           # Alpha packages are qualified by clean installation and removal.
           monitor_version=$(published_version system-monitor)
           apt-get install -y --no-install-recommends "system-monitor=$monitor_version"
           test "$(dpkg-query -W -f='${Version}' system-monitor)" = "$monitor_version"
-          test -x /Programs/system-monitor
+          test -x "/Programs/System Monitor"
           apt-get check
           apt-get purge -y system-monitor
           ! dpkg-query -W -f='${db:Status-Abbrev}' system-monitor 2>/dev/null | grep -q '^ii'
@@ -554,16 +554,16 @@ jobs:
             dpkg-query -W -f='${Status}\n' "$pkg" | grep -q '^install ok installed$'
             test "$(dpkg-query -W -f='${Version}' "$pkg")" = "$version"
             if [ "$pkg" = calendar ]; then
-              /usr/libexec/calendar-about --print-metadata | grep -qx "version=$version"
+              /Programs/Calendar --print-metadata | grep -qx "version=$version"
             fi
             apt-get check
             case "$pkg" in system-settings|calendar|files)
               # Shared temporal implementations belong to their independent
               # package and must survive every consumer's uninstall scripts.
               for provider_package in $provider_packages; do test "$(dpkg-query -W -f='${Status}' "$provider_package")" = 'install ok installed'; done
-              test "$(find /System/Resources/Calendars -maxdepth 1 -name '*.so' | wc -l)" -ge 31
-              test "$(find /System/Resources/Clocks -maxdepth 1 -name '*.so' | wc -l)" -ge 23
-              sha256sum /System/Resources/Calendars/*.so /System/Resources/Clocks/*.so > /tmp/temporal-resources.sha256
+              test "$(find /System/Libraries/Calendars -maxdepth 1 -name '*.so' | wc -l)" -ge 31
+              test "$(find /System/Libraries/Clocks -maxdepth 1 -name '*.so' | wc -l)" -ge 23
+              sha256sum /System/Libraries/Calendars/*.so /System/Libraries/Clocks/*.so > /tmp/temporal-resources.sha256
               ;; esac
             apt-get purge -y "$pkg"
             ! dpkg-query -W "$pkg" >/dev/null 2>&1

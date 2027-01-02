@@ -10,9 +10,9 @@ import tempfile
 from test_filesystem_modules import check_deb
 
 releases = json.loads(Path('catalogue/native-installers-v4.json').read_text())['releases']
-expected = {e['repo'] for e in json.loads(Path('catalogue/apps-source.json').read_text())
+expected = {e['repo']: e for e in json.loads(Path('catalogue/apps-source.json').read_text())
             if e['repo'].startswith('Filesystem-') and not e.get('documentation_only')}
-if not expected or expected != {k for k in releases if k.startswith('Filesystem-')}:
+if not expected or expected.keys() != {k for k in releases if k.startswith('Filesystem-')}:
     raise ValueError('Incomplete provider catalogue')
 modules = Path('modules')
 modules.mkdir()
@@ -28,10 +28,11 @@ for name in sorted(expected):
         deb = Path(root) / 'release.deb'
         subprocess.run(['curl', '--proto', '=https', '--retry', '3', '--max-time', '60',
                         '-fsSL', '-o', deb, url], check=True)
-        digest = check_deb(name, deb, asset['digest'][7:])
+        record = expected[name]
+        digest = check_deb(name, deb, asset['digest'][7:], record['installed_path'])
         subprocess.run(['dpkg-deb', '-x', deb, root], check=True)
-        driver, = (Path(root) / 'System/Filesystems').glob('*.so')
-        ident = driver.stem.lower()
+        driver = Path(root) / Path(record['installed_path']).relative_to('/')
+        ident = record['format_id']
         module = modules / (ident + '.so')
         if module.exists() or not re.fullmatch('[a-z0-9_-]+', ident):
             raise ValueError(ident)
