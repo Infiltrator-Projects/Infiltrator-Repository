@@ -50,3 +50,4 @@ defragmenter 1.8.0-321, dos 0.4.0 and all 48 identification updates including vm
 defragmenter 1.8.0-321 (VMFS 0.4.8 and VMFS6 0.3.8 desktop previews)
 defragmenter 1.8.0-321 (verified desktop previews across all 46 file-bearing drivers)
 defragmenter 1.8.0-322 (Filesystem.so 0.2.1 with Defragmenter 1.8.0-322)
+filesystem 0.2.2 (Filesystem.so only)
