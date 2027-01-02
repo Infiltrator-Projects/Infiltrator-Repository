@@ -1178,27 +1178,27 @@
     "Defragmenter": {
       "assets": [
         {
-          "browser_download_url": "https://github.com/Infiltrator-Projects/Defragmenter/releases/download/v1.8.0-322/Defragmenter-1.8.0-322-amd64.deb",
-          "digest": "sha256:f6b6c29bd1c5df9cb8beddd328b4c0ec10801097daacd733ff320c540729c8ce",
-          "name": "Defragmenter-1.8.0-322-amd64.deb",
-          "size": 534344
+          "browser_download_url": "https://github.com/Infiltrator-Projects/Defragmenter/releases/download/v1.8.0-323/Defragmenter-1.8.0-323-amd64.deb",
+          "digest": "sha256:62e679278403af033f5754acab09d7e22665fb1ac0c0b1dcd1214d08455b32c1",
+          "name": "Defragmenter-1.8.0-323-amd64.deb",
+          "size": 534348
         },
         {
-          "browser_download_url": "https://github.com/Infiltrator-Projects/Defragmenter/releases/download/v1.8.0-322/Defragmenter-1.8.0-322-local-folder.run",
-          "digest": "sha256:d760c0239ae385e7ec299282347d3aa1f4302ed4bd3d64712adeb794da3f3ed1",
-          "name": "Defragmenter-1.8.0-322-local-folder.run",
-          "size": 665317
+          "browser_download_url": "https://github.com/Infiltrator-Projects/Defragmenter/releases/download/v1.8.0-323/Defragmenter-1.8.0-323-local-folder.run",
+          "digest": "sha256:a9e43782d5652fb5a794680a34946d7bed37521dd9e3f50aeddfb8a4c0db07cc",
+          "name": "Defragmenter-1.8.0-323-local-folder.run",
+          "size": 665296
         },
         {
-          "browser_download_url": "https://github.com/Infiltrator-Projects/Defragmenter/releases/download/v1.8.0-322/RELEASE_SHA256SUMS.txt",
-          "digest": "sha256:afd21c50065f1db16cf6a74f0ff55329ba092e13171aa7fa4a3c02cf84e63e1b",
+          "browser_download_url": "https://github.com/Infiltrator-Projects/Defragmenter/releases/download/v1.8.0-323/RELEASE_SHA256SUMS.txt",
+          "digest": "sha256:69d0937e48a17fada8e83b9d1527b036bea1a1ccaefcf152b7f53ea5740538da",
           "name": "RELEASE_SHA256SUMS.txt",
           "size": 205
         }
       ],
       "draft": false,
       "prerelease": false,
-      "tag_name": "v1.8.0-322"
+      "tag_name": "v1.8.0-323"
     },
     "Files": {
       "assets": [
