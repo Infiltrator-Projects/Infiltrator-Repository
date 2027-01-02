@@ -2088,42 +2088,42 @@
     "Filesystem-VMFS": {
       "assets": [
         {
-          "browser_download_url": "https://github.com/Infiltrator-Projects/Filesystem-VMFS/releases/download/v0.4.7/filesystem-vmfs-0.4.7-native-installer.run",
-          "digest": "sha256:07fbaa59b698f2690596c09b23690bff8b77015813a5a5deab5353179a539e24",
-          "name": "filesystem-vmfs-0.4.7-native-installer.run",
+          "browser_download_url": "https://github.com/Infiltrator-Projects/Filesystem-VMFS/releases/download/v0.4.8/filesystem-vmfs-0.4.8-native-installer.run",
+          "digest": "sha256:092fd241a8c33a632a7b2efd3d1b9558bad7afeb753999b66a980cfcbef79559",
+          "name": "filesystem-vmfs-0.4.8-native-installer.run",
           "size": 1663
         },
         {
-          "browser_download_url": "https://github.com/Infiltrator-Projects/Filesystem-VMFS/releases/download/v0.4.7/filesystem-vmfs_0.4.7_amd64.deb",
-          "digest": "sha256:f12299754e002e77c65b179d584c82a24c6706bb9d85c2506a2d49ad56e79e69",
-          "name": "filesystem-vmfs_0.4.7_amd64.deb",
-          "size": 433452
+          "browser_download_url": "https://github.com/Infiltrator-Projects/Filesystem-VMFS/releases/download/v0.4.8/filesystem-vmfs_0.4.8_amd64.deb",
+          "digest": "sha256:bcd86d89f940f0e017ca89f3864c763a48a324d6989e64718ac9ad6325d114a2",
+          "name": "filesystem-vmfs_0.4.8_amd64.deb",
+          "size": 433468
         }
       ],
       "draft": false,
       "prerelease": false,
-      "tag_name": "v0.4.7",
-      "target_commitish": "4ee0668a6ef9343361fb05b4a0d024d68b9b228a"
+      "tag_name": "v0.4.8",
+      "target_commitish": "9bc48ec67e088ee0b39177ce0f3a7819fd981a68"
     },
     "Filesystem-VMFS6": {
       "assets": [
         {
-          "browser_download_url": "https://github.com/Infiltrator-Projects/Filesystem-VMFS6/releases/download/v0.3.7/filesystem-vmfs6-0.3.7-native-installer.run",
-          "digest": "sha256:0dcce031dc793fb2356d164fad738d6c61935ca32a872c32cb329eca7ea0cdd9",
-          "name": "filesystem-vmfs6-0.3.7-native-installer.run",
-          "size": 595127
+          "browser_download_url": "https://github.com/Infiltrator-Projects/Filesystem-VMFS6/releases/download/v0.3.8/filesystem-vmfs6-0.3.8-native-installer.run",
+          "digest": "sha256:4fab3e0fa33252d376ca18b481918bc3940be9487f42fe705f537cc80e14a0d8",
+          "name": "filesystem-vmfs6-0.3.8-native-installer.run",
+          "size": 595764
         },
         {
-          "browser_download_url": "https://github.com/Infiltrator-Projects/Filesystem-VMFS6/releases/download/v0.3.7/filesystem-vmfs6_0.3.7_amd64.deb",
-          "digest": "sha256:78a52e68fe8f380e15e56249d8054a94c1aa7a9a206c10426e17a707facad583",
-          "name": "filesystem-vmfs6_0.3.7_amd64.deb",
-          "size": 471734
+          "browser_download_url": "https://github.com/Infiltrator-Projects/Filesystem-VMFS6/releases/download/v0.3.8/filesystem-vmfs6_0.3.8_amd64.deb",
+          "digest": "sha256:377688c6efc4293f488ebfb0dc292ddf4b22ef91998a13970f6ee7066fef0ace",
+          "name": "filesystem-vmfs6_0.3.8_amd64.deb",
+          "size": 471766
         }
       ],
       "draft": false,
       "prerelease": false,
-      "tag_name": "v0.3.7",
-      "target_commitish": "0f55ccced55c2c48c8e427e0d16561ea1bf112c9"
+      "tag_name": "v0.3.8",
+      "target_commitish": "f3ae83aba4e2c3fe0636b29d3becbb1efe7f86e2"
     },
     "Filesystem-XFS4": {
       "assets": [
