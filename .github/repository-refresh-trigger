@@ -48,3 +48,4 @@ files 0.2.0 (shared controls and standard context menus)
 files 0.2.1 (menu bar, Music and Pictures, installed image plugins and queued thumbnails)
 defragmenter 1.8.0-321, dos 0.4.0 and all 48 identification updates including vmfs 0.4.7, vmfs6 0.3.7 and qnx4 0.1.23
 defragmenter 1.8.0-321 (VMFS 0.4.8 and VMFS6 0.3.8 desktop previews)
+defragmenter 1.8.0-321 (verified desktop previews across all 46 file-bearing drivers)
