@@ -200,6 +200,20 @@ def provider_apps(apps):
     return calendar, calendars, clocks, viewer, files, repositories
 
 
+def verify_defragmenter_libraries(native, depends):
+    """Check the versions required by the actual candidate, including native upgrades."""
+    for package in (*STORAGE, 'intuition', 'graphics', 'gadtools', 'asl'):
+        constraint = re.search(r'(?:^|,)\s*' + re.escape(package) +
+                               r'\s*\(>=\s*([^\s)]+)\)\s*(?=,|$)', depends)
+        if not constraint:
+            continue
+        required = constraint.group(1)
+        offered = native[package]['version']
+        if subprocess.run(['dpkg', '--compare-versions', offered, 'ge', required], env=ENV).returncode:
+            raise ValueError(f'Defragmenter needs {package} >= {required}, beta offers {offered}')
+        print(f"Defragmenter dependency verified: {package} {offered}", flush=True)
+
+
 def check_staged(root):
     """Reject a regression before publishing it to APT or the desktop catalogue."""
     apps = json.loads((root / 'catalogue/apps.json').read_text())
@@ -233,6 +247,10 @@ def check_staged(root):
                 candidate = Path(tmp) / 'candidate.deb'
                 candidate.write_bytes(data)
                 verify_dependencies(candidate, app, directory, label='Staged')
+                if app['package'] == 'defragmenter':
+                    depends = subprocess.check_output(['dpkg-deb', '-f', candidate, 'Depends'],
+                                                      env=ENV, text=True).strip()
+                    verify_defragmenter_libraries(native, depends)
     print(f"Verified Calendar, InfiltratorOS {installer['version']}, three storage libraries, Image Viewer, "
           f"{sum(len(group) for _, group in files)} file providers and "
           f"{len(calendars) + len(clocks)} calendar and clock providers before deployment")
