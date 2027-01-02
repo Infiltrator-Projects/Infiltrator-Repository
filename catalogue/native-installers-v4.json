@@ -78,22 +78,22 @@
     "Calendar": {
       "assets": [
         {
-          "browser_download_url": "https://github.com/Infiltrator-Projects/Calendar/releases/download/v1.0.135/calendar-1.0.135-local-folder.run",
-          "digest": "sha256:85d831dcd275ec1264132c751648457e289c0e49d13fba478ffc1b38807abc2a",
-          "name": "calendar-1.0.135-local-folder.run",
-          "size": 581825
+          "browser_download_url": "https://github.com/Infiltrator-Projects/Calendar/releases/download/v1.0.136/calendar-1.0.136-local-folder.run",
+          "digest": "sha256:ce88bbfb5a178f0c326abf5f2facae09fa2c6ce67b0864f6430753d601604f42",
+          "name": "calendar-1.0.136-local-folder.run",
+          "size": 658526
         },
         {
-          "browser_download_url": "https://github.com/Infiltrator-Projects/Calendar/releases/download/v1.0.135/calendar_1.0.135_amd64.deb",
-          "digest": "sha256:c135c71d38686e22edf7a93d19acecbaa90e77141e0b687ee762b793a183f593",
-          "name": "calendar_1.0.135_amd64.deb",
-          "size": 186716
+          "browser_download_url": "https://github.com/Infiltrator-Projects/Calendar/releases/download/v1.0.136/calendar_1.0.136_amd64.deb",
+          "digest": "sha256:973e67cb25218957151029e7bc45a02916da53642d7356062492284f5f7c65dc",
+          "name": "calendar_1.0.136_amd64.deb",
+          "size": 187104
         }
       ],
       "draft": false,
       "prerelease": false,
-      "tag_name": "v1.0.135",
-      "target_commitish": "7936ecde2fa82472ae28d860a43c24c9f327eac1"
+      "tag_name": "v1.0.136",
+      "target_commitish": "9e3fa45dc4adb7a93bba3db953f884b3f2c714a6"
     },
     "Calendar-Armenian-Traditional": {
       "assets": [
@@ -2208,27 +2208,27 @@
     "System-Monitor": {
       "assets": [
         {
-          "browser_download_url": "https://github.com/Infiltrator-Projects/System-Monitor/releases/download/v1.0.293/system-monitor-1.0.293-native-installer.run",
-          "digest": "sha256:614d31d05642a9686a9628477b2502b62d3f54e7f162c2dc02f9d172c2e68b4c",
-          "name": "system-monitor-1.0.293-native-installer.run",
+          "browser_download_url": "https://github.com/Infiltrator-Projects/System-Monitor/releases/download/v1.0.294/system-monitor-1.0.294-native-installer.run",
+          "digest": "sha256:aa8fdd88dfd88aa4dd3454a60c350a236ef8ab4eac671f9c16541566fabc6519",
+          "name": "system-monitor-1.0.294-native-installer.run",
           "size": 4855
         },
         {
-          "browser_download_url": "https://github.com/Infiltrator-Projects/System-Monitor/releases/download/v1.0.293/system-monitor-1.0.293-windows.exe",
-          "digest": "sha256:bebbce07ed2b592c5184b19ffe273805efeaaeb86350a327fa876e1bce9b2aa6",
-          "name": "system-monitor-1.0.293-windows.exe",
+          "browser_download_url": "https://github.com/Infiltrator-Projects/System-Monitor/releases/download/v1.0.294/system-monitor-1.0.294-windows.exe",
+          "digest": "sha256:92420526715fd7b0d0459c451c685fd502e801d50b9e56ad8dab2af5765cb2ef",
+          "name": "system-monitor-1.0.294-windows.exe",
           "size": 1436139
         },
         {
-          "browser_download_url": "https://github.com/Infiltrator-Projects/System-Monitor/releases/download/v1.0.293/system-monitor_1.0.293_amd64.deb",
-          "digest": "sha256:3da8eb0d9c9ce89d1686bce258a6f1a0f2a0922fe407ab7310cd1f7c11b9d7ad",
-          "name": "system-monitor_1.0.293_amd64.deb",
-          "size": 1374956
+          "browser_download_url": "https://github.com/Infiltrator-Projects/System-Monitor/releases/download/v1.0.294/system-monitor_1.0.294_amd64.deb",
+          "digest": "sha256:14fa58406fd0ea20b0cb36597de5ecacf7afc9a6e015b4eeec18d8a9daa0608a",
+          "name": "system-monitor_1.0.294_amd64.deb",
+          "size": 1376516
         }
       ],
       "draft": false,
       "prerelease": false,
-      "tag_name": "v1.0.293"
+      "tag_name": "v1.0.294"
     }
   },
   "schema": 1
