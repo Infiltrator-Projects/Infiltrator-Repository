@@ -17,6 +17,7 @@ ENV = {**os.environ, 'LC_ALL': 'C'}
 SOURCE = json.loads((Path(__file__).resolve().parents[1] / 'catalogue/apps-source.json').read_text())
 LAYOUT = {item['id']: PurePosixPath(item['installed_path']).relative_to('/')
           for item in SOURCE if 'installed_path' in item}
+STORAGE = ('expansion', 'filesystem', 'dos')
 TEMPORAL = ('System/Libraries/Calendars', 'System/Libraries/Clocks')
 FILE_TYPES = {f'System/Libraries/{kind}' for kind in
               ('Images', 'Video', 'Audio', 'Archives', 'Documents')}
@@ -80,6 +81,8 @@ def verify_dependencies(deb, app, directory=None, label='Beta'):
         required = report['depends'] + ', ' + report['pre_depends']
         if re.search(r'(?:^|[\s,|])(?:libicu[\w.+-]*|icu-devtools)(?:[\s,|:]|$)', required):
             raise ValueError(f"Unexpected ICU prerequisite in {app['package']}")
+    if name in STORAGE:
+        directory = 'System/Libraries'
     if directory or desktop:
         targets = {
             'calendar': {PurePosixPath('usr/lib/x86_64-linux-gnu/libcalendar.so.0.0.0'),
@@ -124,6 +127,10 @@ def verify_dependencies(deb, app, directory=None, label='Beta'):
                              or re.search(rb'libicu\w*\.so|ucal_open|udat_format', binary.read_bytes())):
                 raise ValueError(f"Unexpected ICU reference in {app['package']} {path}")
             libraries.update(needed)
+        if name in STORAGE:
+            registry = re.search(r'(?:^|,)\s*filesystem\s*\(>=\s*[^)]+\)\s*(?:,|$)', report['depends'])
+            if (name == 'dos') != ('Filesystem.so' in libraries) or (name == 'dos') != bool(registry):
+                raise ValueError(f'Unexpected registry linkage or package dependency in {name}')
         report['needed'] = sorted(libraries)
         if desktop:
             report['binaries'] = sorted(str(path) for path in found)
@@ -199,10 +206,12 @@ def check_staged(root):
     releases = json.loads((root / 'catalogue/native-installers-v3.json').read_text())['releases']
     calendar, calendars, clocks, viewer, files, repositories = provider_apps(apps)
     installer, = [app for app in apps if app['package'] == 'infiltratoros']
-    subprocess.run(['dpkg', '--compare-versions', installer['version'], 'ge', '1.0.192'], check=True)
-    programs = [app for name, app in native_packages(apps).items()
+    subprocess.run(['dpkg', '--compare-versions', installer['version'], 'ge', '1.0.193'], check=True)
+    native = native_packages(apps)
+    storage = [native[name] for name in STORAGE]
+    programs = [app for name, app in native.items()
                 if LAYOUT[name].parent == PurePosixPath('Programs') and name not in ('calendar', 'image-viewer')]
-    for directory, packages in ((None, [calendar, installer, viewer, *programs]),
+    for directory, packages in ((None, [calendar, installer, viewer, *programs, *storage]),
                                 ('System/Libraries/Calendars', calendars),
                                 ('System/Libraries/Clocks', clocks), *files):
         for app in packages:
@@ -224,7 +233,7 @@ def check_staged(root):
                 candidate = Path(tmp) / 'candidate.deb'
                 candidate.write_bytes(data)
                 verify_dependencies(candidate, app, directory, label='Staged')
-    print(f"Verified Calendar, InfiltratorOS {installer['version']}, Image Viewer, "
+    print(f"Verified Calendar, InfiltratorOS {installer['version']}, three storage libraries, Image Viewer, "
           f"{sum(len(group) for _, group in files)} file providers and "
           f"{len(calendars) + len(clocks)} calendar and clock providers before deployment")
 

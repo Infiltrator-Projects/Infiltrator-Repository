@@ -45,6 +45,22 @@ class CatalogueCoverage(unittest.TestCase):
                     self.assertNotRegex("infiltrator-" + value, item[key])
                     self.assertNotRegex("sample-" + value, item[key])
 
+    def test_storage_libraries_have_distinct_packages_and_paths(self):
+        entries = json.loads((ROOT / "catalogue/apps-source.json").read_text())
+        for repo in ("Expansion", "Filesystem", "DOS"):
+            with self.subTest(repository=repo):
+                item, = [e for e in entries if e["repo"] == repo]
+                name = repo.lower()
+                self.assertEqual(item["id"], name)
+                self.assertEqual(item["installed_path"], f"/System/Libraries/{repo}.so")
+                self.assertEqual(item["expected_architecture"], "amd64")
+                self.assertFalse(item.get("optional_until_release"))
+                asset = f"{name}_0.1.0_amd64.deb"
+                self.assertEqual([e["id"] for e in entries
+                                  if re.fullmatch(e.get("deb_regex", "(?!)"), asset)], [name])
+                self.assertEqual([e["id"] for e in entries
+                                  if re.fullmatch(e["expected_package_regex"], name)], [name])
+
     def test_xfs_and_swap_variants_have_distinct_required_packages(self):
         entries = json.loads((ROOT / "catalogue/apps-source.json").read_text())
         for variant, stem in (("XFS4", "xfs4"), ("XFS5", "xfs"),
